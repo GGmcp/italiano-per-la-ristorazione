@@ -1,0 +1,744 @@
+{
+  "$schema": "../schema.json",
+  "id": "bar",
+  "order": 4,
+  "level": "A1",
+  "icon": "☕",
+  "title": {
+    "en": "Behind the bar",
+    "de": "An der Bar",
+    "ro": "La bar"
+  },
+  "phrases": [
+    {
+      "id": "bar-buongiorno-mi-dica",
+      "italian": "Buongiorno, mi dica.",
+      "translation": {
+        "en": "Good morning, what can I get you?",
+        "de": "Guten Morgen, was darf es sein?",
+        "ro": "Bună dimineața, ce doriți?"
+      },
+      "tags": [
+        "greetings"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "bar-un-cappuccino-e-un-cornetto-per-favore",
+      "italian": "Un cappuccino e un cornetto, per favore.",
+      "translation": {
+        "en": "A cappuccino and a croissant, please.",
+        "de": "Einen Cappuccino und ein Croissant, bitte.",
+        "ro": "Un cappuccino și un croissant, vă rog."
+      },
+      "tags": [
+        "coffee"
+      ],
+      "reviewed": true,
+      "note": {
+        "en": "In the North people usually say “brioche” instead of “cornetto”.",
+        "de": "Im Norden sagt man meist „brioche“ statt „cornetto“.",
+        "ro": "În nord se spune de obicei „brioche” în loc de „cornetto”."
+      }
+    },
+    {
+      "id": "bar-al-banco-o-al-tavolo",
+      "italian": "Al banco o al tavolo?",
+      "translation": {
+        "en": "At the counter or at a table?",
+        "de": "An der Theke oder am Tisch?",
+        "ro": "La bar sau la masă?"
+      },
+      "tags": [
+        "service",
+        "questions"
+      ],
+      "reviewed": true,
+      "note": {
+        "en": "Table service often costs more than standing at the counter. The price list must be on display.",
+        "de": "Am Tisch kostet es oft mehr als an der Theke. Die Preisliste muss aushängen.",
+        "ro": "La masă costă adesea mai mult decât la bar. Lista de prețuri trebuie să fie afișată."
+      }
+    },
+    {
+      "id": "bar-al-banco-grazie",
+      "italian": "Al banco, grazie.",
+      "translation": {
+        "en": "At the counter, thanks.",
+        "de": "An der Theke, danke.",
+        "ro": "La bar, mulțumesc."
+      },
+      "tags": [
+        "service"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "bar-il-cornetto-vuoto-o-alla-crema",
+      "italian": "Il cornetto vuoto o alla crema?",
+      "translation": {
+        "en": "A plain croissant or one with custard?",
+        "de": "Das Croissant ohne Füllung oder mit Creme?",
+        "ro": "Croissantul simplu sau cu cremă?"
+      },
+      "tags": [
+        "food",
+        "questions"
+      ],
+      "reviewed": true,
+      "note": {
+        "en": "“Vuoto” (empty) means without filling. In the North you also hear “semplice” or “brioche vuota”.",
+        "de": "„Vuoto“ (leer) heißt ohne Füllung. Im Norden hört man auch „semplice“ oder „brioche vuota“.",
+        "ro": "„Vuoto” (gol) înseamnă fără umplutură. În nord se aude și „semplice” sau „brioche vuota”."
+      }
+    },
+    {
+      "id": "bar-vuoto-grazie",
+      "italian": "Vuoto, grazie.",
+      "translation": {
+        "en": "Plain, thanks.",
+        "de": "Ohne Füllung, danke.",
+        "ro": "Simplu, mulțumesc."
+      },
+      "tags": [
+        "food"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "bar-un-macchiato-e-un-caffe-lungo",
+      "italian": "Un macchiato e un caffè lungo.",
+      "translation": {
+        "en": "A macchiato and a long espresso.",
+        "de": "Einen Macchiato und einen verlängerten Espresso.",
+        "ro": "Un macchiato și un espresso lung."
+      },
+      "tags": [
+        "coffee"
+      ],
+      "reviewed": true,
+      "note": {
+        "en": "“Un caffè” is always an espresso. “Lungo” has more water, “ristretto” less, and “corretto” has a shot of spirits.",
+        "de": "„Un caffè“ ist immer ein Espresso. „Lungo“ hat mehr Wasser, „ristretto“ weniger, und „corretto“ enthält einen Schuss Schnaps.",
+        "ro": "„Un caffè” este întotdeauna un espresso. „Lungo” are mai multă apă, „ristretto” mai puțină, iar „corretto” are puțină băutură tare."
+      }
+    },
+    {
+      "id": "bar-macchiato-caldo-o-freddo",
+      "italian": "Macchiato caldo o freddo?",
+      "translation": {
+        "en": "With hot or cold milk?",
+        "de": "Mit warmer oder kalter Milch?",
+        "ro": "Cu lapte cald sau rece?"
+      },
+      "tags": [
+        "coffee",
+        "questions"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "bar-caldo-e-un-decaffeinato-per-favore",
+      "italian": "Caldo. E un decaffeinato, per favore.",
+      "translation": {
+        "en": "Hot. And a decaf, please.",
+        "de": "Mit warmer. Und einen koffeinfreien, bitte.",
+        "ro": "Cald. Și un decofeinizat, vă rog."
+      },
+      "tags": [
+        "coffee"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "bar-zucchero-o-dolcificante",
+      "italian": "Zucchero o dolcificante?",
+      "translation": {
+        "en": "Sugar or sweetener?",
+        "de": "Zucker oder Süßstoff?",
+        "ro": "Zahăr sau îndulcitor?"
+      },
+      "tags": [
+        "coffee",
+        "questions"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "bar-avete-il-latte-senza-lattosio",
+      "italian": "Avete il latte senza lattosio?",
+      "translation": {
+        "en": "Do you have lactose-free milk?",
+        "de": "Haben Sie laktosefreie Milch?",
+        "ro": "Aveți lapte fără lactoză?"
+      },
+      "tags": [
+        "coffee",
+        "questions"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "bar-si-e-anche-il-latte-di-soia",
+      "italian": "Sì, e anche il latte di soia.",
+      "translation": {
+        "en": "Yes, and soya milk too.",
+        "de": "Ja, und auch Sojamilch.",
+        "ro": "Da, și lapte de soia."
+      },
+      "tags": [
+        "coffee"
+      ],
+      "reviewed": true,
+      "note": {
+        "en": "Many bars also have oat milk (“latte d'avena”) or almond milk (“latte di mandorla”).",
+        "de": "Viele Bars haben auch Hafermilch („latte d'avena“) oder Mandelmilch („latte di mandorla“).",
+        "ro": "Multe baruri au și lapte de ovăz („latte d'avena”) sau de migdale („latte di mandorla”)."
+      }
+    },
+    {
+      "id": "bar-due-spritz-per-favore",
+      "italian": "Due spritz, per favore.",
+      "translation": {
+        "en": "Two spritzes, please.",
+        "de": "Zwei Spritz, bitte.",
+        "ro": "Două spritz, vă rog."
+      },
+      "tags": [
+        "drinks"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "bar-con-aperol-o-con-campari",
+      "italian": "Con Aperol o con Campari?",
+      "translation": {
+        "en": "With Aperol or Campari?",
+        "de": "Mit Aperol oder Campari?",
+        "ro": "Cu Aperol sau cu Campari?"
+      },
+      "tags": [
+        "drinks",
+        "questions"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "bar-uno-con-aperol-e-uno-analcolico",
+      "italian": "Uno con Aperol e uno analcolico.",
+      "translation": {
+        "en": "One with Aperol and one alcohol-free.",
+        "de": "Einen mit Aperol und einen alkoholfreien.",
+        "ro": "Unul cu Aperol și unul fără alcool."
+      },
+      "tags": [
+        "drinks"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "bar-vi-porto-anche-qualche-stuzzichino",
+      "italian": "Vi porto anche qualche stuzzichino.",
+      "translation": {
+        "en": "I'll bring you some snacks too.",
+        "de": "Ich bringe Ihnen auch etwas zum Knabbern.",
+        "ro": "Vă aduc și ceva de ronțăit."
+      },
+      "tags": [
+        "drinks"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "bar-ghiaccio-e-limone",
+      "italian": "Ghiaccio e arancia?",
+      "translation": {
+        "en": "Ice and orange?",
+        "de": "Eis und Orange?",
+        "ro": "Gheață și portocală?"
+      },
+      "tags": [
+        "drinks",
+        "questions"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "bar-senza-ghiaccio-grazie",
+      "italian": "Senza ghiaccio, grazie.",
+      "translation": {
+        "en": "No ice, thanks.",
+        "de": "Ohne Eis, danke.",
+        "ro": "Fără gheață, mulțumesc."
+      },
+      "tags": [
+        "drinks"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "bar-una-birra-media-per-favore",
+      "italian": "Una birra media, per favore.",
+      "translation": {
+        "en": "A medium beer, please.",
+        "de": "Ein mittleres Bier, bitte.",
+        "ro": "O bere medie, vă rog."
+      },
+      "tags": [
+        "drinks"
+      ],
+      "reviewed": true,
+      "note": {
+        "en": "“Media” is about 0.4 litres, “piccola” about 0.2. “Alla spina” means draught.",
+        "de": "„Media“ sind etwa 0,4 Liter, „piccola“ etwa 0,2. „Alla spina“ heißt vom Fass.",
+        "ro": "„Media” are cam 0,4 litri, „piccola” cam 0,2. „Alla spina” înseamnă la halbă."
+      }
+    },
+    {
+      "id": "bar-mi-fa-vedere-un-documento-per-favore",
+      "italian": "Mi fa vedere un documento, per favore?",
+      "translation": {
+        "en": "Can I see some ID, please?",
+        "de": "Kann ich bitte Ihren Ausweis sehen?",
+        "ro": "Îmi arătați un act de identitate, vă rog?"
+      },
+      "tags": [
+        "law",
+        "questions"
+      ],
+      "reviewed": true,
+      "note": {
+        "en": "In Italy it's illegal to serve alcohol to anyone under 18. Unless the guest is clearly an adult, you must ask for ID.",
+        "de": "In Italien ist der Ausschank von Alkohol an unter 18-Jährige verboten. Ist ein Gast nicht eindeutig volljährig, müssen Sie nach dem Ausweis fragen.",
+        "ro": "În Italia este interzis să servești alcool persoanelor sub 18 ani. Dacă nu este evident că persoana e majoră, trebuie să ceri un act de identitate."
+      }
+    },
+    {
+      "id": "bar-non-ce-l-ho-con-me",
+      "italian": "Non ce l'ho con me.",
+      "translation": {
+        "en": "I don't have it with me.",
+        "de": "Ich habe ihn nicht dabei.",
+        "ro": "Nu îl am la mine."
+      },
+      "tags": [
+        "law"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "bar-allora-non-posso-servire-alcolici",
+      "italian": "Allora non posso servire alcolici.",
+      "translation": {
+        "en": "Then I can't serve you alcohol.",
+        "de": "Dann darf ich Ihnen keinen Alkohol ausschenken.",
+        "ro": "Atunci nu vă pot servi alcool."
+      },
+      "tags": [
+        "law"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "bar-allora-prendo-una-spremuta-d-arancia",
+      "italian": "Allora prendo una spremuta d'arancia.",
+      "translation": {
+        "en": "Then I'll have a freshly squeezed orange juice.",
+        "de": "Dann nehme ich einen frisch gepressten Orangensaft.",
+        "ro": "Atunci iau un suc proaspăt de portocale."
+      },
+      "tags": [
+        "drinks"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "bar-quant-e",
+      "italian": "Quant'è?",
+      "translation": {
+        "en": "How much is it?",
+        "de": "Was macht das?",
+        "ro": "Cât costă?"
+      },
+      "tags": [
+        "paying",
+        "questions"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "bar-sono-tre-euro-e-venti",
+      "italian": "Sono tre euro e venti.",
+      "translation": {
+        "en": "That's three euros twenty.",
+        "de": "Das macht drei Euro zwanzig.",
+        "ro": "Trei euro și douăzeci de cenți."
+      },
+      "tags": [
+        "paying"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "bar-ecco-il-resto-e-lo-scontrino",
+      "italian": "Ecco il resto e lo scontrino.",
+      "translation": {
+        "en": "Here's your change and your receipt.",
+        "de": "Hier sind Ihr Wechselgeld und der Kassenbon.",
+        "ro": "Poftiți restul și bonul."
+      },
+      "tags": [
+        "paying"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "bar-scusi-dov-e-il-bagno",
+      "italian": "Scusi, dov'è il bagno?",
+      "translation": {
+        "en": "Excuse me, where is the toilet?",
+        "de": "Entschuldigung, wo ist die Toilette?",
+        "ro": "Nu vă supărați, unde este toaleta?"
+      },
+      "tags": [
+        "service",
+        "questions"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "bar-in-fondo-a-destra",
+      "italian": "In fondo a destra.",
+      "translation": {
+        "en": "At the back, on the right.",
+        "de": "Hinten rechts.",
+        "ro": "În spate, pe dreapta."
+      },
+      "tags": [
+        "service"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "bar-grazie-buona-giornata",
+      "italian": "Grazie, buona giornata!",
+      "translation": {
+        "en": "Thank you, have a nice day!",
+        "de": "Danke, einen schönen Tag noch!",
+        "ro": "Mulțumesc, o zi bună!"
+      },
+      "tags": [
+        "greetings"
+      ],
+      "reviewed": true
+    }
+  ],
+  "dialogues": [
+    {
+      "title": {
+        "en": "Breakfast",
+        "de": "Frühstück",
+        "ro": "Micul dejun"
+      },
+      "lines": [
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "bar-buongiorno-mi-dica"
+        },
+        {
+          "speaker": {
+            "en": "Guest",
+            "de": "Gast",
+            "ro": "Client"
+          },
+          "isLearner": false,
+          "phraseId": "bar-un-cappuccino-e-un-cornetto-per-favore"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "bar-al-banco-o-al-tavolo"
+        },
+        {
+          "speaker": {
+            "en": "Guest",
+            "de": "Gast",
+            "ro": "Client"
+          },
+          "isLearner": false,
+          "phraseId": "bar-al-banco-grazie"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "bar-il-cornetto-vuoto-o-alla-crema"
+        },
+        {
+          "speaker": {
+            "en": "Guest",
+            "de": "Gast",
+            "ro": "Client"
+          },
+          "isLearner": false,
+          "phraseId": "bar-vuoto-grazie"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Coffees",
+        "de": "Kaffee",
+        "ro": "Cafele"
+      },
+      "lines": [
+        {
+          "speaker": {
+            "en": "Guest",
+            "de": "Gast",
+            "ro": "Client"
+          },
+          "isLearner": false,
+          "phraseId": "bar-un-macchiato-e-un-caffe-lungo"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "bar-macchiato-caldo-o-freddo"
+        },
+        {
+          "speaker": {
+            "en": "Guest",
+            "de": "Gast",
+            "ro": "Client"
+          },
+          "isLearner": false,
+          "phraseId": "bar-caldo-e-un-decaffeinato-per-favore"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "bar-zucchero-o-dolcificante"
+        },
+        {
+          "speaker": {
+            "en": "Guest",
+            "de": "Gast",
+            "ro": "Client"
+          },
+          "isLearner": false,
+          "phraseId": "bar-avete-il-latte-senza-lattosio"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "bar-si-e-anche-il-latte-di-soia"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Aperitivo",
+        "de": "Aperitif",
+        "ro": "Aperitiv"
+      },
+      "lines": [
+        {
+          "speaker": {
+            "en": "Guest",
+            "de": "Gast",
+            "ro": "Client"
+          },
+          "isLearner": false,
+          "phraseId": "bar-due-spritz-per-favore"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "bar-con-aperol-o-con-campari"
+        },
+        {
+          "speaker": {
+            "en": "Guest",
+            "de": "Gast",
+            "ro": "Client"
+          },
+          "isLearner": false,
+          "phraseId": "bar-uno-con-aperol-e-uno-analcolico"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "bar-vi-porto-anche-qualche-stuzzichino"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "bar-ghiaccio-e-limone"
+        },
+        {
+          "speaker": {
+            "en": "Guest",
+            "de": "Gast",
+            "ro": "Client"
+          },
+          "isLearner": false,
+          "phraseId": "bar-senza-ghiaccio-grazie"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Checking age",
+        "de": "Alterskontrolle",
+        "ro": "Verificarea vârstei"
+      },
+      "lines": [
+        {
+          "speaker": {
+            "en": "Guest",
+            "de": "Gast",
+            "ro": "Client"
+          },
+          "isLearner": false,
+          "phraseId": "bar-una-birra-media-per-favore"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "bar-mi-fa-vedere-un-documento-per-favore"
+        },
+        {
+          "speaker": {
+            "en": "Guest",
+            "de": "Gast",
+            "ro": "Client"
+          },
+          "isLearner": false,
+          "phraseId": "bar-non-ce-l-ho-con-me"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "bar-allora-non-posso-servire-alcolici"
+        },
+        {
+          "speaker": {
+            "en": "Guest",
+            "de": "Gast",
+            "ro": "Client"
+          },
+          "isLearner": false,
+          "phraseId": "bar-allora-prendo-una-spremuta-d-arancia"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "At the till",
+        "de": "An der Kasse",
+        "ro": "La casă"
+      },
+      "lines": [
+        {
+          "speaker": {
+            "en": "Guest",
+            "de": "Gast",
+            "ro": "Client"
+          },
+          "isLearner": false,
+          "phraseId": "bar-quant-e"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "bar-sono-tre-euro-e-venti"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "bar-ecco-il-resto-e-lo-scontrino"
+        },
+        {
+          "speaker": {
+            "en": "Guest",
+            "de": "Gast",
+            "ro": "Client"
+          },
+          "isLearner": false,
+          "phraseId": "bar-scusi-dov-e-il-bagno"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "bar-in-fondo-a-destra"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "bar-grazie-buona-giornata"
+        }
+      ]
+    }
+  ]
+}

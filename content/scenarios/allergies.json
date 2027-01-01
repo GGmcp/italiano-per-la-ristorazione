@@ -1,0 +1,767 @@
+{
+  "$schema": "../schema.json",
+  "id": "allergies",
+  "order": 6,
+  "level": "A2",
+  "icon": "🥜",
+  "title": {
+    "en": "Allergies and diets",
+    "de": "Allergien und Ernährung",
+    "ro": "Alergii și diete"
+  },
+  "phrases": [
+    {
+      "id": "allergies-ha-allergie-o-intolleranze",
+      "italian": "Ha allergie o intolleranze?",
+      "translation": {
+        "en": "Do you have any allergies or intolerances?",
+        "de": "Haben Sie Allergien oder Unverträglichkeiten?",
+        "ro": "Aveți alergii sau intoleranțe?"
+      },
+      "tags": [
+        "allergies",
+        "questions"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "allergies-si-ho-un-allergia-alla-frutta-secca",
+      "italian": "Sì, ho un'allergia alla frutta secca.",
+      "translation": {
+        "en": "Yes, I have a nut allergy.",
+        "de": "Ja, ich habe eine Nussallergie.",
+        "ro": "Da, am alergie la nuci."
+      },
+      "tags": [
+        "allergies"
+      ],
+      "reviewed": true,
+      "note": {
+        "en": "“Frutta secca” usually means nuts (walnuts, hazelnuts, almonds), but it can include dried fruit: ask exactly which ones. On allergen lists the term is “frutta a guscio”.",
+        "de": "„Frutta secca“ meint meist Nüsse (Walnüsse, Haselnüsse, Mandeln), kann aber auch Trockenobst sein: Fragen Sie genau nach, welche. Auf Allergenlisten heißt es „frutta a guscio“.",
+        "ro": "„Frutta secca” înseamnă de obicei fructe cu coajă (nuci, alune de pădure, migdale), dar poate include și fructe uscate: întreabă exact care. Pe listele de alergeni termenul este „frutta a guscio”."
+      }
+    },
+    {
+      "id": "allergies-controllo-subito-con-la-cucina",
+      "italian": "Controllo subito con la cucina.",
+      "translation": {
+        "en": "I'll check with the kitchen right away.",
+        "de": "Ich kläre das sofort mit der Küche.",
+        "ro": "Verific imediat cu bucătăria."
+      },
+      "tags": [
+        "allergies"
+      ],
+      "reviewed": true,
+      "note": {
+        "en": "Never guess about an allergen. If you aren't certain, say so and ask the kitchen.",
+        "de": "Raten Sie bei Allergenen nie. Wenn Sie nicht sicher sind, sagen Sie es und fragen Sie in der Küche nach.",
+        "ro": "Nu ghici niciodată când e vorba de alergeni. Dacă nu ai certitudinea, spune asta și întreabă la bucătărie."
+      }
+    },
+    {
+      "id": "allergies-basta-anche-una-piccola-traccia",
+      "italian": "Basta anche una piccola traccia.",
+      "translation": {
+        "en": "Even a small trace is enough.",
+        "de": "Schon eine kleine Spur reicht aus.",
+        "ro": "Chiar și o urmă mică e de ajuns."
+      },
+      "tags": [
+        "allergies"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "allergies-allora-il-pesto-non-va-bene-per-lei",
+      "italian": "Allora il pesto non va bene per Lei.",
+      "translation": {
+        "en": "Then the pesto isn't suitable for you.",
+        "de": "Dann ist das Pesto nichts für Sie.",
+        "ro": "Atunci pesto nu este potrivit pentru dumneavoastră."
+      },
+      "tags": [
+        "allergies",
+        "food"
+      ],
+      "reviewed": true,
+      "note": {
+        "en": "Pine nuts (“pinoli”) aren't one of the 14 EU allergens, but many people with a nut allergy avoid them, and pesto often contains cashews (“anacardi”). Always check the ingredients and tell the guest.",
+        "de": "Pinienkerne („pinoli“) gehören nicht zu den 14 EU-Allergenen, aber viele Nussallergiker meiden sie, und Pesto enthält oft Cashewkerne („anacardi“). Prüfen Sie immer die Zutaten und sagen Sie es dem Gast.",
+        "ro": "Semințele de pin („pinoli”) nu sunt printre cei 14 alergeni UE, dar mulți alergici la nuci le evită, iar pesto conține adesea caju („anacardi”). Verifică mereu ingredientele și spune-i clientului."
+      }
+    },
+    {
+      "id": "allergies-questo-piatto-e-senza-frutta-secca",
+      "italian": "Questo piatto è senza frutta secca.",
+      "translation": {
+        "en": "This dish has no nuts in it.",
+        "de": "Dieses Gericht enthält keine Nüsse.",
+        "ro": "Acest fel nu conține nuci."
+      },
+      "tags": [
+        "allergies",
+        "food"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "allergies-avete-la-lista-degli-allergeni",
+      "italian": "Avete la lista degli allergeni?",
+      "translation": {
+        "en": "Do you have the allergen list?",
+        "de": "Haben Sie die Allergenliste?",
+        "ro": "Aveți lista alergenilor?"
+      },
+      "tags": [
+        "allergies",
+        "questions"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "allergies-si-gli-allergeni-sono-scritti-sul-menu",
+      "italian": "Sì, gli allergeni sono scritti sul menù.",
+      "translation": {
+        "en": "Yes, the allergens are listed on the menu.",
+        "de": "Ja, die Allergene stehen auf der Speisekarte.",
+        "ro": "Da, alergenii sunt scriși în meniu."
+      },
+      "tags": [
+        "allergies"
+      ],
+      "reviewed": true,
+      "note": {
+        "en": "EU law lists 14 allergens, including gluten, milk, eggs, fish, crustaceans, nuts, celery and mustard. In Italy restaurants must give this information in writing: on the menu, in an allergen book or with a sign telling guests to ask staff.",
+        "de": "Das EU-Recht nennt 14 Allergene, darunter Gluten, Milch, Eier, Fisch, Krebstiere, Nüsse, Sellerie und Senf. In Italien müssen Restaurants diese Angaben schriftlich machen: auf der Speisekarte, in einem Allergenbuch oder mit einem Hinweis, das Personal zu fragen.",
+        "ro": "Legislația UE prevede 14 alergeni, printre care gluten, lapte, ouă, pește, crustacee, nuci, țelină și muștar. În Italia, restaurantele trebuie să dea aceste informații în scris: în meniu, într-un registru de alergeni sau printr-un anunț care trimite la personal."
+      }
+    },
+    {
+      "id": "allergies-cosa-vuol-dire-il-numero-sette",
+      "italian": "Cosa vuol dire il numero sette?",
+      "translation": {
+        "en": "What does number seven mean?",
+        "de": "Was bedeutet die Nummer sieben?",
+        "ro": "Ce înseamnă numărul șapte?"
+      },
+      "tags": [
+        "allergies",
+        "questions"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "allergies-il-sette-vuol-dire-latte-e-derivati",
+      "italian": "Il sette vuol dire latte e derivati.",
+      "translation": {
+        "en": "Seven means milk and dairy products.",
+        "de": "Sieben bedeutet Milch und Milchprodukte.",
+        "ro": "Șapte înseamnă lapte și produse lactate."
+      },
+      "tags": [
+        "allergies"
+      ],
+      "reviewed": true,
+      "note": {
+        "en": "Many menus number the allergens in the order of the EU list, where 7 is milk. Each menu can use its own key, so always check it.",
+        "de": "Viele Speisekarten nummerieren die Allergene in der Reihenfolge der EU-Liste, dort steht die 7 für Milch. Jede Karte kann aber eine eigene Legende haben: Prüfen Sie sie immer.",
+        "ro": "Multe meniuri numerotează alergenii în ordinea listei UE, unde 7 este laptele. Fiecare meniu poate avea însă propria legendă, așa că verific-o mereu."
+      }
+    },
+    {
+      "id": "allergies-nel-dolce-ci-sono-le-uova",
+      "italian": "Nel dolce ci sono le uova?",
+      "translation": {
+        "en": "Are there eggs in the dessert?",
+        "de": "Sind im Dessert Eier?",
+        "ro": "Desertul conține ouă?"
+      },
+      "tags": [
+        "allergies",
+        "questions"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "allergies-si-il-dolce-contiene-uova-e-latte",
+      "italian": "Sì, il dolce contiene uova e latte.",
+      "translation": {
+        "en": "Yes, the dessert contains eggs and milk.",
+        "de": "Ja, das Dessert enthält Eier und Milch.",
+        "ro": "Da, desertul conține ouă și lapte."
+      },
+      "tags": [
+        "allergies",
+        "food"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "allergies-mia-figlia-e-celiaca",
+      "italian": "Mia figlia è celiaca.",
+      "translation": {
+        "en": "My daughter has coeliac disease.",
+        "de": "Meine Tochter hat Zöliakie.",
+        "ro": "Fiica mea are boala celiacă."
+      },
+      "tags": [
+        "gluten"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "allergies-abbiamo-la-pasta-senza-glutine",
+      "italian": "Abbiamo la pasta senza glutine.",
+      "translation": {
+        "en": "We have gluten-free pasta.",
+        "de": "Wir haben glutenfreie Nudeln.",
+        "ro": "Avem paste fără gluten."
+      },
+      "tags": [
+        "gluten",
+        "food"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "allergies-la-cuocete-in-una-pentola-separata",
+      "italian": "La cuocete in una pentola separata?",
+      "translation": {
+        "en": "Do you cook it in a separate pot?",
+        "de": "Kochen Sie sie in einem eigenen Topf?",
+        "ro": "Le fierbeți într-o oală separată?"
+      },
+      "tags": [
+        "gluten",
+        "questions"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "allergies-si-usiamo-pentole-e-utensili-separati",
+      "italian": "Sì, usiamo pentole e utensili separati.",
+      "translation": {
+        "en": "Yes, we use separate pots and utensils.",
+        "de": "Ja, wir verwenden eigene Töpfe und Utensilien.",
+        "ro": "Da, folosim oale și ustensile separate."
+      },
+      "tags": [
+        "gluten"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "allergies-e-le-patatine-fritte",
+      "italian": "E le patatine fritte?",
+      "translation": {
+        "en": "And the chips?",
+        "de": "Und die Pommes frites?",
+        "ro": "Și cartofii prăjiți?"
+      },
+      "tags": [
+        "gluten",
+        "questions"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "allergies-no-l-olio-e-lo-stesso-delle-cotolette",
+      "italian": "No, mi dispiace: sono fritte nello stesso olio delle cotolette.",
+      "translation": {
+        "en": "No, sorry, they're fried in the same oil as the breaded cutlets.",
+        "de": "Nein, leider: Sie werden im selben Öl wie die panierten Schnitzel frittiert.",
+        "ro": "Nu, din păcate: se prăjesc în același ulei ca șnițelele pane."
+      },
+      "tags": [
+        "gluten",
+        "food"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "allergies-avete-piatti-vegani",
+      "italian": "Avete piatti vegani?",
+      "translation": {
+        "en": "Do you have vegan dishes?",
+        "de": "Haben Sie vegane Gerichte?",
+        "ro": "Aveți feluri vegane?"
+      },
+      "tags": [
+        "diets",
+        "questions"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "allergies-si-la-pasta-al-pomodoro-e-vegana",
+      "italian": "Sì, la pasta al pomodoro è vegana.",
+      "translation": {
+        "en": "Yes, the pasta with tomato sauce is vegan.",
+        "de": "Ja, die Nudeln mit Tomatensoße sind vegan.",
+        "ro": "Da, pastele cu sos de roșii sunt vegane."
+      },
+      "tags": [
+        "diets",
+        "food"
+      ],
+      "reviewed": true,
+      "note": {
+        "en": "This is true only if the pasta contains no egg and the sauce no butter or cheese. Check before you say yes.",
+        "de": "Das stimmt nur, wenn die Nudeln kein Ei enthalten und die Soße weder Butter noch Käse. Prüfen Sie das, bevor Sie Ja sagen.",
+        "ro": "Este adevărat doar dacă pastele nu conțin ou, iar sosul nu conține unt sau brânză. Verifică înainte să spui da."
+      }
+    },
+    {
+      "id": "allergies-il-brodo-e-vegetale",
+      "italian": "Il brodo è vegetale?",
+      "translation": {
+        "en": "Is it made with vegetable stock?",
+        "de": "Ist das mit Gemüsebrühe gemacht?",
+        "ro": "Este făcut cu supă de legume?"
+      },
+      "tags": [
+        "diets",
+        "questions"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "allergies-no-il-brodo-e-di-carne",
+      "italian": "No, il brodo è di carne.",
+      "translation": {
+        "en": "No, it's meat stock.",
+        "de": "Nein, das ist Fleischbrühe.",
+        "ro": "Nu, supa este de carne."
+      },
+      "tags": [
+        "diets"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "allergies-possiamo-togliere-il-formaggio",
+      "italian": "Possiamo togliere il formaggio.",
+      "translation": {
+        "en": "We can leave out the cheese.",
+        "de": "Wir können den Käse weglassen.",
+        "ro": "Putem scoate brânza."
+      },
+      "tags": [
+        "diets"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "allergies-perfetto-grazie-mille",
+      "italian": "Perfetto, grazie mille.",
+      "translation": {
+        "en": "Perfect, thank you very much.",
+        "de": "Perfekt, vielen Dank.",
+        "ro": "Perfect, mulțumesc mult."
+      },
+      "tags": [
+        "diets"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "allergies-attenzione-allergia-al-tavolo-sei",
+      "italian": "Attenzione, allergia al tavolo sei!",
+      "translation": {
+        "en": "Careful, allergy at table six!",
+        "de": "Achtung, Allergie an Tisch sechs!",
+        "ro": "Atenție, alergie la masa șase!"
+      },
+      "tags": [
+        "kitchen"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "allergies-che-allergia-e",
+      "italian": "Che allergia è?",
+      "translation": {
+        "en": "What allergy is it?",
+        "de": "Welche Allergie ist es?",
+        "ro": "Ce alergie este?"
+      },
+      "tags": [
+        "kitchen",
+        "questions"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "allergies-crostacei-c-e-il-gambero-nel-sugo",
+      "italian": "Crostacei. Ci sono gamberi nel sugo?",
+      "translation": {
+        "en": "Crustaceans. Are there prawns in the sauce?",
+        "de": "Krebstiere. Sind Garnelen in der Soße?",
+        "ro": "Crustacee. Sunt creveți în sos?"
+      },
+      "tags": [
+        "kitchen",
+        "questions"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "allergies-si-faccio-un-sugo-a-parte",
+      "italian": "Sì, faccio un sugo a parte.",
+      "translation": {
+        "en": "Yes, I'll make a separate sauce.",
+        "de": "Ja, ich mache eine eigene Soße.",
+        "ro": "Da, fac un sos separat."
+      },
+      "tags": [
+        "kitchen"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "allergies-questo-piatto-e-per-l-allergico",
+      "italian": "Questo è il piatto senza crostacei, per il tavolo sei.",
+      "translation": {
+        "en": "This is the crustacean-free dish for table six.",
+        "de": "Das ist das Gericht ohne Krebstiere für Tisch sechs.",
+        "ro": "Acesta e felul fără crustacee, pentru masa șase."
+      },
+      "tags": [
+        "kitchen"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "allergies-lo-porto-a-parte-per-sicurezza",
+      "italian": "Lo porto a parte, per sicurezza.",
+      "translation": {
+        "en": "I'll carry it separately, to be safe.",
+        "de": "Ich trage ihn einzeln, zur Sicherheit.",
+        "ro": "O duc separat, pentru siguranță."
+      },
+      "tags": [
+        "kitchen"
+      ],
+      "reviewed": true
+    }
+  ],
+  "dialogues": [
+    {
+      "title": {
+        "en": "A nut allergy",
+        "de": "Eine Nussallergie",
+        "ro": "Alergie la nuci"
+      },
+      "lines": [
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "allergies-ha-allergie-o-intolleranze"
+        },
+        {
+          "speaker": {
+            "en": "Guest",
+            "de": "Gast",
+            "ro": "Client"
+          },
+          "isLearner": false,
+          "phraseId": "allergies-si-ho-un-allergia-alla-frutta-secca"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "allergies-controllo-subito-con-la-cucina"
+        },
+        {
+          "speaker": {
+            "en": "Guest",
+            "de": "Gast",
+            "ro": "Client"
+          },
+          "isLearner": false,
+          "phraseId": "allergies-basta-anche-una-piccola-traccia"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "allergies-allora-il-pesto-non-va-bene-per-lei"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "allergies-questo-piatto-e-senza-frutta-secca"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "The allergen list",
+        "de": "Die Allergenliste",
+        "ro": "Lista alergenilor"
+      },
+      "lines": [
+        {
+          "speaker": {
+            "en": "Guest",
+            "de": "Gast",
+            "ro": "Client"
+          },
+          "isLearner": false,
+          "phraseId": "allergies-avete-la-lista-degli-allergeni"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "allergies-si-gli-allergeni-sono-scritti-sul-menu"
+        },
+        {
+          "speaker": {
+            "en": "Guest",
+            "de": "Gast",
+            "ro": "Client"
+          },
+          "isLearner": false,
+          "phraseId": "allergies-cosa-vuol-dire-il-numero-sette"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "allergies-il-sette-vuol-dire-latte-e-derivati"
+        },
+        {
+          "speaker": {
+            "en": "Guest",
+            "de": "Gast",
+            "ro": "Client"
+          },
+          "isLearner": false,
+          "phraseId": "allergies-nel-dolce-ci-sono-le-uova"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "allergies-si-il-dolce-contiene-uova-e-latte"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Coeliac disease",
+        "de": "Zöliakie",
+        "ro": "Boala celiacă"
+      },
+      "lines": [
+        {
+          "speaker": {
+            "en": "Guest",
+            "de": "Gast",
+            "ro": "Client"
+          },
+          "isLearner": false,
+          "phraseId": "allergies-mia-figlia-e-celiaca"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "allergies-abbiamo-la-pasta-senza-glutine"
+        },
+        {
+          "speaker": {
+            "en": "Guest",
+            "de": "Gast",
+            "ro": "Client"
+          },
+          "isLearner": false,
+          "phraseId": "allergies-la-cuocete-in-una-pentola-separata"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "allergies-si-usiamo-pentole-e-utensili-separati"
+        },
+        {
+          "speaker": {
+            "en": "Guest",
+            "de": "Gast",
+            "ro": "Client"
+          },
+          "isLearner": false,
+          "phraseId": "allergies-e-le-patatine-fritte"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "allergies-no-l-olio-e-lo-stesso-delle-cotolette"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Vegetarian and vegan",
+        "de": "Vegetarisch und vegan",
+        "ro": "Vegetarian și vegan"
+      },
+      "lines": [
+        {
+          "speaker": {
+            "en": "Guest",
+            "de": "Gast",
+            "ro": "Client"
+          },
+          "isLearner": false,
+          "phraseId": "allergies-avete-piatti-vegani"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "allergies-si-la-pasta-al-pomodoro-e-vegana"
+        },
+        {
+          "speaker": {
+            "en": "Guest",
+            "de": "Gast",
+            "ro": "Client"
+          },
+          "isLearner": false,
+          "phraseId": "allergies-il-brodo-e-vegetale"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "allergies-no-il-brodo-e-di-carne"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "allergies-possiamo-togliere-il-formaggio"
+        },
+        {
+          "speaker": {
+            "en": "Guest",
+            "de": "Gast",
+            "ro": "Client"
+          },
+          "isLearner": false,
+          "phraseId": "allergies-perfetto-grazie-mille"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Telling the kitchen",
+        "de": "Der Küche Bescheid geben",
+        "ro": "Anunțarea bucătăriei"
+      },
+      "lines": [
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "allergies-attenzione-allergia-al-tavolo-sei"
+        },
+        {
+          "speaker": {
+            "en": "Kitchen",
+            "de": "Küche",
+            "ro": "Bucătărie"
+          },
+          "isLearner": false,
+          "phraseId": "allergies-che-allergia-e"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "allergies-crostacei-c-e-il-gambero-nel-sugo"
+        },
+        {
+          "speaker": {
+            "en": "Kitchen",
+            "de": "Küche",
+            "ro": "Bucătărie"
+          },
+          "isLearner": false,
+          "phraseId": "allergies-si-faccio-un-sugo-a-parte"
+        },
+        {
+          "speaker": {
+            "en": "Kitchen",
+            "de": "Küche",
+            "ro": "Bucătărie"
+          },
+          "isLearner": false,
+          "phraseId": "allergies-questo-piatto-e-per-l-allergico"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "allergies-lo-porto-a-parte-per-sicurezza"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,732 @@
+{
+  "$schema": "../schema.json",
+  "id": "orders",
+  "order": 3,
+  "level": "A1",
+  "icon": "📝",
+  "title": {
+    "en": "Taking orders",
+    "de": "Bestellungen aufnehmen",
+    "ro": "Preluarea comenzilor"
+  },
+  "phrases": [
+    {
+      "id": "orders-ecco-il-menu",
+      "italian": "Ecco il menù.",
+      "translation": {
+        "en": "Here's the menu.",
+        "de": "Hier ist die Speisekarte.",
+        "ro": "Poftiți meniul."
+      },
+      "tags": [
+        "ordering"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "orders-cosa-vi-porto-da-bere",
+      "italian": "Cosa vi porto da bere?",
+      "translation": {
+        "en": "What can I bring you to drink?",
+        "de": "Was darf ich Ihnen zu trinken bringen?",
+        "ro": "Ce vă aduc de băut?"
+      },
+      "tags": [
+        "drinks",
+        "questions"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "orders-una-bottiglia-d-acqua-per-favore",
+      "italian": "Una bottiglia d'acqua, per favore.",
+      "translation": {
+        "en": "A bottle of water, please.",
+        "de": "Eine Flasche Wasser, bitte.",
+        "ro": "O sticlă de apă, vă rog."
+      },
+      "tags": [
+        "drinks"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "orders-naturale-o-frizzante",
+      "italian": "Naturale o frizzante?",
+      "translation": {
+        "en": "Still or sparkling?",
+        "de": "Still oder mit Kohlensäure?",
+        "ro": "Plată sau minerală?"
+      },
+      "tags": [
+        "drinks",
+        "questions"
+      ],
+      "reviewed": true,
+      "note": {
+        "en": "In the North you also hear “liscia” for still and “gassata” for sparkling.",
+        "de": "Im Norden hört man auch „liscia“ für still und „gassata“ für Wasser mit Kohlensäure.",
+        "ro": "În nord se aude și „liscia” pentru apă plată și „gassata” pentru apă carbogazoasă."
+      }
+    },
+    {
+      "id": "orders-frizzante-e-mezzo-litro-di-rosso-della-casa",
+      "italian": "Frizzante, e mezzo litro di rosso della casa.",
+      "translation": {
+        "en": "Sparkling, and half a litre of the house red.",
+        "de": "Mit Kohlensäure, und einen halben Liter roten Hauswein.",
+        "ro": "Minerală, și o jumătate de litru de vin roșu al casei."
+      },
+      "tags": [
+        "drinks"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "orders-arrivo-subito",
+      "italian": "Arrivo subito.",
+      "translation": {
+        "en": "I'll be right with you.",
+        "de": "Ich bin gleich bei Ihnen.",
+        "ro": "Vin imediat."
+      },
+      "tags": [
+        "ordering"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "orders-siete-pronti-per-ordinare",
+      "italian": "Siete pronti per ordinare?",
+      "translation": {
+        "en": "Are you ready to order?",
+        "de": "Möchten Sie schon bestellen?",
+        "ro": "Sunteți gata să comandați?"
+      },
+      "tags": [
+        "ordering",
+        "questions"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "orders-ancora-un-minuto-per-favore",
+      "italian": "Ancora un minuto, per favore.",
+      "translation": {
+        "en": "One more minute, please.",
+        "de": "Noch eine Minute, bitte.",
+        "ro": "Încă un minut, vă rog."
+      },
+      "tags": [
+        "ordering"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "orders-certo-fate-con-calma",
+      "italian": "Certo, fate con calma.",
+      "translation": {
+        "en": "Of course, take your time.",
+        "de": "Natürlich, lassen Sie sich Zeit.",
+        "ro": "Sigur, nu vă grăbiți."
+      },
+      "tags": [
+        "ordering"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "orders-io-prendo-gli-spaghetti-alle-vongole",
+      "italian": "Io prendo gli spaghetti alle vongole.",
+      "translation": {
+        "en": "I'll have the spaghetti with clams.",
+        "de": "Ich nehme die Spaghetti mit Venusmuscheln.",
+        "ro": "Eu iau spaghetele cu scoici."
+      },
+      "tags": [
+        "ordering",
+        "food"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "orders-e-per-lei-signora",
+      "italian": "E per Lei, signora?",
+      "translation": {
+        "en": "And for you, madam?",
+        "de": "Und für Sie?",
+        "ro": "Și pentru dumneavoastră, doamnă?"
+      },
+      "tags": [
+        "ordering",
+        "questions"
+      ],
+      "reviewed": true,
+      "note": {
+        "en": "With guests use “Lei” for one person and “voi” for a group. Between colleagues “tu” is normal.",
+        "de": "Bei Gästen sagt man „Lei“ zu einer Person und „voi“ zu einer Gruppe. Unter Kollegen ist „tu“ üblich.",
+        "ro": "Cu clienții se folosește „Lei” pentru o persoană și „voi” pentru un grup. Între colegi se spune de obicei „tu”."
+      }
+    },
+    {
+      "id": "orders-per-me-una-bistecca-con-patate-al-forno",
+      "italian": "Per me una bistecca con patate al forno.",
+      "translation": {
+        "en": "A steak with roast potatoes for me.",
+        "de": "Für mich ein Steak mit Ofenkartoffeln.",
+        "ro": "Pentru mine o friptură de vită cu cartofi la cuptor."
+      },
+      "tags": [
+        "ordering",
+        "food"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "orders-come-la-vuole-la-bistecca",
+      "italian": "Come la vuole, la bistecca?",
+      "translation": {
+        "en": "How would you like your steak?",
+        "de": "Wie möchten Sie das Steak?",
+        "ro": "Cum doriți friptura?"
+      },
+      "tags": [
+        "food",
+        "questions"
+      ],
+      "reviewed": true,
+      "note": {
+        "en": "The answers to expect: “al sangue” (rare), “media” (medium), “ben cotta” (well done). In smarter restaurants you can ask “Che cottura preferisce?”.",
+        "de": "Mögliche Antworten: „al sangue“ (blutig), „media“ (medium), „ben cotta“ (durchgebraten). In gehobenen Restaurants fragt man auch „Che cottura preferisce?“.",
+        "ro": "Răspunsuri posibile: „al sangue” (în sânge), „media” (medie), „ben cotta” (bine făcută). În restaurantele mai elegante poți întreba „Che cottura preferisce?”."
+      }
+    },
+    {
+      "id": "orders-media-per-favore",
+      "italian": "Media, per favore.",
+      "translation": {
+        "en": "Medium, please.",
+        "de": "Medium, bitte.",
+        "ro": "Medie, vă rog."
+      },
+      "tags": [
+        "food"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "orders-vuole-un-contorno",
+      "italian": "Vuole un contorno?",
+      "translation": {
+        "en": "Would you like a side dish?",
+        "de": "Möchten Sie eine Beilage?",
+        "ro": "Doriți o garnitură?"
+      },
+      "tags": [
+        "food",
+        "questions"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "orders-si-un-insalata-mista",
+      "italian": "Sì, un'insalata mista.",
+      "translation": {
+        "en": "Yes, a mixed salad.",
+        "de": "Ja, einen gemischten Salat.",
+        "ro": "Da, o salată asortată."
+      },
+      "tags": [
+        "food"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "orders-portiamo-tutto-insieme",
+      "italian": "Portiamo tutto insieme?",
+      "translation": {
+        "en": "Shall we bring everything together?",
+        "de": "Sollen wir alles zusammen bringen?",
+        "ro": "Aducem totul împreună?"
+      },
+      "tags": [
+        "ordering",
+        "questions"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "orders-no-prima-gli-antipasti",
+      "italian": "No, prima gli spaghetti, poi la bistecca.",
+      "translation": {
+        "en": "No, the spaghetti first, then the steak.",
+        "de": "Nein, zuerst die Spaghetti, dann das Steak.",
+        "ro": "Nu, mai întâi spaghetele, apoi friptura."
+      },
+      "tags": [
+        "ordering"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "orders-ripeto-l-ordine-due-lasagne-e-un-insalata",
+      "italian": "Ripeto l'ordine: due lasagne e un'insalata.",
+      "translation": {
+        "en": "I'll repeat the order: two lasagnes and a salad.",
+        "de": "Ich wiederhole: zweimal Lasagne und ein Salat.",
+        "ro": "Repet comanda: două lasagne și o salată."
+      },
+      "tags": [
+        "ordering"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "orders-esatto-puo-togliere-la-cipolla",
+      "italian": "Esatto. Può togliere la cipolla?",
+      "translation": {
+        "en": "That's right. Can you leave out the onion?",
+        "de": "Genau. Können Sie die Zwiebeln weglassen?",
+        "ro": "Exact. Puteți scoate ceapa?"
+      },
+      "tags": [
+        "requests"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "orders-certo-senza-cipolla",
+      "italian": "Certo, senza cipolla.",
+      "translation": {
+        "en": "Of course, without onion.",
+        "de": "Natürlich, ohne Zwiebeln.",
+        "ro": "Sigur, fără ceapă."
+      },
+      "tags": [
+        "requests"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "orders-desidera-altro",
+      "italian": "Desidera altro?",
+      "translation": {
+        "en": "Would you like anything else?",
+        "de": "Möchten Sie noch etwas?",
+        "ro": "Mai doriți ceva?"
+      },
+      "tags": [
+        "ordering",
+        "questions"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "orders-no-basta-cosi-grazie",
+      "italian": "No, basta così, grazie.",
+      "translation": {
+        "en": "No, that's all, thanks.",
+        "de": "Nein, das ist alles, danke.",
+        "ro": "Nu, atât, mulțumesc."
+      },
+      "tags": [
+        "ordering"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "orders-ecco-a-voi-buon-appetito",
+      "italian": "Ecco a voi. Buon appetito!",
+      "translation": {
+        "en": "Here you are. Enjoy your meal!",
+        "de": "Bitte schön. Guten Appetit!",
+        "ro": "Poftiți. Poftă bună!"
+      },
+      "tags": [
+        "serving"
+      ],
+      "reviewed": true,
+      "note": {
+        "en": "“Buon appetito” is normal in most restaurants. Some elegant places prefer not to say it, so do as your colleagues do.",
+        "de": "„Buon appetito“ ist in den meisten Restaurants üblich. In manchen eleganten Lokalen sagt man es lieber nicht: Richten Sie sich nach den Kollegen.",
+        "ro": "„Buon appetito” este normal în majoritatea restaurantelor. În unele localuri elegante se evită, așa că fă ca și colegii tăi."
+      }
+    },
+    {
+      "id": "orders-tutto-bene",
+      "italian": "Tutto bene?",
+      "translation": {
+        "en": "Is everything all right?",
+        "de": "Ist alles in Ordnung?",
+        "ro": "Totul este în regulă?"
+      },
+      "tags": [
+        "serving",
+        "questions"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "orders-si-e-buonissimo",
+      "italian": "Sì, è buonissimo!",
+      "translation": {
+        "en": "Yes, it's delicious!",
+        "de": "Ja, es ist köstlich!",
+        "ro": "Da, este delicios!"
+      },
+      "tags": [
+        "serving"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "orders-posso-portare-via-i-piatti",
+      "italian": "Posso portare via i piatti?",
+      "translation": {
+        "en": "May I take the plates away?",
+        "de": "Darf ich abräumen?",
+        "ro": "Pot să strâng farfuriile?"
+      },
+      "tags": [
+        "serving",
+        "questions"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "orders-si-grazie-ci-porta-il-menu-dei-dolci",
+      "italian": "Sì, grazie. Ci porta il menù dei dolci?",
+      "translation": {
+        "en": "Yes, thank you. Could you bring us the dessert menu?",
+        "de": "Ja, danke. Bringen Sie uns die Dessertkarte?",
+        "ro": "Da, mulțumim. Ne aduceți meniul de deserturi?"
+      },
+      "tags": [
+        "serving",
+        "questions"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "orders-il-tiramisu-lo-facciamo-noi",
+      "italian": "Il tiramisù lo facciamo noi.",
+      "translation": {
+        "en": "We make the tiramisu ourselves.",
+        "de": "Das Tiramisu machen wir selbst.",
+        "ro": "Tiramisu îl facem noi."
+      },
+      "tags": [
+        "food"
+      ],
+      "reviewed": true
+    }
+  ],
+  "dialogues": [
+    {
+      "title": {
+        "en": "Drinks first",
+        "de": "Zuerst die Getränke",
+        "ro": "Mai întâi băuturile"
+      },
+      "lines": [
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "orders-ecco-il-menu"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "orders-cosa-vi-porto-da-bere"
+        },
+        {
+          "speaker": {
+            "en": "Guest",
+            "de": "Gast",
+            "ro": "Client"
+          },
+          "isLearner": false,
+          "phraseId": "orders-una-bottiglia-d-acqua-per-favore"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "orders-naturale-o-frizzante"
+        },
+        {
+          "speaker": {
+            "en": "Guest",
+            "de": "Gast",
+            "ro": "Client"
+          },
+          "isLearner": false,
+          "phraseId": "orders-frizzante-e-mezzo-litro-di-rosso-della-casa"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "orders-arrivo-subito"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "The order",
+        "de": "Die Bestellung",
+        "ro": "Comanda"
+      },
+      "lines": [
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "orders-siete-pronti-per-ordinare"
+        },
+        {
+          "speaker": {
+            "en": "Guest",
+            "de": "Gast",
+            "ro": "Client"
+          },
+          "isLearner": false,
+          "phraseId": "orders-ancora-un-minuto-per-favore"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "orders-certo-fate-con-calma"
+        },
+        {
+          "speaker": {
+            "en": "Guest",
+            "de": "Gast",
+            "ro": "Client"
+          },
+          "isLearner": false,
+          "phraseId": "orders-io-prendo-gli-spaghetti-alle-vongole"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "orders-e-per-lei-signora"
+        },
+        {
+          "speaker": {
+            "en": "Guest",
+            "de": "Gast",
+            "ro": "Client"
+          },
+          "isLearner": false,
+          "phraseId": "orders-per-me-una-bistecca-con-patate-al-forno"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Details",
+        "de": "Genau nachfragen",
+        "ro": "Detalii"
+      },
+      "lines": [
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "orders-come-la-vuole-la-bistecca"
+        },
+        {
+          "speaker": {
+            "en": "Guest",
+            "de": "Gast",
+            "ro": "Client"
+          },
+          "isLearner": false,
+          "phraseId": "orders-media-per-favore"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "orders-vuole-un-contorno"
+        },
+        {
+          "speaker": {
+            "en": "Guest",
+            "de": "Gast",
+            "ro": "Client"
+          },
+          "isLearner": false,
+          "phraseId": "orders-si-un-insalata-mista"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "orders-portiamo-tutto-insieme"
+        },
+        {
+          "speaker": {
+            "en": "Guest",
+            "de": "Gast",
+            "ro": "Client"
+          },
+          "isLearner": false,
+          "phraseId": "orders-no-prima-gli-antipasti"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Repeating the order",
+        "de": "Die Bestellung wiederholen",
+        "ro": "Repetarea comenzii"
+      },
+      "lines": [
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "orders-ripeto-l-ordine-due-lasagne-e-un-insalata"
+        },
+        {
+          "speaker": {
+            "en": "Guest",
+            "de": "Gast",
+            "ro": "Client"
+          },
+          "isLearner": false,
+          "phraseId": "orders-esatto-puo-togliere-la-cipolla"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "orders-certo-senza-cipolla"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "orders-desidera-altro"
+        },
+        {
+          "speaker": {
+            "en": "Guest",
+            "de": "Gast",
+            "ro": "Client"
+          },
+          "isLearner": false,
+          "phraseId": "orders-no-basta-cosi-grazie"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "During the meal",
+        "de": "Während des Essens",
+        "ro": "În timpul mesei"
+      },
+      "lines": [
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "orders-ecco-a-voi-buon-appetito"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "orders-tutto-bene"
+        },
+        {
+          "speaker": {
+            "en": "Guest",
+            "de": "Gast",
+            "ro": "Client"
+          },
+          "isLearner": false,
+          "phraseId": "orders-si-e-buonissimo"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "orders-posso-portare-via-i-piatti"
+        },
+        {
+          "speaker": {
+            "en": "Guest",
+            "de": "Gast",
+            "ro": "Client"
+          },
+          "isLearner": false,
+          "phraseId": "orders-si-grazie-ci-porta-il-menu-dei-dolci"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "orders-il-tiramisu-lo-facciamo-noi"
+        }
+      ]
+    }
+  ]
+}

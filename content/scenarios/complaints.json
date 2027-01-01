@@ -1,0 +1,706 @@
+{
+  "$schema": "../schema.json",
+  "id": "complaints",
+  "order": 7,
+  "level": "A2",
+  "icon": "😟",
+  "title": {
+    "en": "Problems and complaints",
+    "de": "Probleme und Reklamationen",
+    "ro": "Probleme și reclamații"
+  },
+  "phrases": [
+    {
+      "id": "complaints-scusi-la-pasta-e-fredda",
+      "italian": "Scusi, la pasta è fredda.",
+      "translation": {
+        "en": "Excuse me, the pasta is cold.",
+        "de": "Entschuldigung, die Nudeln sind kalt.",
+        "ro": "Nu vă supărați, pastele sunt reci."
+      },
+      "tags": [
+        "food"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "complaints-mi-scusi-la-faccio-rifare-subito",
+      "italian": "Mi scusi, la faccio rifare subito.",
+      "translation": {
+        "en": "I'm sorry, I'll have it made again right away.",
+        "de": "Entschuldigen Sie, ich lasse sie sofort neu machen.",
+        "ro": "Mă scuzați, cer imediat să fie refăcute."
+      },
+      "tags": [
+        "apologising"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "complaints-quanto-devo-aspettare",
+      "italian": "Quanto devo aspettare?",
+      "translation": {
+        "en": "How long do I have to wait?",
+        "de": "Wie lange muss ich warten?",
+        "ro": "Cât trebuie să aștept?"
+      },
+      "tags": [
+        "waiting",
+        "questions"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "complaints-solo-cinque-minuti",
+      "italian": "Solo cinque minuti.",
+      "translation": {
+        "en": "Only five minutes.",
+        "de": "Nur fünf Minuten.",
+        "ro": "Doar cinci minute."
+      },
+      "tags": [
+        "waiting"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "complaints-intanto-le-porto-un-po-di-pane",
+      "italian": "Intanto Le porto un po' di pane.",
+      "translation": {
+        "en": "In the meantime I'll bring you some bread.",
+        "de": "Ich bringe Ihnen inzwischen etwas Brot.",
+        "ro": "Între timp vă aduc puțină pâine."
+      },
+      "tags": [
+        "solving"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "complaints-va-bene-grazie",
+      "italian": "Va bene, grazie.",
+      "translation": {
+        "en": "All right, thank you.",
+        "de": "In Ordnung, danke.",
+        "ro": "Bine, mulțumesc."
+      },
+      "tags": [
+        "solving"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "complaints-non-e-quello-che-ho-ordinato",
+      "italian": "Non è quello che ho ordinato.",
+      "translation": {
+        "en": "This isn't what I ordered.",
+        "de": "Das habe ich nicht bestellt.",
+        "ro": "Nu este ce am comandat."
+      },
+      "tags": [
+        "food"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "complaints-mi-dispiace-e-un-errore-nostro",
+      "italian": "Mi dispiace, è un errore nostro.",
+      "translation": {
+        "en": "I'm sorry, it's our mistake.",
+        "de": "Es tut mir leid, das ist unser Fehler.",
+        "ro": "Îmi pare rău, este greșeala noastră."
+      },
+      "tags": [
+        "apologising"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "complaints-che-cosa-aveva-ordinato",
+      "italian": "Che cosa aveva ordinato?",
+      "translation": {
+        "en": "What did you order?",
+        "de": "Was hatten Sie bestellt?",
+        "ro": "Ce ați comandat?"
+      },
+      "tags": [
+        "solving",
+        "questions"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "complaints-il-pollo-non-il-pesce",
+      "italian": "Il pollo, non il pesce.",
+      "translation": {
+        "en": "The chicken, not the fish.",
+        "de": "Das Hähnchen, nicht den Fisch.",
+        "ro": "Puiul, nu peștele."
+      },
+      "tags": [
+        "food"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "complaints-glielo-cambio-immediatamente",
+      "italian": "Glielo cambio immediatamente.",
+      "translation": {
+        "en": "I'll change it for you immediately.",
+        "de": "Ich tausche es sofort aus.",
+        "ro": "Vi-l schimb imediat."
+      },
+      "tags": [
+        "solving"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "complaints-aspettiamo-da-quaranta-minuti",
+      "italian": "Aspettiamo da quaranta minuti!",
+      "translation": {
+        "en": "We've been waiting for forty minutes!",
+        "de": "Wir warten schon vierzig Minuten!",
+        "ro": "Așteptăm de patruzeci de minute!"
+      },
+      "tags": [
+        "waiting"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "complaints-avete-ragione-vi-chiedo-scusa",
+      "italian": "Avete ragione, vi chiedo scusa.",
+      "translation": {
+        "en": "You're right, I apologise.",
+        "de": "Sie haben recht, ich bitte um Entschuldigung.",
+        "ro": "Aveți dreptate, vă cer scuze."
+      },
+      "tags": [
+        "apologising"
+      ],
+      "reviewed": true,
+      "note": {
+        "en": "“Ha ragione” (to one person) or “avete ragione” (to a group) calms things down better than an explanation.",
+        "de": "„Ha ragione“ (zu einer Person) oder „avete ragione“ (zu mehreren) beruhigt besser als eine Erklärung.",
+        "ro": "„Ha ragione” (unei persoane) sau „avete ragione” (unui grup) calmează mai bine decât o explicație."
+      }
+    },
+    {
+      "id": "complaints-stasera-la-cucina-e-molto-piena",
+      "italian": "Stasera c'è molta gente e la cucina è un po' indietro.",
+      "translation": {
+        "en": "We're very busy tonight and the kitchen is a bit behind.",
+        "de": "Heute Abend ist viel los, und die Küche ist etwas im Rückstand.",
+        "ro": "În seara asta e foarte aglomerat și bucătăria a rămas puțin în urmă."
+      },
+      "tags": [
+        "waiting"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "complaints-vado-a-controllare-a-che-punto-e",
+      "italian": "Vado a controllare a che punto è.",
+      "translation": {
+        "en": "I'll go and check how it's coming along.",
+        "de": "Ich sehe nach, wie weit es ist.",
+        "ro": "Merg să verific în ce stadiu este."
+      },
+      "tags": [
+        "solving"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "complaints-i-vostri-piatti-escono-adesso",
+      "italian": "I vostri piatti stanno arrivando.",
+      "translation": {
+        "en": "Your dishes are on their way.",
+        "de": "Ihre Gerichte kommen gleich.",
+        "ro": "Mâncărurile dumneavoastră vin imediat."
+      },
+      "tags": [
+        "solving"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "complaints-finalmente",
+      "italian": "Finalmente!",
+      "translation": {
+        "en": "At last!",
+        "de": "Endlich!",
+        "ro": "În sfârșit!"
+      },
+      "tags": [
+        "waiting"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "complaints-il-bicchiere-e-sporco",
+      "italian": "Il bicchiere è sporco.",
+      "translation": {
+        "en": "The glass is dirty.",
+        "de": "Das Glas ist schmutzig.",
+        "ro": "Paharul este murdar."
+      },
+      "tags": [
+        "table"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "complaints-mi-scusi-ne-porto-uno-pulito",
+      "italian": "Mi scusi, ne porto uno pulito.",
+      "translation": {
+        "en": "I'm sorry, I'll bring a clean one.",
+        "de": "Entschuldigen Sie, ich bringe ein sauberes.",
+        "ro": "Mă scuzați, aduc unul curat."
+      },
+      "tags": [
+        "apologising"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "complaints-mi-e-caduta-la-forchetta",
+      "italian": "Mi è caduta la forchetta.",
+      "translation": {
+        "en": "I dropped my fork.",
+        "de": "Mir ist die Gabel heruntergefallen.",
+        "ro": "Mi-a căzut furculița."
+      },
+      "tags": [
+        "table"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "complaints-nessun-problema-ne-porto-un-altra",
+      "italian": "Nessun problema, ne porto un'altra.",
+      "translation": {
+        "en": "No problem, I'll bring another one.",
+        "de": "Kein Problem, ich bringe eine neue.",
+        "ro": "Nicio problemă, aduc alta."
+      },
+      "tags": [
+        "solving"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "complaints-ho-rovesciato-il-vino",
+      "italian": "Ho rovesciato il vino!",
+      "translation": {
+        "en": "I've spilled the wine!",
+        "de": "Ich habe den Wein verschüttet!",
+        "ro": "Am vărsat vinul!"
+      },
+      "tags": [
+        "table"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "complaints-non-si-preoccupi-pulisco-io",
+      "italian": "Non si preoccupi, pulisco io.",
+      "translation": {
+        "en": "Don't worry, I'll clean it up.",
+        "de": "Keine Sorge, ich mache das sauber.",
+        "ro": "Nu vă faceți griji, curăț eu."
+      },
+      "tags": [
+        "solving"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "complaints-vorrei-parlare-con-il-responsabile",
+      "italian": "Vorrei parlare con il responsabile.",
+      "translation": {
+        "en": "I'd like to speak to the manager.",
+        "de": "Ich möchte mit dem Verantwortlichen sprechen.",
+        "ro": "Aș dori să vorbesc cu managerul."
+      },
+      "tags": [
+        "manager"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "complaints-lo-chiamo-subito",
+      "italian": "Lo chiamo subito.",
+      "translation": {
+        "en": "I'll call him right away.",
+        "de": "Ich rufe ihn sofort.",
+        "ro": "Îl chem imediat."
+      },
+      "tags": [
+        "manager"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "complaints-buonasera-sono-il-responsabile-mi-dica",
+      "italian": "Buonasera, sono il responsabile. Mi dica.",
+      "translation": {
+        "en": "Good evening, I'm the manager. How can I help?",
+        "de": "Guten Abend, ich bin der Verantwortliche. Was kann ich für Sie tun?",
+        "ro": "Bună seara, eu sunt managerul. Spuneți-mi."
+      },
+      "tags": [
+        "manager"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "complaints-la-carne-era-cruda",
+      "italian": "La carne era cruda.",
+      "translation": {
+        "en": "The meat was raw.",
+        "de": "Das Fleisch war roh.",
+        "ro": "Carnea era crudă."
+      },
+      "tags": [
+        "food"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "complaints-questo-piatto-lo-offriamo-noi",
+      "italian": "Questo piatto lo offriamo noi.",
+      "translation": {
+        "en": "This dish is on the house.",
+        "de": "Dieses Gericht geht aufs Haus.",
+        "ro": "Acest fel este din partea casei."
+      },
+      "tags": [
+        "solving"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "complaints-vi-offriamo-anche-il-dolce",
+      "italian": "Vi offriamo anche il dolce.",
+      "translation": {
+        "en": "Dessert is on us too.",
+        "de": "Das Dessert geht auch auf uns.",
+        "ro": "Vă oferim și desertul."
+      },
+      "tags": [
+        "solving"
+      ],
+      "reviewed": true
+    }
+  ],
+  "dialogues": [
+    {
+      "title": {
+        "en": "A cold dish",
+        "de": "Ein kaltes Gericht",
+        "ro": "O mâncare rece"
+      },
+      "lines": [
+        {
+          "speaker": {
+            "en": "Guest",
+            "de": "Gast",
+            "ro": "Client"
+          },
+          "isLearner": false,
+          "phraseId": "complaints-scusi-la-pasta-e-fredda"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "complaints-mi-scusi-la-faccio-rifare-subito"
+        },
+        {
+          "speaker": {
+            "en": "Guest",
+            "de": "Gast",
+            "ro": "Client"
+          },
+          "isLearner": false,
+          "phraseId": "complaints-quanto-devo-aspettare"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "complaints-solo-cinque-minuti"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "complaints-intanto-le-porto-un-po-di-pane"
+        },
+        {
+          "speaker": {
+            "en": "Guest",
+            "de": "Gast",
+            "ro": "Client"
+          },
+          "isLearner": false,
+          "phraseId": "complaints-va-bene-grazie"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "The wrong order",
+        "de": "Die falsche Bestellung",
+        "ro": "Comanda greșită"
+      },
+      "lines": [
+        {
+          "speaker": {
+            "en": "Guest",
+            "de": "Gast",
+            "ro": "Client"
+          },
+          "isLearner": false,
+          "phraseId": "complaints-non-e-quello-che-ho-ordinato"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "complaints-mi-dispiace-e-un-errore-nostro"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "complaints-che-cosa-aveva-ordinato"
+        },
+        {
+          "speaker": {
+            "en": "Guest",
+            "de": "Gast",
+            "ro": "Client"
+          },
+          "isLearner": false,
+          "phraseId": "complaints-il-pollo-non-il-pesce"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "complaints-glielo-cambio-immediatamente"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "A long wait",
+        "de": "Lange Wartezeit",
+        "ro": "O așteptare lungă"
+      },
+      "lines": [
+        {
+          "speaker": {
+            "en": "Guest",
+            "de": "Gast",
+            "ro": "Client"
+          },
+          "isLearner": false,
+          "phraseId": "complaints-aspettiamo-da-quaranta-minuti"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "complaints-avete-ragione-vi-chiedo-scusa"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "complaints-stasera-la-cucina-e-molto-piena"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "complaints-vado-a-controllare-a-che-punto-e"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "complaints-i-vostri-piatti-escono-adesso"
+        },
+        {
+          "speaker": {
+            "en": "Guest",
+            "de": "Gast",
+            "ro": "Client"
+          },
+          "isLearner": false,
+          "phraseId": "complaints-finalmente"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Small accidents",
+        "de": "Kleine Missgeschicke",
+        "ro": "Mici accidente"
+      },
+      "lines": [
+        {
+          "speaker": {
+            "en": "Guest",
+            "de": "Gast",
+            "ro": "Client"
+          },
+          "isLearner": false,
+          "phraseId": "complaints-il-bicchiere-e-sporco"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "complaints-mi-scusi-ne-porto-uno-pulito"
+        },
+        {
+          "speaker": {
+            "en": "Guest",
+            "de": "Gast",
+            "ro": "Client"
+          },
+          "isLearner": false,
+          "phraseId": "complaints-mi-e-caduta-la-forchetta"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "complaints-nessun-problema-ne-porto-un-altra"
+        },
+        {
+          "speaker": {
+            "en": "Guest",
+            "de": "Gast",
+            "ro": "Client"
+          },
+          "isLearner": false,
+          "phraseId": "complaints-ho-rovesciato-il-vino"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "complaints-non-si-preoccupi-pulisco-io"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Asking for the manager",
+        "de": "Der Gast möchte den Chef sprechen",
+        "ro": "Clientul cere managerul"
+      },
+      "lines": [
+        {
+          "speaker": {
+            "en": "Guest",
+            "de": "Gast",
+            "ro": "Client"
+          },
+          "isLearner": false,
+          "phraseId": "complaints-vorrei-parlare-con-il-responsabile"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "complaints-lo-chiamo-subito"
+        },
+        {
+          "speaker": {
+            "en": "Manager",
+            "de": "Manager",
+            "ro": "Manager"
+          },
+          "isLearner": false,
+          "phraseId": "complaints-buonasera-sono-il-responsabile-mi-dica"
+        },
+        {
+          "speaker": {
+            "en": "Guest",
+            "de": "Gast",
+            "ro": "Client"
+          },
+          "isLearner": false,
+          "phraseId": "complaints-la-carne-era-cruda"
+        },
+        {
+          "speaker": {
+            "en": "Manager",
+            "de": "Manager",
+            "ro": "Manager"
+          },
+          "isLearner": false,
+          "phraseId": "complaints-questo-piatto-lo-offriamo-noi"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "complaints-vi-offriamo-anche-il-dolce"
+        }
+      ]
+    }
+  ]
+}

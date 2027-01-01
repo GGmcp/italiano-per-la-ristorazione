@@ -1,0 +1,773 @@
+{
+  "$schema": "../schema.json",
+  "id": "bill",
+  "order": 8,
+  "level": "A1",
+  "icon": "💶",
+  "title": {
+    "en": "The bill and paying",
+    "de": "Rechnung und Bezahlung",
+    "ro": "Nota și plata"
+  },
+  "phrases": [
+    {
+      "id": "bill-il-conto-per-favore",
+      "italian": "Il conto, per favore.",
+      "translation": {
+        "en": "The bill, please.",
+        "de": "Die Rechnung, bitte.",
+        "ro": "Nota, vă rog."
+      },
+      "tags": [
+        "paying"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "bill-ve-lo-porto-subito",
+      "italian": "Ve lo porto subito.",
+      "translation": {
+        "en": "I'll bring it to you right away.",
+        "de": "Ich bringe sie Ihnen sofort.",
+        "ro": "V-o aduc imediat."
+      },
+      "tags": [
+        "paying"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "bill-ecco-il-conto-sono-quarantotto-euro",
+      "italian": "Ecco il conto. Sono quarantotto euro.",
+      "translation": {
+        "en": "Here's the bill. That's forty-eight euros.",
+        "de": "Hier ist die Rechnung. Das macht achtundvierzig Euro.",
+        "ro": "Poftiți nota. Patruzeci și opt de euro."
+      },
+      "tags": [
+        "paying"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "bill-come-desidera-pagare",
+      "italian": "Come desidera pagare?",
+      "translation": {
+        "en": "How would you like to pay?",
+        "de": "Wie möchten Sie zahlen?",
+        "ro": "Cum doriți să plătiți?"
+      },
+      "tags": [
+        "paying",
+        "questions"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "bill-in-contanti",
+      "italian": "In contanti.",
+      "translation": {
+        "en": "In cash.",
+        "de": "Bar.",
+        "ro": "În numerar."
+      },
+      "tags": [
+        "paying"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "bill-ha-cinque-euro-spiccioli",
+      "italian": "Ha per caso degli spiccioli?",
+      "translation": {
+        "en": "Do you have any coins, by any chance?",
+        "de": "Haben Sie es vielleicht klein?",
+        "ro": "Aveți cumva mărunt?"
+      },
+      "tags": [
+        "paying",
+        "questions"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "bill-posso-pagare-con-la-carta",
+      "italian": "Posso pagare con la carta?",
+      "translation": {
+        "en": "Can I pay by card?",
+        "de": "Kann ich mit Karte zahlen?",
+        "ro": "Pot plăti cu cardul?"
+      },
+      "tags": [
+        "card",
+        "questions"
+      ],
+      "reviewed": true,
+      "note": {
+        "en": "Businesses must accept card payments, even for small amounts.",
+        "de": "Betriebe müssen Kartenzahlung annehmen, auch bei kleinen Beträgen.",
+        "ro": "Localurile trebuie să accepte plata cu cardul, chiar și pentru sume mici."
+      }
+    },
+    {
+      "id": "bill-certo-porto-il-pos-al-tavolo",
+      "italian": "Certo, porto il POS al tavolo.",
+      "translation": {
+        "en": "Of course, I'll bring the card machine to the table.",
+        "de": "Natürlich, ich bringe das Kartengerät an den Tisch.",
+        "ro": "Sigur, aduc POS-ul la masă."
+      },
+      "tags": [
+        "card"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "bill-avvicini-la-carta-qui-per-favore",
+      "italian": "Avvicini la carta qui, per favore.",
+      "translation": {
+        "en": "Tap your card here, please.",
+        "de": "Halten Sie die Karte bitte hierhin.",
+        "ro": "Apropiați cardul aici, vă rog."
+      },
+      "tags": [
+        "card"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "bill-inserisca-il-pin-per-favore",
+      "italian": "Inserisca il PIN, per favore.",
+      "translation": {
+        "en": "Enter your PIN, please.",
+        "de": "Geben Sie bitte die PIN ein.",
+        "ro": "Introduceți codul PIN, vă rog."
+      },
+      "tags": [
+        "card"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "bill-la-carta-non-funziona-ne-ha-un-altra",
+      "italian": "La carta non funziona. Ne ha un'altra?",
+      "translation": {
+        "en": "The card isn't working. Do you have another one?",
+        "de": "Die Karte funktioniert nicht. Haben Sie eine andere?",
+        "ro": "Cardul nu funcționează. Aveți altul?"
+      },
+      "tags": [
+        "card",
+        "questions"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "bill-si-provi-con-questa",
+      "italian": "Sì, provi con questa.",
+      "translation": {
+        "en": "Yes, try this one.",
+        "de": "Ja, versuchen Sie es mit dieser.",
+        "ro": "Da, încercați cu acesta."
+      },
+      "tags": [
+        "card"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "bill-pagamento-riuscito-grazie",
+      "italian": "Perfetto, è andato a buon fine. Grazie.",
+      "translation": {
+        "en": "Perfect, it went through. Thank you.",
+        "de": "Perfekt, hat geklappt. Danke.",
+        "ro": "Perfect, plata a trecut. Mulțumesc."
+      },
+      "tags": [
+        "card"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "bill-possiamo-pagare-separatamente",
+      "italian": "Possiamo pagare separatamente?",
+      "translation": {
+        "en": "Can we pay separately?",
+        "de": "Können wir getrennt zahlen?",
+        "ro": "Putem plăti separat?"
+      },
+      "tags": [
+        "splitting",
+        "questions"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "bill-si-dividiamo-in-parti-uguali",
+      "italian": "Sì. Dividiamo in parti uguali?",
+      "translation": {
+        "en": "Yes. Shall we split it equally?",
+        "de": "Ja. Sollen wir den Betrag gleichmäßig aufteilen?",
+        "ro": "Da. Împărțim în mod egal?"
+      },
+      "tags": [
+        "splitting",
+        "questions"
+      ],
+      "reviewed": true,
+      "note": {
+        "en": "Splitting into equal shares is usually called “pagare alla romana”.",
+        "de": "Zu gleichen Teilen zahlen heißt meist „pagare alla romana“.",
+        "ro": "Împărțirea în părți egale se numește de obicei „pagare alla romana”."
+      }
+    },
+    {
+      "id": "bill-no-ognuno-paga-il-suo",
+      "italian": "No, ognuno paga il suo.",
+      "translation": {
+        "en": "No, everyone pays for their own.",
+        "de": "Nein, jeder zahlt für sich.",
+        "ro": "Nu, fiecare plătește ce a consumat."
+      },
+      "tags": [
+        "splitting"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "bill-va-bene-lei-che-cosa-ha-preso",
+      "italian": "Va bene. Lei che cosa ha preso?",
+      "translation": {
+        "en": "All right. What did you have?",
+        "de": "In Ordnung. Was hatten Sie?",
+        "ro": "Bine. Dumneavoastră ce ați luat?"
+      },
+      "tags": [
+        "splitting",
+        "questions"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "bill-una-pizza-e-una-birra",
+      "italian": "Una pizza e una birra.",
+      "translation": {
+        "en": "A pizza and a beer.",
+        "de": "Eine Pizza und ein Bier.",
+        "ro": "O pizza și o bere."
+      },
+      "tags": [
+        "splitting"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "bill-per-lei-sono-sedici-euro",
+      "italian": "Per Lei sono sedici euro.",
+      "translation": {
+        "en": "For you it's sixteen euros.",
+        "de": "Für Sie macht das sechzehn Euro.",
+        "ro": "Pentru dumneavoastră, șaisprezece euro."
+      },
+      "tags": [
+        "splitting"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "bill-che-cos-e-il-coperto",
+      "italian": "Che cos'è il coperto?",
+      "translation": {
+        "en": "What is the “coperto”?",
+        "de": "Was ist das „coperto“?",
+        "ro": "Ce este „coperto”?"
+      },
+      "tags": [
+        "charges",
+        "questions"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "bill-e-un-costo-fisso-a-persona",
+      "italian": "È un costo fisso a persona.",
+      "translation": {
+        "en": "It's a fixed charge per person.",
+        "de": "Das ist ein fester Betrag pro Person.",
+        "ro": "Este un cost fix de persoană."
+      },
+      "tags": [
+        "charges"
+      ],
+      "reviewed": true,
+      "note": {
+        "en": "If the restaurant charges a “coperto”, it must be on the menu, and it isn't a tip. In Lazio (Rome) a regional law doesn't allow it.",
+        "de": "Wenn das Restaurant ein „coperto“ berechnet, muss es auf der Speisekarte stehen; es ist kein Trinkgeld. Im Latium (Rom) verbietet es ein Regionalgesetz.",
+        "ro": "Dacă restaurantul percepe „coperto”, acesta trebuie să apară în meniu și nu este bacșiș. În Lazio (Roma), o lege regională îl interzice."
+      }
+    },
+    {
+      "id": "bill-il-servizio-e-compreso",
+      "italian": "Il servizio è compreso?",
+      "translation": {
+        "en": "Is service included?",
+        "de": "Ist die Bedienung inbegriffen?",
+        "ro": "Serviciul este inclus?"
+      },
+      "tags": [
+        "charges",
+        "questions"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "bill-si-e-compreso-la-mancia-e-libera",
+      "italian": "Sì, è compreso. La mancia è libera.",
+      "translation": {
+        "en": "Yes, it's included. Tipping is optional.",
+        "de": "Ja, sie ist inbegriffen. Trinkgeld ist freiwillig.",
+        "ro": "Da, este inclus. Bacșișul este opțional."
+      },
+      "tags": [
+        "charges"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "bill-c-e-un-errore-abbiamo-preso-una-sola-acqua",
+      "italian": "C'è un errore: abbiamo preso una sola acqua.",
+      "translation": {
+        "en": "There's a mistake: we only had one water.",
+        "de": "Da ist ein Fehler: Wir hatten nur ein Wasser.",
+        "ro": "Este o greșeală: am luat o singură apă."
+      },
+      "tags": [
+        "charges"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "bill-ha-ragione-correggo-subito-il-conto",
+      "italian": "Ha ragione, correggo subito il conto.",
+      "translation": {
+        "en": "You're right, I'll correct the bill right away.",
+        "de": "Sie haben recht, ich korrigiere die Rechnung sofort.",
+        "ro": "Aveți dreptate, corectez nota imediat."
+      },
+      "tags": [
+        "charges"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "bill-mi-serve-la-fattura",
+      "italian": "Mi serve la fattura.",
+      "translation": {
+        "en": "I need an invoice.",
+        "de": "Ich brauche eine Firmenrechnung.",
+        "ro": "Am nevoie de factură."
+      },
+      "tags": [
+        "invoice"
+      ],
+      "reviewed": true,
+      "note": {
+        "en": "“Scontrino” is the till receipt, “fattura” a business invoice. Italian companies give their VAT number (“partita IVA”) and an electronic address code (“codice destinatario”).",
+        "de": "„Scontrino“ ist der Kassenbon, „fattura“ die Firmenrechnung. Italienische Firmen nennen ihre Umsatzsteuernummer („partita IVA“) und einen elektronischen Empfängercode („codice destinatario“).",
+        "ro": "„Scontrino” este bonul fiscal, „fattura” este factura pentru firme. Firmele italiene dau codul de TVA („partita IVA”) și un cod electronic de destinatar („codice destinatario”)."
+      }
+    },
+    {
+      "id": "bill-mi-da-la-partita-iva-per-favore",
+      "italian": "Mi dà la partita IVA, per favore?",
+      "translation": {
+        "en": "Could you give me the VAT number, please?",
+        "de": "Können Sie mir bitte Ihre Umsatzsteuer-ID geben?",
+        "ro": "Îmi dați codul de TVA, vă rog?"
+      },
+      "tags": [
+        "invoice",
+        "questions"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "bill-ecco-i-dati-dell-azienda",
+      "italian": "Ecco i dati dell'azienda.",
+      "translation": {
+        "en": "Here are the company details.",
+        "de": "Hier sind die Firmendaten.",
+        "ro": "Poftiți datele firmei."
+      },
+      "tags": [
+        "invoice"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "bill-tenga-pure-il-resto",
+      "italian": "Tenga pure il resto.",
+      "translation": {
+        "en": "Keep the change.",
+        "de": "Stimmt so.",
+        "ro": "Păstrați restul."
+      },
+      "tags": [
+        "goodbye"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "bill-grazie-mille-molto-gentile",
+      "italian": "Grazie mille, molto gentile.",
+      "translation": {
+        "en": "Thank you very much, that's very kind.",
+        "de": "Vielen Dank, sehr freundlich.",
+        "ro": "Mulțumesc mult, foarte amabil din partea dumneavoastră."
+      },
+      "tags": [
+        "goodbye"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "bill-arrivederci-a-presto",
+      "italian": "Arrivederci, a presto!",
+      "translation": {
+        "en": "Goodbye, see you soon!",
+        "de": "Auf Wiedersehen, bis bald!",
+        "ro": "La revedere, pe curând!"
+      },
+      "tags": [
+        "goodbye"
+      ],
+      "reviewed": true
+    }
+  ],
+  "dialogues": [
+    {
+      "title": {
+        "en": "The bill, please",
+        "de": "Die Rechnung, bitte",
+        "ro": "Nota, vă rog"
+      },
+      "lines": [
+        {
+          "speaker": {
+            "en": "Guest",
+            "de": "Gast",
+            "ro": "Client"
+          },
+          "isLearner": false,
+          "phraseId": "bill-il-conto-per-favore"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "bill-ve-lo-porto-subito"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "bill-ecco-il-conto-sono-quarantotto-euro"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "bill-come-desidera-pagare"
+        },
+        {
+          "speaker": {
+            "en": "Guest",
+            "de": "Gast",
+            "ro": "Client"
+          },
+          "isLearner": false,
+          "phraseId": "bill-in-contanti"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "bill-ha-cinque-euro-spiccioli"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "By card",
+        "de": "Mit Karte",
+        "ro": "Cu cardul"
+      },
+      "lines": [
+        {
+          "speaker": {
+            "en": "Guest",
+            "de": "Gast",
+            "ro": "Client"
+          },
+          "isLearner": false,
+          "phraseId": "bill-posso-pagare-con-la-carta"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "bill-certo-porto-il-pos-al-tavolo"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "bill-avvicini-la-carta-qui-per-favore"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "bill-inserisca-il-pin-per-favore"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "bill-la-carta-non-funziona-ne-ha-un-altra"
+        },
+        {
+          "speaker": {
+            "en": "Guest",
+            "de": "Gast",
+            "ro": "Client"
+          },
+          "isLearner": false,
+          "phraseId": "bill-si-provi-con-questa"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "bill-pagamento-riuscito-grazie"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Splitting the bill",
+        "de": "Getrennt zahlen",
+        "ro": "Împărțirea notei"
+      },
+      "lines": [
+        {
+          "speaker": {
+            "en": "Guest",
+            "de": "Gast",
+            "ro": "Client"
+          },
+          "isLearner": false,
+          "phraseId": "bill-possiamo-pagare-separatamente"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "bill-si-dividiamo-in-parti-uguali"
+        },
+        {
+          "speaker": {
+            "en": "Guest",
+            "de": "Gast",
+            "ro": "Client"
+          },
+          "isLearner": false,
+          "phraseId": "bill-no-ognuno-paga-il-suo"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "bill-va-bene-lei-che-cosa-ha-preso"
+        },
+        {
+          "speaker": {
+            "en": "Guest",
+            "de": "Gast",
+            "ro": "Client"
+          },
+          "isLearner": false,
+          "phraseId": "bill-una-pizza-e-una-birra"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "bill-per-lei-sono-sedici-euro"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Questions about the bill",
+        "de": "Fragen zur Rechnung",
+        "ro": "Întrebări despre notă"
+      },
+      "lines": [
+        {
+          "speaker": {
+            "en": "Guest",
+            "de": "Gast",
+            "ro": "Client"
+          },
+          "isLearner": false,
+          "phraseId": "bill-che-cos-e-il-coperto"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "bill-e-un-costo-fisso-a-persona"
+        },
+        {
+          "speaker": {
+            "en": "Guest",
+            "de": "Gast",
+            "ro": "Client"
+          },
+          "isLearner": false,
+          "phraseId": "bill-il-servizio-e-compreso"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "bill-si-e-compreso-la-mancia-e-libera"
+        },
+        {
+          "speaker": {
+            "en": "Guest",
+            "de": "Gast",
+            "ro": "Client"
+          },
+          "isLearner": false,
+          "phraseId": "bill-c-e-un-errore-abbiamo-preso-una-sola-acqua"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "bill-ha-ragione-correggo-subito-il-conto"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Invoice and goodbye",
+        "de": "Firmenrechnung und Abschied",
+        "ro": "Factura și rămas-bun"
+      },
+      "lines": [
+        {
+          "speaker": {
+            "en": "Guest",
+            "de": "Gast",
+            "ro": "Client"
+          },
+          "isLearner": false,
+          "phraseId": "bill-mi-serve-la-fattura"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "bill-mi-da-la-partita-iva-per-favore"
+        },
+        {
+          "speaker": {
+            "en": "Guest",
+            "de": "Gast",
+            "ro": "Client"
+          },
+          "isLearner": false,
+          "phraseId": "bill-ecco-i-dati-dell-azienda"
+        },
+        {
+          "speaker": {
+            "en": "Guest",
+            "de": "Gast",
+            "ro": "Client"
+          },
+          "isLearner": false,
+          "phraseId": "bill-tenga-pure-il-resto"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "bill-grazie-mille-molto-gentile"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "bill-arrivederci-a-presto"
+        }
+      ]
+    }
+  ]
+}

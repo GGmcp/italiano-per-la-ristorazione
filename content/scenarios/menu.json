@@ -1,0 +1,708 @@
+{
+  "$schema": "../schema.json",
+  "id": "menu",
+  "order": 5,
+  "level": "A2",
+  "icon": "🍝",
+  "title": {
+    "en": "Explaining the menu",
+    "de": "Die Speisekarte erklären",
+    "ro": "Prezentarea meniului"
+  },
+  "phrases": [
+    {
+      "id": "menu-cosa-ci-consiglia",
+      "italian": "Cosa ci consiglia?",
+      "translation": {
+        "en": "What do you recommend?",
+        "de": "Was empfehlen Sie uns?",
+        "ro": "Ce ne recomandați?"
+      },
+      "tags": [
+        "recommending",
+        "questions"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "menu-vi-consiglio-il-pesce-del-giorno",
+      "italian": "Vi consiglio il pesce del giorno.",
+      "translation": {
+        "en": "I recommend the fish of the day.",
+        "de": "Ich empfehle Ihnen den Fisch des Tages.",
+        "ro": "Vă recomand peștele zilei."
+      },
+      "tags": [
+        "recommending",
+        "food"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "menu-che-pesce-e",
+      "italian": "Che pesce è?",
+      "translation": {
+        "en": "What fish is it?",
+        "de": "Was für ein Fisch ist das?",
+        "ro": "Ce pește este?"
+      },
+      "tags": [
+        "food",
+        "questions"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "menu-oggi-abbiamo-l-orata-alla-griglia",
+      "italian": "Oggi abbiamo l'orata alla griglia.",
+      "translation": {
+        "en": "Today we have grilled sea bream.",
+        "de": "Heute haben wir gegrillte Dorade.",
+        "ro": "Azi avem doradă la grătar."
+      },
+      "tags": [
+        "food"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "menu-e-fresco-o-surgelato",
+      "italian": "È fresco o surgelato?",
+      "translation": {
+        "en": "Is it fresh or frozen?",
+        "de": "Ist er frisch oder tiefgekühlt?",
+        "ro": "Este proaspăt sau congelat?"
+      },
+      "tags": [
+        "food",
+        "questions"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "menu-e-fresco-arriva-ogni-mattina",
+      "italian": "È fresco, arriva ogni mattina.",
+      "translation": {
+        "en": "It's fresh, it comes in every morning.",
+        "de": "Er ist frisch und kommt jeden Morgen.",
+        "ro": "Este proaspăt, vine în fiecare dimineață."
+      },
+      "tags": [
+        "food"
+      ],
+      "reviewed": true,
+      "note": {
+        "en": "If an ingredient is frozen, guests must be told. Menus usually mark it with an asterisk (“asterisco”).",
+        "de": "Sind Zutaten tiefgekühlt, müssen die Gäste das erfahren. Auf der Speisekarte steht dann meist ein Sternchen („asterisco“).",
+        "ro": "Dacă un ingredient este congelat, clienții trebuie informați. În meniu apare de obicei un asterisc („asterisco”)."
+      }
+    },
+    {
+      "id": "menu-com-e-fatta-la-carbonara",
+      "italian": "Com'è fatta la carbonara?",
+      "translation": {
+        "en": "How is carbonara made?",
+        "de": "Wie wird die Carbonara gemacht?",
+        "ro": "Cum se face carbonara?"
+      },
+      "tags": [
+        "food",
+        "questions"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "menu-con-uova-guanciale-pecorino-e-pepe",
+      "italian": "Con uova, guanciale, pecorino e pepe.",
+      "translation": {
+        "en": "With eggs, cured pork cheek, pecorino and pepper.",
+        "de": "Mit Eiern, Guanciale (Schweinebacke), Pecorino und Pfeffer.",
+        "ro": "Cu ouă, guanciale (gușă de porc maturată), pecorino și piper."
+      },
+      "tags": [
+        "food"
+      ],
+      "reviewed": true,
+      "note": {
+        "en": "There is no cream in a traditional carbonara, and Italian guests will notice.",
+        "de": "In eine traditionelle Carbonara gehört keine Sahne, und italienische Gäste merken das.",
+        "ro": "În carbonara tradițională nu se pune smântână, iar clienții italieni observă."
+      }
+    },
+    {
+      "id": "menu-e-un-piatto-pesante",
+      "italian": "È un piatto pesante?",
+      "translation": {
+        "en": "Is it a heavy dish?",
+        "de": "Ist das ein schweres Gericht?",
+        "ro": "Este un fel greu?"
+      },
+      "tags": [
+        "food",
+        "questions"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "menu-un-po-ma-la-porzione-non-e-grande",
+      "italian": "Un po', ma la porzione non è grande.",
+      "translation": {
+        "en": "A little, but the portion isn't big.",
+        "de": "Ein bisschen, aber die Portion ist nicht groß.",
+        "ro": "Puțin, dar porția nu este mare."
+      },
+      "tags": [
+        "food"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "menu-e-l-arrabbiata-e-molto-piccante",
+      "italian": "E l'arrabbiata è molto piccante?",
+      "translation": {
+        "en": "And is the arrabbiata very spicy?",
+        "de": "Und ist die Arrabbiata sehr scharf?",
+        "ro": "Și arrabbiata este foarte picantă?"
+      },
+      "tags": [
+        "food",
+        "questions"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "menu-si-ma-possiamo-farla-meno-piccante",
+      "italian": "Sì, ma possiamo farla meno piccante.",
+      "translation": {
+        "en": "Yes, but we can make it less spicy.",
+        "de": "Ja, aber wir können sie weniger scharf machen.",
+        "ro": "Da, dar o putem face mai puțin picantă."
+      },
+      "tags": [
+        "food"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "menu-oggi-fuori-menu-c-e-il-risotto-ai-funghi",
+      "italian": "Oggi fuori menù c'è il risotto ai funghi.",
+      "translation": {
+        "en": "Today's special is mushroom risotto.",
+        "de": "Heute haben wir außerhalb der Karte Pilzrisotto.",
+        "ro": "Azi, în afara meniului, avem risotto cu ciuperci."
+      },
+      "tags": [
+        "recommending",
+        "food"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "menu-quanto-ci-vuole",
+      "italian": "Quanto ci vuole?",
+      "translation": {
+        "en": "How long does it take?",
+        "de": "Wie lange dauert es?",
+        "ro": "Cât durează?"
+      },
+      "tags": [
+        "questions"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "menu-circa-venti-minuti-lo-facciamo-al-momento",
+      "italian": "Circa venti minuti, lo facciamo al momento.",
+      "translation": {
+        "en": "About twenty minutes, we make it to order.",
+        "de": "Etwa zwanzig Minuten, wir machen es frisch.",
+        "ro": "Cam douăzeci de minute, îl facem pe loc."
+      },
+      "tags": [
+        "food"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "menu-le-lasagne-ci-sono-ancora",
+      "italian": "Le lasagne ci sono ancora?",
+      "translation": {
+        "en": "Is there any lasagne left?",
+        "de": "Gibt es noch Lasagne?",
+        "ro": "Mai aveți lasagne?"
+      },
+      "tags": [
+        "food",
+        "questions"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "menu-mi-dispiace-sono-finite",
+      "italian": "Mi dispiace, sono finite.",
+      "translation": {
+        "en": "I'm sorry, it's sold out.",
+        "de": "Es tut mir leid, sie ist aus.",
+        "ro": "Îmi pare rău, s-au terminat."
+      },
+      "tags": [
+        "food"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "menu-che-vino-ci-sta-bene-con-la-carne",
+      "italian": "Che vino ci sta bene con la carne?",
+      "translation": {
+        "en": "What wine goes well with the meat?",
+        "de": "Welcher Wein passt zum Fleisch?",
+        "ro": "Ce vin se potrivește cu carnea?"
+      },
+      "tags": [
+        "wine",
+        "questions"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "menu-un-rosso-corposo-per-esempio-un-barolo",
+      "italian": "Un rosso corposo, per esempio un Barolo.",
+      "translation": {
+        "en": "A full-bodied red, for example a Barolo.",
+        "de": "Ein kräftiger Roter, zum Beispiel ein Barolo.",
+        "ro": "Un vin roșu corpolent, de exemplu un Barolo."
+      },
+      "tags": [
+        "wine"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "menu-avete-qualcosa-di-piu-leggero",
+      "italian": "Avete qualcosa di più leggero?",
+      "translation": {
+        "en": "Do you have something lighter?",
+        "de": "Haben Sie etwas Leichteres?",
+        "ro": "Aveți ceva mai ușor?"
+      },
+      "tags": [
+        "wine",
+        "questions"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "menu-calice-o-bottiglia",
+      "italian": "Sì, un Valpolicella. Calice o bottiglia?",
+      "translation": {
+        "en": "Yes, a Valpolicella. A glass or a bottle?",
+        "de": "Ja, einen Valpolicella. Ein Glas oder eine Flasche?",
+        "ro": "Da, un Valpolicella. Pahar sau sticlă?"
+      },
+      "tags": [
+        "wine",
+        "questions"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "menu-vuole-assaggiare-il-vino",
+      "italian": "Vuole assaggiare il vino?",
+      "translation": {
+        "en": "Would you like to taste the wine?",
+        "de": "Möchten Sie den Wein probieren?",
+        "ro": "Doriți să gustați vinul?"
+      },
+      "tags": [
+        "wine",
+        "questions"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "menu-si-va-benissimo",
+      "italian": "Sì, va benissimo.",
+      "translation": {
+        "en": "Yes, it's very good.",
+        "de": "Ja, der ist sehr gut.",
+        "ro": "Da, este foarte bun."
+      },
+      "tags": [
+        "wine"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "menu-avete-ancora-posto-per-un-dolce",
+      "italian": "Avete ancora posto per un dolce?",
+      "translation": {
+        "en": "Do you still have room for dessert?",
+        "de": "Haben Sie noch Platz für ein Dessert?",
+        "ro": "Mai aveți loc pentru un desert?"
+      },
+      "tags": [
+        "dessert",
+        "questions"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "menu-che-dolci-avete",
+      "italian": "Che dolci avete?",
+      "translation": {
+        "en": "What desserts do you have?",
+        "de": "Welche Desserts haben Sie?",
+        "ro": "Ce deserturi aveți?"
+      },
+      "tags": [
+        "dessert",
+        "questions"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "menu-abbiamo-tiramisu-panna-cotta-e-gelato",
+      "italian": "Abbiamo tiramisù, panna cotta e gelato.",
+      "translation": {
+        "en": "We have tiramisu, panna cotta and ice cream.",
+        "de": "Wir haben Tiramisu, Panna cotta und Eis.",
+        "ro": "Avem tiramisu, panna cotta și înghețată."
+      },
+      "tags": [
+        "dessert"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "menu-un-tiramisu-e-due-cucchiaini",
+      "italian": "Un tiramisù e due cucchiaini.",
+      "translation": {
+        "en": "One tiramisu and two spoons.",
+        "de": "Ein Tiramisu und zwei Löffel.",
+        "ro": "Un tiramisu și două lingurițe."
+      },
+      "tags": [
+        "dessert"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "menu-gradite-un-caffe-o-un-amaro",
+      "italian": "Gradite un caffè o un amaro?",
+      "translation": {
+        "en": "Would you like a coffee or an amaro?",
+        "de": "Möchten Sie einen Espresso oder einen Kräuterlikör?",
+        "ro": "Doriți o cafea sau un amaro?"
+      },
+      "tags": [
+        "dessert",
+        "questions"
+      ],
+      "reviewed": true,
+      "note": {
+        "en": "An “amaro” is a bitter herbal liqueur served after the meal, also called a “digestivo”.",
+        "de": "Ein „amaro“ ist ein bitterer Kräuterlikör nach dem Essen, auch „digestivo“ genannt.",
+        "ro": "„Amaro” este un lichior amar din plante, servit după masă, numit și „digestivo”."
+      }
+    }
+  ],
+  "dialogues": [
+    {
+      "title": {
+        "en": "Recommending a dish",
+        "de": "Ein Gericht empfehlen",
+        "ro": "Recomandarea unui fel"
+      },
+      "lines": [
+        {
+          "speaker": {
+            "en": "Guest",
+            "de": "Gast",
+            "ro": "Client"
+          },
+          "isLearner": false,
+          "phraseId": "menu-cosa-ci-consiglia"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "menu-vi-consiglio-il-pesce-del-giorno"
+        },
+        {
+          "speaker": {
+            "en": "Guest",
+            "de": "Gast",
+            "ro": "Client"
+          },
+          "isLearner": false,
+          "phraseId": "menu-che-pesce-e"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "menu-oggi-abbiamo-l-orata-alla-griglia"
+        },
+        {
+          "speaker": {
+            "en": "Guest",
+            "de": "Gast",
+            "ro": "Client"
+          },
+          "isLearner": false,
+          "phraseId": "menu-e-fresco-o-surgelato"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "menu-e-fresco-arriva-ogni-mattina"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "What's in it?",
+        "de": "Was ist da drin?",
+        "ro": "Ce conține?"
+      },
+      "lines": [
+        {
+          "speaker": {
+            "en": "Guest",
+            "de": "Gast",
+            "ro": "Client"
+          },
+          "isLearner": false,
+          "phraseId": "menu-com-e-fatta-la-carbonara"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "menu-con-uova-guanciale-pecorino-e-pepe"
+        },
+        {
+          "speaker": {
+            "en": "Guest",
+            "de": "Gast",
+            "ro": "Client"
+          },
+          "isLearner": false,
+          "phraseId": "menu-e-un-piatto-pesante"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "menu-un-po-ma-la-porzione-non-e-grande"
+        },
+        {
+          "speaker": {
+            "en": "Guest",
+            "de": "Gast",
+            "ro": "Client"
+          },
+          "isLearner": false,
+          "phraseId": "menu-e-l-arrabbiata-e-molto-piccante"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "menu-si-ma-possiamo-farla-meno-piccante"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Specials",
+        "de": "Tagesgerichte",
+        "ro": "Specialități"
+      },
+      "lines": [
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "menu-oggi-fuori-menu-c-e-il-risotto-ai-funghi"
+        },
+        {
+          "speaker": {
+            "en": "Guest",
+            "de": "Gast",
+            "ro": "Client"
+          },
+          "isLearner": false,
+          "phraseId": "menu-quanto-ci-vuole"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "menu-circa-venti-minuti-lo-facciamo-al-momento"
+        },
+        {
+          "speaker": {
+            "en": "Guest",
+            "de": "Gast",
+            "ro": "Client"
+          },
+          "isLearner": false,
+          "phraseId": "menu-le-lasagne-ci-sono-ancora"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "menu-mi-dispiace-sono-finite"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Wine",
+        "de": "Wein",
+        "ro": "Vinul"
+      },
+      "lines": [
+        {
+          "speaker": {
+            "en": "Guest",
+            "de": "Gast",
+            "ro": "Client"
+          },
+          "isLearner": false,
+          "phraseId": "menu-che-vino-ci-sta-bene-con-la-carne"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "menu-un-rosso-corposo-per-esempio-un-barolo"
+        },
+        {
+          "speaker": {
+            "en": "Guest",
+            "de": "Gast",
+            "ro": "Client"
+          },
+          "isLearner": false,
+          "phraseId": "menu-avete-qualcosa-di-piu-leggero"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "menu-calice-o-bottiglia"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "menu-vuole-assaggiare-il-vino"
+        },
+        {
+          "speaker": {
+            "en": "Guest",
+            "de": "Gast",
+            "ro": "Client"
+          },
+          "isLearner": false,
+          "phraseId": "menu-si-va-benissimo"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Dessert",
+        "de": "Dessert",
+        "ro": "Desertul"
+      },
+      "lines": [
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "menu-avete-ancora-posto-per-un-dolce"
+        },
+        {
+          "speaker": {
+            "en": "Guest",
+            "de": "Gast",
+            "ro": "Client"
+          },
+          "isLearner": false,
+          "phraseId": "menu-che-dolci-avete"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "menu-abbiamo-tiramisu-panna-cotta-e-gelato"
+        },
+        {
+          "speaker": {
+            "en": "Guest",
+            "de": "Gast",
+            "ro": "Client"
+          },
+          "isLearner": false,
+          "phraseId": "menu-un-tiramisu-e-due-cucchiaini"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "menu-gradite-un-caffe-o-un-amaro"
+        }
+      ]
+    }
+  ]
+}

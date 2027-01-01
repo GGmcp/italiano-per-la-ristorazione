@@ -1,0 +1,707 @@
+/* _content/Shared.UI/Components/AppFooter.razor.rz.scp.css */
+.app-footer[b-lzxf2eqzpw] {
+    max-width: var(--page-width);
+    margin: 0 auto;
+    padding: 0 var(--page-padding) 1.5rem;
+    text-align: center;
+    font-size: 0.8125rem;
+}
+
+/* A 44px touch target without making the small text look like a button. */
+.app-footer a[b-lzxf2eqzpw] {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 0 0.5rem;
+    color: var(--text-muted);
+}
+
+.app-footer a:hover[b-lzxf2eqzpw] {
+    color: var(--primary-dark);
+}
+/* _content/Shared.UI/Components/LanguageSwitch.razor.rz.scp.css */
+.language-switch[b-k0d4zvivmb] {
+    display: flex;
+    flex-shrink: 0;
+    gap: 0.25rem;
+}
+
+.language-switch button[b-k0d4zvivmb] {
+    min-width: 44px;
+    min-height: 44px;
+    padding: 0 0.5rem;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-button);
+    background: var(--surface);
+    color: var(--text-muted);
+    font: 500 0.875rem var(--font-text);
+    cursor: pointer;
+    transition: background-color var(--speed), border-color var(--speed), color var(--speed);
+}
+
+.language-switch button:hover[b-k0d4zvivmb] {
+    border-color: var(--border-strong);
+    color: var(--text);
+}
+
+.language-switch button[aria-pressed="true"][b-k0d4zvivmb] {
+    border-color: var(--primary);
+    background: var(--primary-tint);
+    color: var(--primary-dark);
+    font-weight: 600;
+}
+/* _content/Shared.UI/Components/PhraseNote.razor.rz.scp.css */
+/* A tip with the flag's red as its edge; soft grey, so it reads the same on white cards and green bubbles. */
+.phrase-note[b-cs5jh18rdx] {
+    display: flex;
+    flex-direction: column;
+    gap: 0.125rem;
+    margin: 0.625rem 0 0;
+    padding: 0.625rem 0.875rem;
+    border-left: 3px solid var(--accent);
+    border-radius: 6px 12px 12px 6px;
+    background: var(--surface-soft);
+    color: var(--text);
+    font-size: 0.8125rem;
+    line-height: 1.45;
+    text-align: left;
+}
+
+.note-label[b-cs5jh18rdx] {
+    color: var(--primary-dark);
+    font-weight: 600;
+}
+
+.note-phrase[b-cs5jh18rdx] {
+    font-weight: 600;
+}
+/* _content/Shared.UI/Components/UpdateBanner.razor.rz.scp.css */
+/* Fixed bar at the bottom. While it shows, its region (after the footer) keeps room free so it covers nothing. */
+.update-banner-region:has(.update-banner)[b-5cfqkiw3t6] {
+    height: 6.5rem;
+}
+
+.update-banner[b-5cfqkiw3t6] {
+    position: fixed;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem 1.25rem;
+    padding: 1rem max(var(--page-padding), calc((100% - var(--page-width)) / 2 + var(--page-padding)));
+    padding-bottom: calc(1rem + env(safe-area-inset-bottom));
+    border-top: 1px solid var(--border);
+    background: var(--surface);
+    box-shadow: 0 -18px 44px -30px rgba(28, 40, 37, 0.5);
+}
+
+.update-message[b-5cfqkiw3t6] {
+    margin: 0;
+    font-size: 0.9375rem;
+    font-weight: 500;
+}
+
+.update-actions[b-5cfqkiw3t6] {
+    display: flex;
+    flex-shrink: 0;
+    gap: 0.625rem;
+}
+
+/* Both choices carry the same visual weight. */
+.update-actions button[b-5cfqkiw3t6] {
+    min-width: 8rem;
+    min-height: 44px;
+    padding: 0.625rem 1rem;
+    border: 1px solid var(--primary);
+    border-radius: var(--radius-button);
+    background: var(--surface);
+    color: var(--primary-dark);
+    font: 600 0.9375rem var(--font-text);
+    cursor: pointer;
+    transition: background-color var(--speed), border-color var(--speed), transform var(--speed);
+}
+
+.update-actions button:enabled:hover[b-5cfqkiw3t6] {
+    border-color: var(--primary-dark);
+    background: var(--primary-tint);
+    transform: var(--lift);
+}
+
+.update-actions button:disabled[b-5cfqkiw3t6] {
+    opacity: 0.6;
+    cursor: default;
+}
+
+@media (max-width: 479px) {
+    .update-banner-region:has(.update-banner)[b-5cfqkiw3t6] {
+        height: 12rem;
+    }
+
+    .update-banner[b-5cfqkiw3t6],
+    .update-actions[b-5cfqkiw3t6] {
+        flex-direction: column;
+        align-items: stretch;
+    }
+}
+/* _content/Shared.UI/Layout/MainLayout.razor.rz.scp.css */
+/* White bar with the Italian flag as a thin stripe under it; its content lines up with the page column. */
+.app-header[b-mzhi6ofrz0] {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    min-height: 4.25rem;
+    padding: 0.5rem max(var(--page-padding), calc((100% - var(--page-width)) / 2 + var(--page-padding)));
+    border-bottom: 4px solid;
+    border-image: var(--flag) 1;
+    background: var(--surface);
+}
+
+.app-title[b-mzhi6ofrz0] {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.625rem;
+    min-width: 0;
+    min-height: 44px;
+    color: var(--text);
+    font-family: var(--font-title);
+    font-size: 1.0625rem;
+    font-weight: 600;
+    line-height: 1.2;
+    text-decoration: none;
+}
+
+/* Logo: fork and knife, as on the app icon. */
+.app-title[b-mzhi6ofrz0]::before {
+    content: "";
+    flex-shrink: 0;
+    width: 40px;
+    height: 40px;
+    border-radius: 11px;
+    background:
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='150 130 210 210' fill='%23fff'%3E%3Cpath d='M188 150h12v48h10v-48h12v48h10v-48h12v60a28 28 0 0 1-18 26v84h-20v-84a28 28 0 0 1-18-26z'/%3E%3Cpath d='M286 150c28 8 42 48 42 100h-20v70h-22z'/%3E%3C/svg%3E") center / 26px no-repeat,
+        linear-gradient(140deg, var(--primary), var(--primary-light));
+}
+
+.app-main[b-mzhi6ofrz0] {
+    max-width: var(--page-width);
+    margin: 0 auto;
+    padding: 40px var(--page-padding);
+}
+
+@media (max-width: 479px) {
+    .app-title[b-mzhi6ofrz0] {
+        font-size: 0.9375rem;
+    }
+
+    .app-main[b-mzhi6ofrz0] {
+        padding-top: 20px;
+        padding-bottom: 24px;
+    }
+}
+/* _content/Shared.UI/Pages/FlashcardsPage.razor.rz.scp.css */
+.flashcard[b-xwtlytlsuo] {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-height: 240px;
+    padding: 22px 22px 24px;
+    border-radius: var(--radius-card);
+    background: var(--surface);
+    box-shadow: var(--shadow-card);
+    text-align: center;
+}
+
+.prompt[b-xwtlytlsuo] {
+    align-self: center;
+    margin: 0 0 1rem;
+    padding: 6px 12px;
+    border-radius: 999px;
+    background: var(--primary-tint);
+    color: var(--primary-dark);
+    font-size: 0.8125rem;
+    font-weight: 500;
+}
+
+.front[b-xwtlytlsuo] {
+    margin: 0;
+    font-family: var(--font-title);
+    font-size: 1.4375rem;
+    font-weight: 600;
+    line-height: 1.3;
+}
+
+.back[b-xwtlytlsuo] {
+    margin: 1.125rem 0 0;
+    padding-top: 1.125rem;
+    border-top: 1px solid var(--border);
+    color: var(--primary);
+    font-size: 1.1875rem;
+    font-weight: 600;
+}
+
+.reveal[b-xwtlytlsuo] {
+    margin-top: 1.25rem;
+}
+
+.grades[b-xwtlytlsuo] {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0.5rem;
+    margin-top: 1.25rem;
+}
+
+.grade[b-xwtlytlsuo] {
+    min-height: 48px;
+    padding: 0 0.25rem;
+    border: 1px solid currentColor;
+    border-radius: var(--radius-control);
+    background: var(--surface);
+    font: 600 0.9375rem var(--font-text);
+    cursor: pointer;
+    transition: box-shadow var(--speed), transform var(--speed);
+}
+
+.grade:enabled:hover[b-xwtlytlsuo] {
+    box-shadow: inset 0 0 0 1px currentColor;
+    transform: var(--lift);
+}
+
+.grade:disabled[b-xwtlytlsuo] {
+    opacity: 0.6;
+    cursor: default;
+}
+
+/* From the flag's red to its green. */
+.grade-again[b-xwtlytlsuo] {
+    color: var(--accent-dark);
+}
+
+.grade-hard[b-xwtlytlsuo] {
+    color: var(--warning);
+}
+
+.grade-good[b-xwtlytlsuo] {
+    color: var(--primary);
+}
+
+.grade-easy[b-xwtlytlsuo] {
+    border-color: var(--primary);
+    background: var(--primary-tint);
+    color: var(--primary-dark);
+}
+/* _content/Shared.UI/Pages/Home.razor.rz.scp.css */
+/* Lead text under the title */
+h1 + p[b-u61o7ufdq1] {
+    margin: 0 0 1.25rem;
+    color: var(--text-muted);
+    font-size: 1.0625rem;
+}
+
+.scenario-list[b-u61o7ufdq1] {
+    display: grid;
+    gap: 0.75rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.scenario-card[b-u61o7ufdq1] {
+    display: flex;
+    align-items: center;
+    gap: 0.875rem;
+    min-height: 44px;
+    padding: 14px 18px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-card);
+    background: var(--surface);
+    box-shadow: var(--shadow-soft);
+    color: var(--text);
+    text-decoration: none;
+    transition: border-color var(--speed), transform var(--speed);
+}
+
+.scenario-card:hover[b-u61o7ufdq1] {
+    border-color: var(--primary);
+    transform: var(--lift);
+}
+
+/* Decorative arrow; the empty alt text keeps screen readers from announcing it. */
+.scenario-card[b-u61o7ufdq1]::after {
+    content: "›";
+    content: "›" / "";
+    margin-left: auto;
+    color: var(--primary);
+    font-size: 1.5rem;
+    line-height: 1;
+}
+
+.scenario-icon[b-u61o7ufdq1] {
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    border-radius: 13px;
+    background: var(--primary-tint);
+    font-size: 1.375rem;
+    line-height: 1;
+}
+
+.scenario-text[b-u61o7ufdq1] {
+    display: flex;
+    flex-direction: column;
+    gap: 0.125rem;
+    min-width: 0;
+}
+
+.scenario-title[b-u61o7ufdq1] {
+    font-family: var(--font-title);
+    font-size: 1.1875rem;
+    font-weight: 600;
+    line-height: 1.25;
+}
+
+.scenario-meta[b-u61o7ufdq1] {
+    color: var(--text-muted);
+    font-size: 0.8125rem;
+}
+/* _content/Shared.UI/Pages/PracticePage.razor.rz.scp.css */
+/* Styles for the practice page and the exercise components it hosts (reached with ::deep).
+   Buttons, bubbles and the result card come from app.css. */
+
+.exercise[b-8i0e8j9c14] {
+    padding: 22px 22px 24px;
+    border-radius: var(--radius-card);
+    background: var(--surface);
+    box-shadow: var(--shadow-card);
+}
+
+.exercise-area[b-8i0e8j9c14]  .exercise h2 {
+    display: inline-block;
+    margin: 0 0 1rem;
+    padding: 6px 12px;
+    border-radius: 999px;
+    background: var(--primary-tint);
+    color: var(--primary-dark);
+    font: 500 0.8125rem/1.5 var(--font-text);
+}
+
+.exercise-area[b-8i0e8j9c14]  .prompt {
+    font-size: 0.9375rem;
+    font-weight: 600;
+}
+
+.exercise-area[b-8i0e8j9c14]  .hint {
+    color: var(--text-muted);
+    font-size: 0.875rem;
+}
+
+.exercise-area[b-8i0e8j9c14]  .spoken,
+.exercise-area[b-8i0e8j9c14]  .front {
+    margin: 0.5rem 0 1rem;
+    font-family: var(--font-title);
+    font-size: 1.4375rem;
+    font-weight: 600;
+    line-height: 1.3;
+}
+
+.exercise-area[b-8i0e8j9c14]  .audio {
+    display: block;
+    width: 100%;
+}
+
+.exercise-area[b-8i0e8j9c14]  .options,
+.exercise-area[b-8i0e8j9c14]  .pair-column {
+    display: grid;
+    align-content: start;
+    gap: 0.5rem;
+    min-width: 0;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.exercise-area[b-8i0e8j9c14]  .option,
+.exercise-area[b-8i0e8j9c14]  .pair {
+    width: 100%;
+    min-height: 48px;
+    padding: 12px 15px;
+    border: 1px solid var(--border-strong);
+    border-radius: var(--radius-control);
+    background: var(--surface);
+    color: var(--text);
+    font: 400 0.9375rem/1.4 var(--font-text);
+    text-align: left;
+    cursor: pointer;
+    transition: background-color var(--speed), border-color var(--speed), box-shadow var(--speed), transform var(--speed);
+}
+
+/* Green dot on the left of each choice */
+.exercise-area[b-8i0e8j9c14]  .option {
+    position: relative;
+    padding-left: 36px;
+}
+
+.exercise-area[b-8i0e8j9c14]  .option::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 16px;
+    width: 8px;
+    height: 8px;
+    margin-top: -4px;
+    border-radius: 50%;
+    background: var(--primary);
+}
+
+.exercise-area[b-8i0e8j9c14]  .option:enabled:hover,
+.exercise-area[b-8i0e8j9c14]  .pair:enabled:hover {
+    border-color: var(--primary);
+    box-shadow: var(--shadow-soft);
+    transform: var(--lift);
+}
+
+.exercise-area[b-8i0e8j9c14]  .option:disabled,
+.exercise-area[b-8i0e8j9c14]  .pair:disabled {
+    cursor: default;
+}
+
+.exercise-area[b-8i0e8j9c14]  .option-correct,
+.exercise-area[b-8i0e8j9c14]  .pair-matched {
+    border-color: var(--success);
+    background: var(--primary-tint);
+}
+
+.exercise-area[b-8i0e8j9c14]  .option-wrong {
+    border-color: var(--accent);
+    background: var(--accent-tint);
+}
+
+.exercise-area[b-8i0e8j9c14]  .option-wrong::before {
+    background: var(--accent);
+}
+
+.exercise-area[b-8i0e8j9c14]  .pair-selected {
+    border-color: var(--primary);
+    background: var(--primary-tint);
+    box-shadow: inset 0 0 0 1px var(--primary);
+}
+
+.exercise-area[b-8i0e8j9c14]  .pairs {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.5rem;
+}
+
+.exercise-area[b-8i0e8j9c14]  .answer-form {
+    display: grid;
+    gap: 0.625rem;
+}
+
+.exercise-area[b-8i0e8j9c14]  .answer-form label {
+    color: var(--text-muted);
+    font-size: 0.875rem;
+}
+
+.exercise-area[b-8i0e8j9c14]  .answer-input {
+    width: 100%;
+    min-height: 48px;
+    padding: 12px 15px;
+    border: 1px solid #7d8a85; /* 3:1 on white, as form fields need */
+    border-radius: var(--radius-control);
+    background: var(--surface);
+    color: var(--text);
+    font: 400 1.0625rem var(--font-text);
+}
+
+/* The dialogue inside an exercise sits on the soft message area, so white bubbles stand out. */
+.exercise-area[b-8i0e8j9c14]  .lines {
+    margin-bottom: 1rem;
+    padding: 18px 14px;
+    border-radius: var(--radius-control);
+    background: var(--surface-soft);
+}
+
+.exercise-area[b-8i0e8j9c14]  .line-missing {
+    outline: 2px dashed var(--primary);
+    outline-offset: 2px;
+}
+
+.exercise-area[b-8i0e8j9c14]  .feedback {
+    margin: 1rem 0 0;
+    padding: 12px 15px;
+    border-radius: var(--radius-control);
+    font-weight: 600;
+}
+
+.exercise-area[b-8i0e8j9c14]  .feedback-correct {
+    background: var(--primary-tint);
+    color: var(--primary-dark);
+}
+
+.exercise-area[b-8i0e8j9c14]  .feedback-wrong {
+    background: var(--accent-tint);
+    color: var(--accent-dark);
+}
+
+.exercise-area[b-8i0e8j9c14]  .solution {
+    display: block;
+    margin-top: 0.25rem;
+    font-weight: 400;
+}
+
+/* Cultural notes of the answered exercise, between the card and Next. */
+.notes[b-8i0e8j9c14] {
+    margin-top: 0.75rem;
+}
+
+.notes[b-8i0e8j9c14]  .phrase-note {
+    background: var(--surface);
+}
+
+.score[b-8i0e8j9c14] {
+    font-weight: 600;
+}
+
+@media (max-width: 479px) {
+    .exercise[b-8i0e8j9c14] {
+        padding: 18px 16px 20px;
+    }
+
+    .exercise-area[b-8i0e8j9c14]  .pair {
+        padding: 10px 12px;
+    }
+}
+/* _content/Shared.UI/Pages/PrivacyPage.razor.rz.scp.css */
+.privacy[b-7oyrjruav6] {
+    padding: 22px 22px 24px;
+    border-radius: var(--radius-card);
+    background: var(--surface);
+    box-shadow: var(--shadow-soft);
+    font-size: 0.9375rem;
+}
+
+/* Long URLs and email addresses must wrap on phones instead of widening the page. */
+.privacy a[b-7oyrjruav6] {
+    overflow-wrap: anywhere;
+}
+/* _content/Shared.UI/Pages/ScenarioPage.razor.rz.scp.css */
+/* Flashcards is the main action (see app.css), Practice the secondary one. */
+.flashcards-link[b-ljehr8ylcp],
+.practice-link[b-ljehr8ylcp] {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-right: 3rem;
+    text-decoration: none;
+}
+
+.practice-link[b-ljehr8ylcp] {
+    min-height: 48px;
+    margin-top: 0.625rem;
+    padding: 12px 3rem 12px 18px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-control);
+    background: var(--surface);
+    color: var(--text);
+    font-size: 0.96875rem;
+    transition: border-color var(--speed), box-shadow var(--speed), transform var(--speed);
+}
+
+.practice-link:hover[b-ljehr8ylcp] {
+    border-color: var(--primary);
+    box-shadow: var(--shadow-soft);
+    transform: var(--lift);
+}
+
+/* Decorative arrow; the empty alt text keeps screen readers from announcing it. */
+.flashcards-link[b-ljehr8ylcp]::after,
+.practice-link[b-ljehr8ylcp]::after {
+    content: "›";
+    content: "›" / "";
+    position: absolute;
+    top: 50%;
+    right: 1.125rem;
+    font-size: 1.5rem;
+    font-weight: 400;
+    line-height: 1;
+    transform: translateY(-50%);
+}
+
+.practice-link[b-ljehr8ylcp]::after {
+    color: var(--primary);
+}
+
+.flashcards-label[b-ljehr8ylcp] {
+    font-weight: 600;
+}
+
+.flashcards-meta[b-ljehr8ylcp] {
+    font-size: 0.8125rem;
+    font-weight: 400;
+}
+
+.practice-link .flashcards-meta[b-ljehr8ylcp] {
+    color: var(--text-muted);
+}
+
+/* Each dialogue is a chat card: green header, soft message area. */
+.dialogue[b-ljehr8ylcp] {
+    margin-top: 1.75rem;
+    overflow: hidden;
+    border-radius: var(--radius-card);
+    background: var(--surface-soft);
+    box-shadow: var(--shadow-card);
+}
+
+.dialogue h2[b-ljehr8ylcp] {
+    position: relative;
+    display: flow-root;
+    margin: 0;
+    min-height: 78px;
+    padding: 27px 20px 27px 76px;
+    background: linear-gradient(135deg, var(--primary-dark), var(--primary-light));
+    color: #fff;
+}
+
+/* Decorative avatar */
+.dialogue h2[b-ljehr8ylcp]::before {
+    content: "💬";
+    content: "💬" / "";
+    position: absolute;
+    top: 50%;
+    left: 20px;
+    display: grid;
+    place-items: center;
+    width: 42px;
+    height: 42px;
+    border-radius: 13px;
+    background: rgba(255, 255, 255, 0.16);
+    transform: translateY(-50%);
+}
+
+.dialogue .lines[b-ljehr8ylcp] {
+    min-height: 240px;
+    padding: 22px 18px;
+}
+
+@media (max-width: 479px) {
+    .dialogue h2[b-ljehr8ylcp] {
+        padding: 28px 16px 28px 70px;
+        font-size: 1.0625rem;
+    }
+
+    .dialogue h2[b-ljehr8ylcp]::before {
+        left: 16px;
+    }
+
+    .dialogue .lines[b-ljehr8ylcp] {
+        padding: 18px 14px;
+    }
+}

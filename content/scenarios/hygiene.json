@@ -1,0 +1,737 @@
+{
+  "$schema": "../schema.json",
+  "id": "hygiene",
+  "order": 10,
+  "level": "A2",
+  "icon": "🧼",
+  "title": {
+    "en": "Hygiene and safety",
+    "de": "Hygiene und Sicherheit",
+    "ro": "Igienă și siguranță"
+  },
+  "phrases": [
+    {
+      "id": "hygiene-hai-l-attestato-haccp",
+      "italian": "Hai l'attestato HACCP?",
+      "translation": {
+        "en": "Do you have the HACCP certificate?",
+        "de": "Hast du die HACCP-Bescheinigung?",
+        "ro": "Ai atestatul HACCP?"
+      },
+      "tags": [
+        "rules",
+        "questions"
+      ],
+      "reviewed": true,
+      "note": {
+        "en": "HACCP is the food hygiene system used across the EU. Anyone who handles food in Italy needs training; the course and its validity depend on the region.",
+        "de": "HACCP ist das EU-weite System für Lebensmittelhygiene. Wer in Italien mit Lebensmitteln arbeitet, braucht eine Schulung; Kurs und Gültigkeit hängen von der Region ab.",
+        "ro": "HACCP este sistemul de igienă alimentară folosit în toată UE. Cine lucrează cu alimente în Italia are nevoie de instruire; cursul și valabilitatea depind de regiune."
+      }
+    },
+    {
+      "id": "hygiene-si-ho-fatto-il-corso-a-marzo",
+      "italian": "Sì, ho fatto il corso a marzo.",
+      "translation": {
+        "en": "Yes, I did the course in March.",
+        "de": "Ja, ich habe den Kurs im März gemacht.",
+        "ro": "Da, am făcut cursul în martie."
+      },
+      "tags": [
+        "rules"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "hygiene-lavati-le-mani-prima-di-iniziare",
+      "italian": "Lavati le mani prima di iniziare.",
+      "translation": {
+        "en": "Wash your hands before you start.",
+        "de": "Wasch dir die Hände, bevor du anfängst.",
+        "ro": "Spală-te pe mâini înainte să începi."
+      },
+      "tags": [
+        "rules"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "hygiene-niente-anelli-e-niente-orologio",
+      "italian": "Niente anelli e niente orologio.",
+      "translation": {
+        "en": "No rings and no watch.",
+        "de": "Keine Ringe und keine Uhr.",
+        "ro": "Fără inele și fără ceas."
+      },
+      "tags": [
+        "rules"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "hygiene-dove-sono-i-guanti",
+      "italian": "Dove sono i guanti?",
+      "translation": {
+        "en": "Where are the gloves?",
+        "de": "Wo sind die Handschuhe?",
+        "ro": "Unde sunt mănușile?"
+      },
+      "tags": [
+        "rules",
+        "questions"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "hygiene-sullo-scaffale-con-le-cuffie",
+      "italian": "Sullo scaffale, con le cuffie.",
+      "translation": {
+        "en": "On the shelf, with the hairnets.",
+        "de": "Im Regal, bei den Haarnetzen.",
+        "ro": "Pe raft, lângă bonete."
+      },
+      "tags": [
+        "rules"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "hygiene-dove-metto-il-pollo-crudo",
+      "italian": "Dove metto il pollo crudo?",
+      "translation": {
+        "en": "Where do I put the raw chicken?",
+        "de": "Wohin kommt das rohe Hähnchen?",
+        "ro": "Unde pun puiul crud?"
+      },
+      "tags": [
+        "storage",
+        "questions"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "hygiene-in-frigo-sul-ripiano-piu-basso",
+      "italian": "In frigo, sul ripiano più basso.",
+      "translation": {
+        "en": "In the fridge, on the lowest shelf.",
+        "de": "In den Kühlschrank, ins unterste Fach.",
+        "ro": "În frigider, pe raftul cel mai de jos."
+      },
+      "tags": [
+        "storage"
+      ],
+      "reviewed": true,
+      "note": {
+        "en": "Raw meat goes at the bottom, so nothing drips onto ready-to-eat food.",
+        "de": "Rohes Fleisch kommt nach unten, damit nichts auf verzehrfertige Speisen tropft.",
+        "ro": "Carnea crudă se pune jos, ca să nu picure pe alimentele gata de consum."
+      }
+    },
+    {
+      "id": "hygiene-scrivi-la-data-sull-etichetta",
+      "italian": "Scrivi la data sull'etichetta.",
+      "translation": {
+        "en": "Write the date on the label.",
+        "de": "Schreib das Datum auf das Etikett.",
+        "ro": "Scrie data pe etichetă."
+      },
+      "tags": [
+        "storage"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "hygiene-questo-yogurt-e-scaduto",
+      "italian": "Questo yogurt è scaduto.",
+      "translation": {
+        "en": "This yoghurt is past its date.",
+        "de": "Dieser Joghurt ist abgelaufen.",
+        "ro": "Iaurtul acesta este expirat."
+      },
+      "tags": [
+        "storage"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "hygiene-buttalo-e-segnalo-sul-registro",
+      "italian": "Buttalo e scrivilo sul registro.",
+      "translation": {
+        "en": "Throw it away and note it in the log.",
+        "de": "Wirf ihn weg und trag es ins Protokoll ein.",
+        "ro": "Aruncă-l și notează în registru."
+      },
+      "tags": [
+        "storage"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "hygiene-il-frigo-segna-otto-gradi-e-troppo",
+      "italian": "Il frigo segna otto gradi, è troppo.",
+      "translation": {
+        "en": "The fridge says eight degrees, that's too much.",
+        "de": "Der Kühlschrank zeigt acht Grad, das ist zu viel.",
+        "ro": "Frigiderul arată opt grade, este prea mult."
+      },
+      "tags": [
+        "storage"
+      ],
+      "reviewed": true,
+      "note": {
+        "en": "A fridge for fresh food should stay at about 0–4 °C. If it is warmer, tell the person in charge at once.",
+        "de": "Ein Kühlschrank für frische Lebensmittel sollte etwa 0–4 °C haben. Ist er wärmer, sagen Sie sofort dem Verantwortlichen Bescheid.",
+        "ro": "Un frigider pentru alimente proaspete trebuie să aibă cam 0–4 °C. Dacă este mai cald, anunță imediat responsabilul."
+      }
+    },
+    {
+      "id": "hygiene-dobbiamo-pulire-il-piano-di-lavoro",
+      "italian": "Dobbiamo pulire il piano di lavoro.",
+      "translation": {
+        "en": "We have to clean the worktop.",
+        "de": "Wir müssen die Arbeitsfläche reinigen.",
+        "ro": "Trebuie să curățăm blatul de lucru."
+      },
+      "tags": [
+        "cleaning"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "hygiene-quale-detersivo-uso",
+      "italian": "Quale detersivo uso?",
+      "translation": {
+        "en": "Which cleaning product do I use?",
+        "de": "Welches Reinigungsmittel nehme ich?",
+        "ro": "Ce detergent folosesc?"
+      },
+      "tags": [
+        "cleaning",
+        "questions"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "hygiene-lo-sgrassatore-poi-il-disinfettante",
+      "italian": "Lo sgrassatore, poi il disinfettante.",
+      "translation": {
+        "en": "The degreaser, then the disinfectant.",
+        "de": "Den Fettlöser, dann das Desinfektionsmittel.",
+        "ro": "Degresantul, apoi dezinfectantul."
+      },
+      "tags": [
+        "cleaning"
+      ],
+      "reviewed": true,
+      "note": {
+        "en": "Between the two steps, rinse with water (“risciacquare”): clean, rinse, then disinfect.",
+        "de": "Zwischen den beiden Schritten mit Wasser abspülen („risciacquare“): reinigen, abspülen, dann desinfizieren.",
+        "ro": "Între cei doi pași se clătește cu apă („risciacquare”): cureți, clătești, apoi dezinfectezi."
+      }
+    },
+    {
+      "id": "hygiene-non-mischiare-mai-i-prodotti",
+      "italian": "Non mischiare mai i prodotti!",
+      "translation": {
+        "en": "Never mix the products!",
+        "de": "Misch die Mittel nie!",
+        "ro": "Nu amesteca niciodată produsele!"
+      },
+      "tags": [
+        "cleaning",
+        "safety"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "hygiene-la-lavastoviglie-e-piena-la-faccio-partire",
+      "italian": "La lavastoviglie è piena, la faccio partire.",
+      "translation": {
+        "en": "The dishwasher is full, I'll start it.",
+        "de": "Die Spülmaschine ist voll, ich stelle sie an.",
+        "ro": "Mașina de spălat vase este plină, o pornesc."
+      },
+      "tags": [
+        "cleaning"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "hygiene-poi-porta-fuori-la-spazzatura",
+      "italian": "Poi porta fuori la spazzatura.",
+      "translation": {
+        "en": "Then take the rubbish out.",
+        "de": "Bring danach den Müll raus.",
+        "ro": "Apoi du gunoiul afară."
+      },
+      "tags": [
+        "cleaning"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "hygiene-ho-un-taglio-al-dito",
+      "italian": "Ho un taglio al dito.",
+      "translation": {
+        "en": "I've cut my finger.",
+        "de": "Ich habe mir in den Finger geschnitten.",
+        "ro": "M-am tăiat la deget."
+      },
+      "tags": [
+        "accidents"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "hygiene-mettilo-sotto-l-acqua-fredda",
+      "italian": "Mettilo sotto l'acqua fredda.",
+      "translation": {
+        "en": "Hold it under cold water.",
+        "de": "Halt ihn unter kaltes Wasser.",
+        "ro": "Ține-l sub apă rece."
+      },
+      "tags": [
+        "accidents"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "hygiene-dov-e-la-cassetta-del-pronto-soccorso",
+      "italian": "Dov'è la cassetta del pronto soccorso?",
+      "translation": {
+        "en": "Where's the first-aid kit?",
+        "de": "Wo ist der Verbandskasten?",
+        "ro": "Unde este trusa de prim ajutor?"
+      },
+      "tags": [
+        "accidents",
+        "questions"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "hygiene-e-appesa-vicino-alla-porta",
+      "italian": "È appesa vicino alla porta.",
+      "translation": {
+        "en": "It's hanging by the door.",
+        "de": "Er hängt neben der Tür.",
+        "ro": "Este agățată lângă ușă."
+      },
+      "tags": [
+        "accidents"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "hygiene-metti-un-cerotto-blu-e-il-guanto",
+      "italian": "Mettiti un cerotto blu e un guanto.",
+      "translation": {
+        "en": "Put on a blue plaster and a glove.",
+        "de": "Kleb ein blaues Pflaster drauf und zieh einen Handschuh an.",
+        "ro": "Pune-ți un plasture albastru și o mănușă."
+      },
+      "tags": [
+        "accidents"
+      ],
+      "reviewed": true,
+      "note": {
+        "en": "Kitchens use blue plasters because they're easy to spot if one falls into the food.",
+        "de": "In Küchen verwendet man blaue Pflaster, weil man sie leicht sieht, falls eines ins Essen fällt.",
+        "ro": "În bucătării se folosesc plasturi albaștri, pentru că se văd ușor dacă ajung în mâncare."
+      }
+    },
+    {
+      "id": "hygiene-buongiorno-siamo-dell-asl-e-un-controllo",
+      "italian": "Buongiorno, siamo dell'ASL. È un controllo.",
+      "translation": {
+        "en": "Good morning, we're from the health authority. This is an inspection.",
+        "de": "Guten Tag, wir sind vom Gesundheitsamt. Das ist eine Kontrolle.",
+        "ro": "Bună ziua, suntem de la autoritatea sanitară. Este un control."
+      },
+      "tags": [
+        "inspection"
+      ],
+      "reviewed": true,
+      "note": {
+        "en": "The ASL is the local health authority (ATS in Lombardy). Its inspectors can come without warning, and so can the NAS, the Carabinieri's food safety unit.",
+        "de": "Die ASL ist die örtliche Gesundheitsbehörde (in der Lombardei ATS). Ihre Kontrolleure können unangemeldet kommen, ebenso die NAS, die Lebensmittelkontrolle der Carabinieri.",
+        "ro": "ASL este autoritatea sanitară locală (în Lombardia, ATS). Inspectorii ei pot veni fără anunț, la fel și NAS, unitatea Carabinierilor pentru siguranța alimentelor."
+      }
+    },
+    {
+      "id": "hygiene-buongiorno-chiamo-subito-il-titolare",
+      "italian": "Buongiorno, chiamo subito il titolare.",
+      "translation": {
+        "en": "Good morning, I'll call the owner right away.",
+        "de": "Guten Tag, ich rufe sofort den Inhaber.",
+        "ro": "Bună ziua, îl chem imediat pe proprietar."
+      },
+      "tags": [
+        "inspection"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "hygiene-possiamo-vedere-il-registro-delle-temperature",
+      "italian": "Possiamo vedere il registro delle temperature?",
+      "translation": {
+        "en": "Can we see the temperature log?",
+        "de": "Können wir das Temperaturprotokoll sehen?",
+        "ro": "Putem vedea registrul de temperaturi?"
+      },
+      "tags": [
+        "inspection",
+        "questions"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "hygiene-certo-e-qui-in-cucina",
+      "italian": "Certo, è qui in cucina.",
+      "translation": {
+        "en": "Of course, it's here in the kitchen.",
+        "de": "Natürlich, es ist hier in der Küche.",
+        "ro": "Sigur, este aici, în bucătărie."
+      },
+      "tags": [
+        "inspection"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "hygiene-chi-controlla-i-frigoriferi",
+      "italian": "Chi controlla i frigoriferi?",
+      "translation": {
+        "en": "Who checks the fridges?",
+        "de": "Wer kontrolliert die Kühlschränke?",
+        "ro": "Cine verifică frigiderele?"
+      },
+      "tags": [
+        "inspection",
+        "questions"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "hygiene-li-controlliamo-ogni-mattina-e-ogni-sera",
+      "italian": "Li controlliamo ogni mattina e ogni sera.",
+      "translation": {
+        "en": "We check them every morning and every evening.",
+        "de": "Wir kontrollieren sie jeden Morgen und jeden Abend.",
+        "ro": "Le verificăm în fiecare dimineață și în fiecare seară."
+      },
+      "tags": [
+        "inspection"
+      ],
+      "reviewed": true
+    }
+  ],
+  "dialogues": [
+    {
+      "title": {
+        "en": "The rules",
+        "de": "Die Regeln",
+        "ro": "Regulile"
+      },
+      "lines": [
+        {
+          "speaker": {
+            "en": "Manager",
+            "de": "Manager",
+            "ro": "Manager"
+          },
+          "isLearner": false,
+          "phraseId": "hygiene-hai-l-attestato-haccp"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "hygiene-si-ho-fatto-il-corso-a-marzo"
+        },
+        {
+          "speaker": {
+            "en": "Manager",
+            "de": "Manager",
+            "ro": "Manager"
+          },
+          "isLearner": false,
+          "phraseId": "hygiene-lavati-le-mani-prima-di-iniziare"
+        },
+        {
+          "speaker": {
+            "en": "Manager",
+            "de": "Manager",
+            "ro": "Manager"
+          },
+          "isLearner": false,
+          "phraseId": "hygiene-niente-anelli-e-niente-orologio"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "hygiene-dove-sono-i-guanti"
+        },
+        {
+          "speaker": {
+            "en": "Manager",
+            "de": "Manager",
+            "ro": "Manager"
+          },
+          "isLearner": false,
+          "phraseId": "hygiene-sullo-scaffale-con-le-cuffie"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Storing food",
+        "de": "Lebensmittel lagern",
+        "ro": "Depozitarea alimentelor"
+      },
+      "lines": [
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "hygiene-dove-metto-il-pollo-crudo"
+        },
+        {
+          "speaker": {
+            "en": "Kitchen",
+            "de": "Küche",
+            "ro": "Bucătărie"
+          },
+          "isLearner": false,
+          "phraseId": "hygiene-in-frigo-sul-ripiano-piu-basso"
+        },
+        {
+          "speaker": {
+            "en": "Kitchen",
+            "de": "Küche",
+            "ro": "Bucătărie"
+          },
+          "isLearner": false,
+          "phraseId": "hygiene-scrivi-la-data-sull-etichetta"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "hygiene-questo-yogurt-e-scaduto"
+        },
+        {
+          "speaker": {
+            "en": "Kitchen",
+            "de": "Küche",
+            "ro": "Bucătărie"
+          },
+          "isLearner": false,
+          "phraseId": "hygiene-buttalo-e-segnalo-sul-registro"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "hygiene-il-frigo-segna-otto-gradi-e-troppo"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Cleaning",
+        "de": "Reinigung",
+        "ro": "Curățenia"
+      },
+      "lines": [
+        {
+          "speaker": {
+            "en": "Colleague",
+            "de": "Kollegin",
+            "ro": "Colegă"
+          },
+          "isLearner": false,
+          "phraseId": "hygiene-dobbiamo-pulire-il-piano-di-lavoro"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "hygiene-quale-detersivo-uso"
+        },
+        {
+          "speaker": {
+            "en": "Colleague",
+            "de": "Kollegin",
+            "ro": "Colegă"
+          },
+          "isLearner": false,
+          "phraseId": "hygiene-lo-sgrassatore-poi-il-disinfettante"
+        },
+        {
+          "speaker": {
+            "en": "Colleague",
+            "de": "Kollegin",
+            "ro": "Colegă"
+          },
+          "isLearner": false,
+          "phraseId": "hygiene-non-mischiare-mai-i-prodotti"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "hygiene-la-lavastoviglie-e-piena-la-faccio-partire"
+        },
+        {
+          "speaker": {
+            "en": "Colleague",
+            "de": "Kollegin",
+            "ro": "Colegă"
+          },
+          "isLearner": false,
+          "phraseId": "hygiene-poi-porta-fuori-la-spazzatura"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "An accident",
+        "de": "Ein Unfall",
+        "ro": "Un accident"
+      },
+      "lines": [
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "hygiene-ho-un-taglio-al-dito"
+        },
+        {
+          "speaker": {
+            "en": "Colleague",
+            "de": "Kollegin",
+            "ro": "Colegă"
+          },
+          "isLearner": false,
+          "phraseId": "hygiene-mettilo-sotto-l-acqua-fredda"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "hygiene-dov-e-la-cassetta-del-pronto-soccorso"
+        },
+        {
+          "speaker": {
+            "en": "Colleague",
+            "de": "Kollegin",
+            "ro": "Colegă"
+          },
+          "isLearner": false,
+          "phraseId": "hygiene-e-appesa-vicino-alla-porta"
+        },
+        {
+          "speaker": {
+            "en": "Colleague",
+            "de": "Kollegin",
+            "ro": "Colegă"
+          },
+          "isLearner": false,
+          "phraseId": "hygiene-metti-un-cerotto-blu-e-il-guanto"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "An inspection",
+        "de": "Eine Kontrolle",
+        "ro": "Un control"
+      },
+      "lines": [
+        {
+          "speaker": {
+            "en": "Inspector",
+            "de": "Kontrolle",
+            "ro": "Inspector"
+          },
+          "isLearner": false,
+          "phraseId": "hygiene-buongiorno-siamo-dell-asl-e-un-controllo"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "hygiene-buongiorno-chiamo-subito-il-titolare"
+        },
+        {
+          "speaker": {
+            "en": "Inspector",
+            "de": "Kontrolle",
+            "ro": "Inspector"
+          },
+          "isLearner": false,
+          "phraseId": "hygiene-possiamo-vedere-il-registro-delle-temperature"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "hygiene-certo-e-qui-in-cucina"
+        },
+        {
+          "speaker": {
+            "en": "Inspector",
+            "de": "Kontrolle",
+            "ro": "Inspector"
+          },
+          "isLearner": false,
+          "phraseId": "hygiene-chi-controlla-i-frigoriferi"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "hygiene-li-controlliamo-ogni-mattina-e-ogni-sera"
+        }
+      ]
+    }
+  ]
+}

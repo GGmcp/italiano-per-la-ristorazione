@@ -1,0 +1,757 @@
+{
+  "$schema": "../schema.json",
+  "id": "work",
+  "order": 1,
+  "level": "A1",
+  "icon": "🤝",
+  "title": {
+    "en": "Job interview and first day",
+    "de": "Vorstellungsgespräch und erster Tag",
+    "ro": "Interviul și prima zi"
+  },
+  "phrases": [
+    {
+      "id": "work-buongiorno-sono-qui-per-il-colloquio",
+      "italian": "Buongiorno, sono qui per il colloquio.",
+      "translation": {
+        "en": "Good morning, I'm here for the interview.",
+        "de": "Guten Morgen, ich bin wegen des Vorstellungsgesprächs hier.",
+        "ro": "Bună ziua, am venit pentru interviu."
+      },
+      "tags": [
+        "interview"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "work-prego-si-accomodi",
+      "italian": "Prego, si accomodi.",
+      "translation": {
+        "en": "Please, have a seat.",
+        "de": "Bitte, nehmen Sie Platz.",
+        "ro": "Vă rog, luați loc."
+      },
+      "tags": [
+        "interview"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "work-ha-gia-lavorato-in-un-ristorante",
+      "italian": "Ha già lavorato in un ristorante?",
+      "translation": {
+        "en": "Have you worked in a restaurant before?",
+        "de": "Haben Sie schon einmal in einem Restaurant gearbeitet?",
+        "ro": "Ați mai lucrat într-un restaurant?"
+      },
+      "tags": [
+        "interview",
+        "questions"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "work-si-ho-due-anni-di-esperienza-in-sala",
+      "italian": "Sì, ho due anni di esperienza in sala.",
+      "translation": {
+        "en": "Yes, I have two years' experience waiting tables.",
+        "de": "Ja, ich habe zwei Jahre Erfahrung im Service.",
+        "ro": "Da, am doi ani de experiență în servire."
+      },
+      "tags": [
+        "interview"
+      ],
+      "reviewed": true,
+      "note": {
+        "en": "“La sala” is the dining room, so “lavorare in sala” means front of house. “Lavorare in cucina” is back of house.",
+        "de": "„La sala“ ist der Gastraum, „lavorare in sala“ heißt also im Service arbeiten. „Lavorare in cucina“ heißt in der Küche arbeiten.",
+        "ro": "„La sala” este sala de mese, deci „lavorare in sala” înseamnă să lucrezi la servire. „Lavorare in cucina” înseamnă să lucrezi la bucătărie."
+      }
+    },
+    {
+      "id": "work-quando-puo-iniziare",
+      "italian": "Quando può iniziare?",
+      "translation": {
+        "en": "When can you start?",
+        "de": "Wann können Sie anfangen?",
+        "ro": "Când puteți începe?"
+      },
+      "tags": [
+        "interview",
+        "questions"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "work-posso-iniziare-subito",
+      "italian": "Posso iniziare subito.",
+      "translation": {
+        "en": "I can start right away.",
+        "de": "Ich kann sofort anfangen.",
+        "ro": "Pot începe imediat."
+      },
+      "tags": [
+        "interview"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "work-che-tipo-di-contratto-e",
+      "italian": "Che tipo di contratto è?",
+      "translation": {
+        "en": "What kind of contract is it?",
+        "de": "Was für ein Vertrag ist das?",
+        "ro": "Ce fel de contract este?"
+      },
+      "tags": [
+        "contract",
+        "questions"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "work-e-un-contratto-a-tempo-determinato",
+      "italian": "È un contratto a tempo determinato.",
+      "translation": {
+        "en": "It's a fixed-term contract.",
+        "de": "Es ist ein befristeter Vertrag.",
+        "ro": "Este un contract pe perioadă determinată."
+      },
+      "tags": [
+        "contract"
+      ],
+      "reviewed": true,
+      "note": {
+        "en": "“Tempo determinato” is fixed-term, “tempo indeterminato” is permanent. A trial period (“periodo di prova”) must be agreed in writing.",
+        "de": "„Tempo determinato“ heißt befristet, „tempo indeterminato“ unbefristet. Eine Probezeit („periodo di prova“) muss schriftlich vereinbart werden.",
+        "ro": "„Tempo determinato” înseamnă pe perioadă determinată, iar „tempo indeterminato” pe perioadă nedeterminată. Perioada de probă („periodo di prova”) trebuie convenită în scris."
+      }
+    },
+    {
+      "id": "work-quante-ore-sono-alla-settimana",
+      "italian": "Quante ore sono alla settimana?",
+      "translation": {
+        "en": "How many hours a week is it?",
+        "de": "Wie viele Stunden sind es pro Woche?",
+        "ro": "Câte ore sunt pe săptămână?"
+      },
+      "tags": [
+        "contract",
+        "questions"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "work-quaranta-ore-con-un-giorno-di-riposo",
+      "italian": "Quaranta ore, con un giorno di riposo.",
+      "translation": {
+        "en": "Forty hours, with one day off.",
+        "de": "Vierzig Stunden, mit einem freien Tag.",
+        "ro": "Patruzeci de ore, cu o zi liberă."
+      },
+      "tags": [
+        "contract"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "work-quant-e-lo-stipendio",
+      "italian": "Posso chiedere qual è lo stipendio?",
+      "translation": {
+        "en": "May I ask what the pay is?",
+        "de": "Darf ich fragen, wie hoch der Lohn ist?",
+        "ro": "Pot să întreb care este salariul?"
+      },
+      "tags": [
+        "contract",
+        "questions"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "work-milletrecento-euro-netti-al-mese",
+      "italian": "Milletrecento euro netti al mese.",
+      "translation": {
+        "en": "One thousand three hundred euros a month after tax.",
+        "de": "Tausenddreihundert Euro netto im Monat.",
+        "ro": "O mie trei sute de euro net pe lună."
+      },
+      "tags": [
+        "contract"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "work-ciao-e-il-mio-primo-giorno",
+      "italian": "Ciao, è il mio primo giorno.",
+      "translation": {
+        "en": "Hi, it's my first day.",
+        "de": "Hallo, heute ist mein erster Tag.",
+        "ro": "Bună, este prima mea zi."
+      },
+      "tags": [
+        "team"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "work-benvenuto-nella-squadra",
+      "italian": "Benvenuto in squadra!",
+      "translation": {
+        "en": "Welcome to the team!",
+        "de": "Willkommen im Team!",
+        "ro": "Bine ai venit în echipă!"
+      },
+      "tags": [
+        "team"
+      ],
+      "reviewed": true,
+      "note": {
+        "en": "“Benvenuto” is said to a man, “benvenuta” to a woman. To a group: “benvenuti”.",
+        "de": "„Benvenuto“ sagt man zu einem Mann, „benvenuta“ zu einer Frau. Zu einer Gruppe: „benvenuti“.",
+        "ro": "„Benvenuto” se spune unui bărbat, „benvenuta” unei femei. Unui grup: „benvenuti”."
+      }
+    },
+    {
+      "id": "work-dove-posso-cambiarmi",
+      "italian": "Dove posso cambiarmi?",
+      "translation": {
+        "en": "Where can I get changed?",
+        "de": "Wo kann ich mich umziehen?",
+        "ro": "Unde mă pot schimba?"
+      },
+      "tags": [
+        "team",
+        "questions"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "work-lo-spogliatoio-e-in-fondo-a-sinistra",
+      "italian": "Lo spogliatoio è in fondo a sinistra.",
+      "translation": {
+        "en": "The changing room is at the back, on the left.",
+        "de": "Die Umkleide ist hinten links.",
+        "ro": "Vestiarul este în spate, pe stânga."
+      },
+      "tags": [
+        "team"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "work-ecco-la-divisa-e-il-grembiule",
+      "italian": "Ecco la divisa e il grembiule.",
+      "translation": {
+        "en": "Here's your uniform and apron.",
+        "de": "Hier sind deine Arbeitskleidung und deine Schürze.",
+        "ro": "Uite uniforma și șorțul."
+      },
+      "tags": [
+        "team"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "work-grazie-da-dove-comincio",
+      "italian": "Grazie. Da dove comincio?",
+      "translation": {
+        "en": "Thanks. Where do I start?",
+        "de": "Danke. Womit fange ich an?",
+        "ro": "Mulțumesc. Cu ce încep?"
+      },
+      "tags": [
+        "team",
+        "questions"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "work-a-che-ora-inizia-il-turno",
+      "italian": "A che ora inizia il turno?",
+      "translation": {
+        "en": "What time does the shift start?",
+        "de": "Um wie viel Uhr beginnt die Schicht?",
+        "ro": "La ce oră începe tura?"
+      },
+      "tags": [
+        "shifts",
+        "questions"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "work-domani-fai-l-apertura-alle-nove",
+      "italian": "Domani fai l'apertura, alle nove.",
+      "translation": {
+        "en": "Tomorrow you open up, at nine.",
+        "de": "Morgen machst du die Frühschicht, um neun.",
+        "ro": "Mâine faci deschiderea, la nouă."
+      },
+      "tags": [
+        "shifts"
+      ],
+      "reviewed": true,
+      "note": {
+        "en": "“Fare l'apertura” is the opening shift, “fare la chiusura” the closing one. A “turno spezzato” is a split shift: lunch, a break, then dinner.",
+        "de": "„Fare l'apertura“ ist die Schicht zur Öffnung, „fare la chiusura“ die zum Schließen. Ein „turno spezzato“ ist ein geteilter Dienst: mittags, Pause, dann abends.",
+        "ro": "„Fare l'apertura” este tura de deschidere, „fare la chiusura” cea de închidere. „Turno spezzato” este o tură împărțită: prânz, pauză, apoi cină."
+      }
+    },
+    {
+      "id": "work-chi-fa-la-chiusura",
+      "italian": "Chi fa la chiusura?",
+      "translation": {
+        "en": "Who's closing?",
+        "de": "Wer macht die Spätschicht?",
+        "ro": "Cine face închiderea?"
+      },
+      "tags": [
+        "shifts",
+        "questions"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "work-la-chiusura-la-fa-marco",
+      "italian": "La chiusura la fa Marco.",
+      "translation": {
+        "en": "Marco is closing.",
+        "de": "Die Spätschicht macht Marco.",
+        "ro": "Închiderea o face Marco."
+      },
+      "tags": [
+        "shifts"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "work-quando-e-il-mio-giorno-di-riposo",
+      "italian": "Quando è il mio giorno di riposo?",
+      "translation": {
+        "en": "When is my day off?",
+        "de": "Wann ist mein freier Tag?",
+        "ro": "Când este ziua mea liberă?"
+      },
+      "tags": [
+        "shifts",
+        "questions"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "work-il-lunedi-siamo-chiusi",
+      "italian": "Il lunedì siamo chiusi.",
+      "translation": {
+        "en": "We're closed on Mondays.",
+        "de": "Montags haben wir geschlossen.",
+        "ro": "Lunea suntem închiși."
+      },
+      "tags": [
+        "shifts"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "work-oggi-non-posso-venire-ho-la-febbre",
+      "italian": "Oggi non posso venire, ho la febbre.",
+      "translation": {
+        "en": "I can't come in today, I have a fever.",
+        "de": "Ich kann heute nicht kommen, ich habe Fieber.",
+        "ro": "Azi nu pot veni, am febră."
+      },
+      "tags": [
+        "shifts"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "work-va-bene-mandami-il-certificato-medico",
+      "italian": "Va bene. Mandami il numero del certificato.",
+      "translation": {
+        "en": "All right. Send me the certificate number.",
+        "de": "In Ordnung. Schick mir die Nummer der Krankmeldung.",
+        "ro": "Bine. Trimite-mi numărul certificatului medical."
+      },
+      "tags": [
+        "shifts"
+      ],
+      "reviewed": true,
+      "note": {
+        "en": "In Italy the doctor sends the certificate online to INPS, the social security institute. You give your employer only its number (“numero di protocollo”).",
+        "de": "In Italien schickt der Arzt die Krankmeldung online an das INPS, die Sozialversicherung. Dem Arbeitgeber geben Sie nur die Nummer („numero di protocollo“).",
+        "ro": "În Italia, medicul trimite certificatul online la INPS, institutul de asigurări sociale. Angajatorului îi dai doar numărul („numero di protocollo”)."
+      }
+    },
+    {
+      "id": "work-sabato-possiamo-fare-cambio-turno",
+      "italian": "Posso cambiare il turno di sabato?",
+      "translation": {
+        "en": "Can I swap my Saturday shift?",
+        "de": "Kann ich meine Schicht am Samstag tauschen?",
+        "ro": "Pot să schimb tura de sâmbătă?"
+      },
+      "tags": [
+        "shifts",
+        "questions"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "work-per-me-va-bene-chiedi-a-giulia",
+      "italian": "Per me va bene. Chiedi a Giulia.",
+      "translation": {
+        "en": "Fine by me. Ask Giulia.",
+        "de": "Von mir aus gern. Frag Giulia.",
+        "ro": "Din partea mea e în regulă. Întreab-o pe Giulia."
+      },
+      "tags": [
+        "shifts"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "work-scusi-il-ritardo-ho-perso-l-autobus",
+      "italian": "Scusi il ritardo, ho perso l'autobus.",
+      "translation": {
+        "en": "Sorry I'm late, I missed the bus.",
+        "de": "Entschuldigen Sie die Verspätung, ich habe den Bus verpasst.",
+        "ro": "Scuzați întârzierea, am pierdut autobuzul."
+      },
+      "tags": [
+        "shifts"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "work-la-prossima-volta-avvisami-prima",
+      "italian": "La prossima volta avvisami prima.",
+      "translation": {
+        "en": "Next time, let me know beforehand.",
+        "de": "Sag mir nächstes Mal vorher Bescheid.",
+        "ro": "Data viitoare anunță-mă înainte."
+      },
+      "tags": [
+        "shifts"
+      ],
+      "reviewed": true
+    }
+  ],
+  "dialogues": [
+    {
+      "title": {
+        "en": "The interview",
+        "de": "Das Vorstellungsgespräch",
+        "ro": "Interviul"
+      },
+      "lines": [
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "work-buongiorno-sono-qui-per-il-colloquio"
+        },
+        {
+          "speaker": {
+            "en": "Manager",
+            "de": "Manager",
+            "ro": "Manager"
+          },
+          "isLearner": false,
+          "phraseId": "work-prego-si-accomodi"
+        },
+        {
+          "speaker": {
+            "en": "Manager",
+            "de": "Manager",
+            "ro": "Manager"
+          },
+          "isLearner": false,
+          "phraseId": "work-ha-gia-lavorato-in-un-ristorante"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "work-si-ho-due-anni-di-esperienza-in-sala"
+        },
+        {
+          "speaker": {
+            "en": "Manager",
+            "de": "Manager",
+            "ro": "Manager"
+          },
+          "isLearner": false,
+          "phraseId": "work-quando-puo-iniziare"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "work-posso-iniziare-subito"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "The contract",
+        "de": "Der Vertrag",
+        "ro": "Contractul"
+      },
+      "lines": [
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "work-che-tipo-di-contratto-e"
+        },
+        {
+          "speaker": {
+            "en": "Manager",
+            "de": "Manager",
+            "ro": "Manager"
+          },
+          "isLearner": false,
+          "phraseId": "work-e-un-contratto-a-tempo-determinato"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "work-quante-ore-sono-alla-settimana"
+        },
+        {
+          "speaker": {
+            "en": "Manager",
+            "de": "Manager",
+            "ro": "Manager"
+          },
+          "isLearner": false,
+          "phraseId": "work-quaranta-ore-con-un-giorno-di-riposo"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "work-quant-e-lo-stipendio"
+        },
+        {
+          "speaker": {
+            "en": "Manager",
+            "de": "Manager",
+            "ro": "Manager"
+          },
+          "isLearner": false,
+          "phraseId": "work-milletrecento-euro-netti-al-mese"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "The first day",
+        "de": "Der erste Tag",
+        "ro": "Prima zi"
+      },
+      "lines": [
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "work-ciao-e-il-mio-primo-giorno"
+        },
+        {
+          "speaker": {
+            "en": "Colleague",
+            "de": "Kollegin",
+            "ro": "Colegă"
+          },
+          "isLearner": false,
+          "phraseId": "work-benvenuto-nella-squadra"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "work-dove-posso-cambiarmi"
+        },
+        {
+          "speaker": {
+            "en": "Colleague",
+            "de": "Kollegin",
+            "ro": "Colegă"
+          },
+          "isLearner": false,
+          "phraseId": "work-lo-spogliatoio-e-in-fondo-a-sinistra"
+        },
+        {
+          "speaker": {
+            "en": "Colleague",
+            "de": "Kollegin",
+            "ro": "Colegă"
+          },
+          "isLearner": false,
+          "phraseId": "work-ecco-la-divisa-e-il-grembiule"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "work-grazie-da-dove-comincio"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Shifts",
+        "de": "Die Schichten",
+        "ro": "Turele"
+      },
+      "lines": [
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "work-a-che-ora-inizia-il-turno"
+        },
+        {
+          "speaker": {
+            "en": "Manager",
+            "de": "Manager",
+            "ro": "Manager"
+          },
+          "isLearner": false,
+          "phraseId": "work-domani-fai-l-apertura-alle-nove"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "work-chi-fa-la-chiusura"
+        },
+        {
+          "speaker": {
+            "en": "Manager",
+            "de": "Manager",
+            "ro": "Manager"
+          },
+          "isLearner": false,
+          "phraseId": "work-la-chiusura-la-fa-marco"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "work-quando-e-il-mio-giorno-di-riposo"
+        },
+        {
+          "speaker": {
+            "en": "Manager",
+            "de": "Manager",
+            "ro": "Manager"
+          },
+          "isLearner": false,
+          "phraseId": "work-il-lunedi-siamo-chiusi"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "A problem with the shift",
+        "de": "Ein Problem mit der Schicht",
+        "ro": "O problemă cu tura"
+      },
+      "lines": [
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "work-oggi-non-posso-venire-ho-la-febbre"
+        },
+        {
+          "speaker": {
+            "en": "Manager",
+            "de": "Manager",
+            "ro": "Manager"
+          },
+          "isLearner": false,
+          "phraseId": "work-va-bene-mandami-il-certificato-medico"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "work-sabato-possiamo-fare-cambio-turno"
+        },
+        {
+          "speaker": {
+            "en": "Manager",
+            "de": "Manager",
+            "ro": "Manager"
+          },
+          "isLearner": false,
+          "phraseId": "work-per-me-va-bene-chiedi-a-giulia"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "work-scusi-il-ritardo-ho-perso-l-autobus"
+        },
+        {
+          "speaker": {
+            "en": "Manager",
+            "de": "Manager",
+            "ro": "Manager"
+          },
+          "isLearner": false,
+          "phraseId": "work-la-prossima-volta-avvisami-prima"
+        }
+      ]
+    }
+  ]
+}

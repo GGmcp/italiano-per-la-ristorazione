@@ -1,0 +1,774 @@
+{
+  "$schema": "../schema.json",
+  "id": "kitchen",
+  "order": 9,
+  "level": "A2",
+  "icon": "👨‍🍳",
+  "title": {
+    "en": "In the kitchen",
+    "de": "In der Küche",
+    "ro": "În bucătărie"
+  },
+  "phrases": [
+    {
+      "id": "kitchen-comanda-tavolo-quattro-due-carbonare",
+      "italian": "Comanda! Tavolo quattro: due carbonare.",
+      "translation": {
+        "en": "Order in! Table four: two carbonaras.",
+        "de": "Neue Bestellung! Tisch vier: zwei Carbonara.",
+        "ro": "Comandă! Masa patru: două carbonara."
+      },
+      "tags": [
+        "orders"
+      ],
+      "reviewed": true,
+      "note": {
+        "en": "“Comanda” is the order as it goes to the kitchen; guests say “ordine” or “ordinazione”.",
+        "de": "„Comanda“ ist der Bestellzettel für die Küche; Gäste sagen „ordine“ oder „ordinazione“.",
+        "ro": "„Comanda” este comanda care ajunge la bucătărie; clienții spun „ordine” sau „ordinazione”."
+      }
+    },
+    {
+      "id": "kitchen-ricevuto",
+      "italian": "Ricevuto!",
+      "translation": {
+        "en": "Got it!",
+        "de": "Verstanden!",
+        "ro": "Am înțeles!"
+      },
+      "tags": [
+        "orders"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "kitchen-quanti-minuti-per-i-primi",
+      "italian": "Quanti minuti per i primi?",
+      "translation": {
+        "en": "How many minutes for the first courses?",
+        "de": "Wie viele Minuten für die ersten Gänge?",
+        "ro": "Câte minute pentru felul întâi?"
+      },
+      "tags": [
+        "orders",
+        "questions"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "kitchen-otto-minuti-chef",
+      "italian": "Otto minuti, chef.",
+      "translation": {
+        "en": "Eight minutes, chef.",
+        "de": "Acht Minuten, Chef.",
+        "ro": "Opt minute, chef."
+      },
+      "tags": [
+        "orders"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "kitchen-butta-la-pasta",
+      "italian": "Butta la pasta!",
+      "translation": {
+        "en": "Put the pasta on!",
+        "de": "Wirf die Nudeln ins Wasser!",
+        "ro": "Pune pastele la fiert!"
+      },
+      "tags": [
+        "cooking"
+      ],
+      "reviewed": true,
+      "note": {
+        "en": "In central and southern Italy you also hear “Cala la pasta!”. It means the same: put the pasta in the boiling water.",
+        "de": "In Mittel- und Süditalien hört man auch „Cala la pasta!“. Es bedeutet dasselbe: die Nudeln ins kochende Wasser geben.",
+        "ro": "În centrul și sudul Italiei se aude și „Cala la pasta!”. Înseamnă același lucru: pune pastele în apa clocotită."
+      }
+    },
+    {
+      "id": "kitchen-si-chef",
+      "italian": "Sì, chef!",
+      "translation": {
+        "en": "Yes, chef!",
+        "de": "Ja, Chef!",
+        "ro": "Da, chef!"
+      },
+      "tags": [
+        "orders"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "kitchen-fai-partire-i-secondi-del-tavolo-nove",
+      "italian": "Fai partire i secondi del tavolo nove.",
+      "translation": {
+        "en": "Start the main courses for table nine.",
+        "de": "Fang mit den Hauptgängen für Tisch neun an.",
+        "ro": "Începe felurile principale pentru masa nouă."
+      },
+      "tags": [
+        "orders"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "kitchen-lava-l-insalata-e-taglia-i-pomodori",
+      "italian": "Lava l'insalata e taglia i pomodori.",
+      "translation": {
+        "en": "Wash the salad and cut the tomatoes.",
+        "de": "Wasch den Salat und schneide die Tomaten.",
+        "ro": "Spală salata și taie roșiile."
+      },
+      "tags": [
+        "preparation"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "kitchen-li-taglio-a-fette-o-a-cubetti",
+      "italian": "Li taglio a fette o a cubetti?",
+      "translation": {
+        "en": "Shall I slice them or dice them?",
+        "de": "Soll ich sie in Scheiben oder in Würfel schneiden?",
+        "ro": "Le tai felii sau cubulețe?"
+      },
+      "tags": [
+        "preparation",
+        "questions"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "kitchen-a-cubetti-piccoli",
+      "italian": "A cubetti, piccoli.",
+      "translation": {
+        "en": "Dice them, small.",
+        "de": "In Würfel, klein.",
+        "ro": "Cubulețe, mici."
+      },
+      "tags": [
+        "preparation"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "kitchen-dov-e-il-coltello-grande",
+      "italian": "Dov'è il coltello grande?",
+      "translation": {
+        "en": "Where's the big knife?",
+        "de": "Wo ist das große Messer?",
+        "ro": "Unde este cuțitul mare?"
+      },
+      "tags": [
+        "tools",
+        "questions"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "kitchen-nel-cassetto-accanto-al-tagliere",
+      "italian": "Nel cassetto, accanto al tagliere.",
+      "translation": {
+        "en": "In the drawer, next to the chopping board.",
+        "de": "In der Schublade, neben dem Schneidebrett.",
+        "ro": "În sertar, lângă tocător."
+      },
+      "tags": [
+        "tools"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "kitchen-trita-la-cipolla-e-pela-le-patate",
+      "italian": "Trita la cipolla e pela le patate.",
+      "translation": {
+        "en": "Chop the onion and peel the potatoes.",
+        "de": "Hack die Zwiebel und schäl die Kartoffeln.",
+        "ro": "Toacă ceapa și curăță cartofii."
+      },
+      "tags": [
+        "preparation"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "kitchen-dietro",
+      "italian": "Dietro!",
+      "translation": {
+        "en": "Behind you!",
+        "de": "Hinter dir!",
+        "ro": "În spate!"
+      },
+      "tags": [
+        "safety"
+      ],
+      "reviewed": true,
+      "note": {
+        "en": "Call “Dietro!” whenever you pass behind someone, and “Caldo!” when you carry something hot. You also hear “Permesso!” and “Alle spalle!”.",
+        "de": "Rufen Sie „Dietro!“, wenn Sie hinter jemandem vorbeigehen, und „Caldo!“, wenn Sie etwas Heißes tragen. Man hört auch „Permesso!“ und „Alle spalle!“.",
+        "ro": "Strigă „Dietro!” când treci prin spatele cuiva și „Caldo!” când duci ceva fierbinte. Se aude și „Permesso!” sau „Alle spalle!”."
+      }
+    },
+    {
+      "id": "kitchen-passa-pure",
+      "italian": "Passa pure.",
+      "translation": {
+        "en": "Go ahead.",
+        "de": "Geh ruhig durch.",
+        "ro": "Treci."
+      },
+      "tags": [
+        "safety"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "kitchen-attenzione-pentola-calda",
+      "italian": "Attenzione, pentola calda!",
+      "translation": {
+        "en": "Careful, hot pot!",
+        "de": "Vorsicht, heißer Topf!",
+        "ro": "Atenție, oală fierbinte!"
+      },
+      "tags": [
+        "safety"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "kitchen-attento-il-pavimento-e-bagnato",
+      "italian": "Attento, il pavimento è bagnato.",
+      "translation": {
+        "en": "Careful, the floor is wet.",
+        "de": "Pass auf, der Boden ist nass.",
+        "ro": "Atenție, podeaua este udă."
+      },
+      "tags": [
+        "safety"
+      ],
+      "reviewed": true,
+      "note": {
+        "en": "“Attento” is said to a man, “attenta” to a woman. “Attenzione!” works for everyone.",
+        "de": "„Attento“ sagt man zu einem Mann, „attenta“ zu einer Frau. „Attenzione!“ passt immer.",
+        "ro": "„Attento” se spune unui bărbat, „attenta” unei femei. „Attenzione!” merge pentru oricine."
+      }
+    },
+    {
+      "id": "kitchen-mi-dai-una-mano-per-favore",
+      "italian": "Mi dai una mano, per favore?",
+      "translation": {
+        "en": "Can you give me a hand, please?",
+        "de": "Hilfst du mir bitte kurz?",
+        "ro": "Mă ajuți puțin, te rog?"
+      },
+      "tags": [
+        "team",
+        "questions"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "kitchen-arrivo",
+      "italian": "Arrivo!",
+      "translation": {
+        "en": "Coming!",
+        "de": "Ich komme!",
+        "ro": "Vin!"
+      },
+      "tags": [
+        "team"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "kitchen-assaggia-il-sugo-manca-il-sale",
+      "italian": "Assaggia il sugo. Manca il sale?",
+      "translation": {
+        "en": "Taste the sauce. Does it need salt?",
+        "de": "Probier die Soße. Fehlt Salz?",
+        "ro": "Gustă sosul. Mai trebuie sare?"
+      },
+      "tags": [
+        "cooking",
+        "questions"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "kitchen-si-manca-un-pizzico-di-sale",
+      "italian": "Sì, manca un pizzico di sale.",
+      "translation": {
+        "en": "Yes, it needs a pinch of salt.",
+        "de": "Ja, es fehlt eine Prise Salz.",
+        "ro": "Da, mai trebuie un praf de sare."
+      },
+      "tags": [
+        "cooking"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "kitchen-abbassa-il-fuoco-e-mescola",
+      "italian": "Abbassa il fuoco e mescola.",
+      "translation": {
+        "en": "Turn down the heat and stir.",
+        "de": "Stell die Hitze kleiner und rühr um.",
+        "ro": "Dă focul mai mic și amestecă."
+      },
+      "tags": [
+        "cooking"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "kitchen-quanto-deve-cuocere-la-carne",
+      "italian": "Quanto deve cuocere la carne?",
+      "translation": {
+        "en": "How long does the meat need to cook?",
+        "de": "Wie lange muss das Fleisch garen?",
+        "ro": "Cât trebuie gătită carnea?"
+      },
+      "tags": [
+        "cooking",
+        "questions"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "kitchen-altri-dieci-minuti-in-forno",
+      "italian": "Altri dieci minuti in forno.",
+      "translation": {
+        "en": "Another ten minutes in the oven.",
+        "de": "Noch zehn Minuten im Ofen.",
+        "ro": "Încă zece minute la cuptor."
+      },
+      "tags": [
+        "cooking"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "kitchen-scola-la-pasta-e-al-dente",
+      "italian": "Scola la pasta, è al dente.",
+      "translation": {
+        "en": "Drain the pasta, it's al dente.",
+        "de": "Gieß die Nudeln ab, sie sind al dente.",
+        "ro": "Scurge pastele, sunt al dente."
+      },
+      "tags": [
+        "cooking"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "kitchen-servizio-tavolo-quattro-e-pronto",
+      "italian": "Servizio! Tavolo quattro è pronto.",
+      "translation": {
+        "en": "Service! Table four is ready.",
+        "de": "Service! Tisch vier ist fertig.",
+        "ro": "Servire! Masa patru este gata."
+      },
+      "tags": [
+        "orders"
+      ],
+      "reviewed": true,
+      "note": {
+        "en": "“Servizio!” tells the waiters that the plates are ready. Some kitchens call “Pronto!” or ring a bell instead.",
+        "de": "„Servizio!“ sagt dem Service, dass die Teller fertig sind. In manchen Küchen ruft man „Pronto!“ oder klingelt.",
+        "ro": "„Servizio!” îi anunță pe ospătari că farfuriile sunt gata. În unele bucătării se strigă „Pronto!” sau se sună un clopoțel."
+      }
+    },
+    {
+      "id": "kitchen-porto-fuori-i-piatti",
+      "italian": "Porto fuori i piatti.",
+      "translation": {
+        "en": "I'm taking the plates out.",
+        "de": "Ich bringe die Teller raus.",
+        "ro": "Duc farfuriile în sală."
+      },
+      "tags": [
+        "orders"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "kitchen-manca-il-contorno-del-tavolo-sei",
+      "italian": "Manca il contorno del tavolo sei.",
+      "translation": {
+        "en": "The side dish for table six is missing.",
+        "de": "Die Beilage für Tisch sechs fehlt.",
+        "ro": "Lipsește garnitura pentru masa șase."
+      },
+      "tags": [
+        "orders"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "kitchen-due-minuti-ed-esce",
+      "italian": "Due minuti ed esce.",
+      "translation": {
+        "en": "Two minutes and it's out.",
+        "de": "Zwei Minuten, dann ist sie fertig.",
+        "ro": "Două minute și e gata."
+      },
+      "tags": [
+        "orders"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "kitchen-e-finito-il-basilico",
+      "italian": "È finito il basilico.",
+      "translation": {
+        "en": "We're out of basil.",
+        "de": "Das Basilikum ist alle.",
+        "ro": "S-a terminat busuiocul."
+      },
+      "tags": [
+        "stock"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "kitchen-prendilo-in-cella-frigorifera",
+      "italian": "Prendilo in cella frigorifera.",
+      "translation": {
+        "en": "Get some from the cold room.",
+        "de": "Hol welches aus dem Kühlraum.",
+        "ro": "Ia din camera frigorifică."
+      },
+      "tags": [
+        "stock"
+      ],
+      "reviewed": true
+    }
+  ],
+  "dialogues": [
+    {
+      "title": {
+        "en": "The order comes in",
+        "de": "Die Bestellung kommt rein",
+        "ro": "Vine comanda"
+      },
+      "lines": [
+        {
+          "speaker": {
+            "en": "Kitchen",
+            "de": "Küche",
+            "ro": "Bucătărie"
+          },
+          "isLearner": false,
+          "phraseId": "kitchen-comanda-tavolo-quattro-due-carbonare"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "kitchen-ricevuto"
+        },
+        {
+          "speaker": {
+            "en": "Kitchen",
+            "de": "Küche",
+            "ro": "Bucătărie"
+          },
+          "isLearner": false,
+          "phraseId": "kitchen-quanti-minuti-per-i-primi"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "kitchen-otto-minuti-chef"
+        },
+        {
+          "speaker": {
+            "en": "Kitchen",
+            "de": "Küche",
+            "ro": "Bucătărie"
+          },
+          "isLearner": false,
+          "phraseId": "kitchen-butta-la-pasta"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "kitchen-si-chef"
+        },
+        {
+          "speaker": {
+            "en": "Kitchen",
+            "de": "Küche",
+            "ro": "Bucătărie"
+          },
+          "isLearner": false,
+          "phraseId": "kitchen-fai-partire-i-secondi-del-tavolo-nove"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Preparing ingredients",
+        "de": "Zutaten vorbereiten",
+        "ro": "Pregătirea ingredientelor"
+      },
+      "lines": [
+        {
+          "speaker": {
+            "en": "Kitchen",
+            "de": "Küche",
+            "ro": "Bucătărie"
+          },
+          "isLearner": false,
+          "phraseId": "kitchen-lava-l-insalata-e-taglia-i-pomodori"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "kitchen-li-taglio-a-fette-o-a-cubetti"
+        },
+        {
+          "speaker": {
+            "en": "Kitchen",
+            "de": "Küche",
+            "ro": "Bucătărie"
+          },
+          "isLearner": false,
+          "phraseId": "kitchen-a-cubetti-piccoli"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "kitchen-dov-e-il-coltello-grande"
+        },
+        {
+          "speaker": {
+            "en": "Kitchen",
+            "de": "Küche",
+            "ro": "Bucătărie"
+          },
+          "isLearner": false,
+          "phraseId": "kitchen-nel-cassetto-accanto-al-tagliere"
+        },
+        {
+          "speaker": {
+            "en": "Kitchen",
+            "de": "Küche",
+            "ro": "Bucătărie"
+          },
+          "isLearner": false,
+          "phraseId": "kitchen-trita-la-cipolla-e-pela-le-patate"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Moving around",
+        "de": "Unterwegs in der Küche",
+        "ro": "Deplasarea prin bucătărie"
+      },
+      "lines": [
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "kitchen-dietro"
+        },
+        {
+          "speaker": {
+            "en": "Colleague",
+            "de": "Kollegin",
+            "ro": "Colegă"
+          },
+          "isLearner": false,
+          "phraseId": "kitchen-passa-pure"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "kitchen-attenzione-pentola-calda"
+        },
+        {
+          "speaker": {
+            "en": "Colleague",
+            "de": "Kollegin",
+            "ro": "Colegă"
+          },
+          "isLearner": false,
+          "phraseId": "kitchen-attento-il-pavimento-e-bagnato"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "kitchen-mi-dai-una-mano-per-favore"
+        },
+        {
+          "speaker": {
+            "en": "Colleague",
+            "de": "Kollegin",
+            "ro": "Colegă"
+          },
+          "isLearner": false,
+          "phraseId": "kitchen-arrivo"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Cooking",
+        "de": "Kochen",
+        "ro": "Gătitul"
+      },
+      "lines": [
+        {
+          "speaker": {
+            "en": "Kitchen",
+            "de": "Küche",
+            "ro": "Bucătărie"
+          },
+          "isLearner": false,
+          "phraseId": "kitchen-assaggia-il-sugo-manca-il-sale"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "kitchen-si-manca-un-pizzico-di-sale"
+        },
+        {
+          "speaker": {
+            "en": "Kitchen",
+            "de": "Küche",
+            "ro": "Bucătărie"
+          },
+          "isLearner": false,
+          "phraseId": "kitchen-abbassa-il-fuoco-e-mescola"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "kitchen-quanto-deve-cuocere-la-carne"
+        },
+        {
+          "speaker": {
+            "en": "Kitchen",
+            "de": "Küche",
+            "ro": "Bucătărie"
+          },
+          "isLearner": false,
+          "phraseId": "kitchen-altri-dieci-minuti-in-forno"
+        },
+        {
+          "speaker": {
+            "en": "Kitchen",
+            "de": "Küche",
+            "ro": "Bucătărie"
+          },
+          "isLearner": false,
+          "phraseId": "kitchen-scola-la-pasta-e-al-dente"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Service",
+        "de": "Der Service läuft",
+        "ro": "În timpul servirii"
+      },
+      "lines": [
+        {
+          "speaker": {
+            "en": "Kitchen",
+            "de": "Küche",
+            "ro": "Bucătărie"
+          },
+          "isLearner": false,
+          "phraseId": "kitchen-servizio-tavolo-quattro-e-pronto"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "kitchen-porto-fuori-i-piatti"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "kitchen-manca-il-contorno-del-tavolo-sei"
+        },
+        {
+          "speaker": {
+            "en": "Kitchen",
+            "de": "Küche",
+            "ro": "Bucătărie"
+          },
+          "isLearner": false,
+          "phraseId": "kitchen-due-minuti-ed-esce"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "kitchen-e-finito-il-basilico"
+        },
+        {
+          "speaker": {
+            "en": "Kitchen",
+            "de": "Küche",
+            "ro": "Bucătărie"
+          },
+          "isLearner": false,
+          "phraseId": "kitchen-prendilo-in-cella-frigorifera"
+        }
+      ]
+    }
+  ]
+}

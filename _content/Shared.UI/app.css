@@ -1,0 +1,287 @@
+/* Base styles and the components several pages share. Page-specific rules are in the scoped .razor.css files. */
+
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+html {
+    -webkit-text-size-adjust: 100%;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    background:
+        radial-gradient(circle at 0 0, rgba(0, 112, 60, 0.08), transparent 32rem) no-repeat,
+        radial-gradient(circle at 100% 100%, rgba(0, 112, 60, 0.07), transparent 32rem) no-repeat,
+        var(--bg);
+    color: var(--text);
+    font-family: var(--font-text);
+    font-size: 1rem;
+    line-height: 1.5;
+    overflow-wrap: break-word;
+}
+
+h1, h2, h3 {
+    font-family: var(--font-title);
+    font-weight: 600;
+    line-height: 1.2;
+}
+
+h1 {
+    margin: 0.5rem 0 1rem;
+    font-size: clamp(1.75rem, 1.15rem + 3.1vw, 2.625rem);
+    letter-spacing: -0.01em;
+}
+
+h2 {
+    margin: 2rem 0 1rem;
+    font-size: 1.1875rem;
+}
+
+a {
+    color: var(--primary-dark);
+    text-underline-offset: 0.2em;
+}
+
+:focus-visible {
+    outline: 3px solid var(--text);
+    outline-offset: 3px;
+}
+
+/* Blazor focuses the h1 after navigation for screen readers; that programmatic focus needs no outline. */
+h1:focus {
+    outline: none;
+}
+
+/* ---- Shared components ---- */
+
+.back-link {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    font-size: 0.9375rem;
+    font-weight: 500;
+    text-decoration: none;
+}
+
+.back-link:hover {
+    text-decoration: underline;
+}
+
+.status {
+    color: var(--text-muted);
+}
+
+.notice {
+    padding: 0.75rem 1rem;
+    border-radius: var(--radius-control);
+    background: var(--warning-tint);
+    color: var(--warning);
+    font-size: 0.875rem;
+}
+
+/* Main button */
+.retry, .reveal, .primary, .check, .flashcards-link {
+    width: 100%;
+    min-height: 48px;
+    padding: 14px 18px;
+    border: 1px solid transparent;
+    border-radius: var(--radius-button);
+    background: var(--primary);
+    color: #fff;
+    font: 600 0.96875rem/1.3 var(--font-text);
+    cursor: pointer;
+    transition: background-color var(--speed), box-shadow var(--speed), transform var(--speed);
+}
+
+.retry:hover, .reveal:hover, .primary:hover, .check:enabled:hover, .flashcards-link:hover {
+    background: var(--primary-dark);
+    box-shadow: var(--shadow-soft);
+    transform: var(--lift);
+}
+
+.check:disabled {
+    background: var(--border);
+    color: var(--text-muted);
+    cursor: default;
+}
+
+/* The green "go on" variant */
+.primary.next {
+    margin-top: 1rem;
+    background: var(--success);
+}
+
+.primary.next:hover {
+    background: var(--primary-dark);
+}
+
+/* Small pill: streak, completed */
+.streak, .completed {
+    display: inline-block;
+    border-radius: 999px;
+    background: var(--primary-tint);
+    color: var(--primary-dark);
+    font-size: 0.8125rem;
+    font-weight: 500;
+}
+
+.streak {
+    margin: 0;
+    padding: 6px 12px;
+}
+
+.completed {
+    padding: 1px 10px;
+}
+
+/* White card with the result of a session */
+.done {
+    padding: 22px 22px 24px;
+    border-radius: var(--radius-card);
+    background: var(--surface);
+    box-shadow: var(--shadow-soft);
+    text-align: center;
+}
+
+.done h2 {
+    margin-top: 0;
+    font-size: 1.5rem;
+}
+
+.card-progress, .exercise-progress {
+    color: var(--text-muted);
+    font-size: 0.8125rem;
+    font-weight: 500;
+}
+
+/* Chat bubbles, on the scenario page and in "Complete the dialogue". The learner is on the right. */
+.lines {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.line {
+    display: flex;
+    flex-direction: column;
+    gap: 0.125rem;
+    max-width: 88%;
+    padding: 12px 15px;
+    box-shadow: var(--shadow-bubble);
+}
+
+.line-other {
+    align-self: flex-start;
+    border-radius: 16px 16px 16px 6px;
+    background: var(--surface);
+}
+
+.line-learner {
+    align-self: flex-end;
+    border-radius: 16px 16px 6px 16px;
+    background: var(--primary-tint);
+}
+
+.speaker {
+    color: var(--text-muted);
+    font-size: 0.78125rem;
+    font-weight: 500;
+}
+
+.line-learner .speaker {
+    color: var(--primary-dark);
+}
+
+.italian, .gap {
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+.translation {
+    color: var(--text-muted);
+    font-size: 0.90625rem;
+}
+
+/* ---- Blazor: validation, error bar, loading ---- */
+
+.valid.modified:not([type=checkbox]) {
+    outline: 1px solid var(--success);
+}
+
+.invalid {
+    outline: 1px solid var(--accent);
+}
+
+.validation-message {
+    color: var(--accent-dark);
+}
+
+#blazor-error-ui {
+    color-scheme: light only;
+    background: lightyellow;
+    bottom: 0;
+    box-shadow: 0 -1px 2px rgba(0, 0, 0, 0.2);
+    box-sizing: border-box;
+    display: none;
+    left: 0;
+    padding: 0.6rem 1.25rem 0.7rem 1.25rem;
+    position: fixed;
+    width: 100%;
+    z-index: 1000;
+}
+
+    #blazor-error-ui .dismiss {
+        cursor: pointer;
+        position: absolute;
+        right: 0.75rem;
+        top: 0.5rem;
+    }
+
+.blazor-error-boundary {
+    background: url(data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNTYiIGhlaWdodD0iNDkiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgeG1sbnM6eGxpbms9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkveGxpbmsiIG92ZXJmbG93PSJoaWRkZW4iPjxkZWZzPjxjbGlwUGF0aCBpZD0iY2xpcDAiPjxyZWN0IHg9IjIzNSIgeT0iNTEiIHdpZHRoPSI1NiIgaGVpZ2h0PSI0OSIvPjwvY2xpcFBhdGg+PC9kZWZzPjxnIGNsaXAtcGF0aD0idXJsKCNjbGlwMCkiIHRyYW5zZm9ybT0idHJhbnNsYXRlKC0yMzUgLTUxKSI+PHBhdGggZD0iTTI2My41MDYgNTFDMjY0LjcxNyA1MSAyNjUuODEzIDUxLjQ4MzcgMjY2LjYwNiA1Mi4yNjU4TDI2Ny4wNTIgNTIuNzk4NyAyNjcuNTM5IDUzLjYyODMgMjkwLjE4NSA5Mi4xODMxIDI5MC41NDUgOTIuNzk1IDI5MC42NTYgOTIuOTk2QzI5MC44NzcgOTMuNTEzIDI5MSA5NC4wODE1IDI5MSA5NC42NzgyIDI5MSA5Ny4wNjUxIDI4OS4wMzggOTkgMjg2LjYxNyA5OUwyNDAuMzgzIDk5QzIzNy45NjMgOTkgMjM2IDk3LjA2NTEgMjM2IDk0LjY3ODIgMjM2IDk0LjM3OTkgMjM2LjAzMSA5NC4wODg2IDIzNi4wODkgOTMuODA3MkwyMzYuMzM4IDkzLjAxNjIgMjM2Ljg1OCA5Mi4xMzE0IDI1OS40NzMgNTMuNjI5NCAyNTkuOTYxIDUyLjc5ODUgMjYwLjQwNyA1Mi4yNjU4QzI2MS4yIDUxLjQ4MzcgMjYyLjI5NiA1MSAyNjMuNTA2IDUxWk0yNjMuNTg2IDY2LjAxODNDMjYwLjczNyA2Ni4wMTgzIDI1OS4zMTMgNjcuMTI0NSAyNTkuMzEzIDY5LjMzNyAyNTkuMzEzIDY5LjYxMDIgMjU5LjMzMiA2OS44NjA4IDI1OS4zNzEgNzAuMDg4N0wyNjEuNzk1IDg0LjAxNjEgMjY1LjM4IDg0LjAxNjEgMjY3LjgyMSA2OS43NDc1QzI2Ny44NiA2OS43MzA5IDI2Ny44NzkgNjkuNTg3NyAyNjcuODc5IDY5LjMxNzkgMjY3Ljg3OSA2Ny4xMTgyIDI2Ni40NDggNjYuMDE4MyAyNjMuNTg2IDY2LjAxODNaTTI2My41NzYgODYuMDU0N0MyNjEuMDQ5IDg2LjA1NDcgMjU5Ljc4NiA4Ny4zMDA1IDI1OS43ODYgODkuNzkyMSAyNTkuNzg2IDkyLjI4MzcgMjYxLjA0OSA5My41Mjk1IDI2My41NzYgOTMuNTI5NSAyNjYuMTE2IDkzLjUyOTUgMjY3LjM4NyA5Mi4yODM3IDI2Ny4zODcgODkuNzkyMSAyNjcuMzg3IDg3LjMwMDUgMjY2LjExNiA4Ni4wNTQ3IDI2My41NzYgODYuMDU0N1oiIGZpbGw9IiNGRkU1MDAiIGZpbGwtcnVsZT0iZXZlbm9kZCIvPjwvZz48L3N2Zz4=) no-repeat 1rem/1.8rem, #b32121;
+    padding: 1rem 1rem 1rem 3.7rem;
+    color: white;
+}
+
+    .blazor-error-boundary::after {
+        content: "An error has occurred."
+    }
+
+.loading-progress {
+    position: absolute;
+    display: block;
+    width: 8rem;
+    height: 8rem;
+    inset: 20vh 0 auto 0;
+    margin: 0 auto 0 auto;
+}
+
+    .loading-progress circle {
+        fill: none;
+        stroke: var(--border);
+        stroke-width: 0.6rem;
+        transform-origin: 50% 50%;
+        transform: rotate(-90deg);
+    }
+
+        .loading-progress circle:last-child {
+            stroke: var(--primary);
+            stroke-dasharray: calc(3.141 * var(--blazor-load-percentage, 0%) * 0.8), 500%;
+            transition: stroke-dasharray 0.05s ease-in-out;
+        }
+
+.loading-progress-text {
+    position: absolute;
+    text-align: center;
+    font-weight: bold;
+    inset: calc(20vh + 3.25rem) 0 auto 0.2rem;
+}
+
+    .loading-progress-text:after {
+        content: var(--blazor-load-percentage-text, "Loading");
+    }

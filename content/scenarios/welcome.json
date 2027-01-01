@@ -1,0 +1,752 @@
+{
+  "$schema": "../schema.json",
+  "id": "welcome",
+  "order": 2,
+  "level": "A1",
+  "icon": "👋",
+  "title": {
+    "en": "Welcoming guests",
+    "de": "Gäste empfangen",
+    "ro": "Primirea clienților"
+  },
+  "phrases": [
+    {
+      "id": "welcome-buonasera-benvenuti",
+      "italian": "Buonasera, benvenuti!",
+      "translation": {
+        "en": "Good evening, welcome!",
+        "de": "Guten Abend, herzlich willkommen!",
+        "ro": "Bună seara, bine ați venit!"
+      },
+      "tags": [
+        "greetings"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "welcome-avete-prenotato",
+      "italian": "Avete prenotato?",
+      "translation": {
+        "en": "Do you have a reservation?",
+        "de": "Haben Sie reserviert?",
+        "ro": "Aveți rezervare?"
+      },
+      "tags": [
+        "arriving",
+        "questions"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "welcome-no-non-abbiamo-prenotato",
+      "italian": "No, non abbiamo prenotato.",
+      "translation": {
+        "en": "No, we haven't booked.",
+        "de": "Nein, wir haben nicht reserviert.",
+        "ro": "Nu, nu am rezervat."
+      },
+      "tags": [
+        "arriving"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "welcome-in-quanti-siete",
+      "italian": "In quanti siete?",
+      "translation": {
+        "en": "How many of you are there?",
+        "de": "Wie viele Personen sind Sie?",
+        "ro": "Câte persoane sunteți?"
+      },
+      "tags": [
+        "arriving",
+        "questions"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "welcome-siamo-in-quattro",
+      "italian": "Siamo in quattro.",
+      "translation": {
+        "en": "There are four of us.",
+        "de": "Wir sind zu viert.",
+        "ro": "Suntem patru."
+      },
+      "tags": [
+        "arriving"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "welcome-dentro-o-fuori",
+      "italian": "Dentro o fuori?",
+      "translation": {
+        "en": "Inside or outside?",
+        "de": "Drinnen oder draußen?",
+        "ro": "Înăuntru sau afară?"
+      },
+      "tags": [
+        "arriving",
+        "questions"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "welcome-fuori-se-possibile",
+      "italian": "Fuori, se possibile.",
+      "translation": {
+        "en": "Outside, if possible.",
+        "de": "Draußen, wenn möglich.",
+        "ro": "Afară, dacă se poate."
+      },
+      "tags": [
+        "arriving"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "welcome-prego-seguitemi",
+      "italian": "Prego, seguitemi.",
+      "translation": {
+        "en": "Please, follow me.",
+        "de": "Bitte, folgen Sie mir.",
+        "ro": "Vă rog să mă urmați."
+      },
+      "tags": [
+        "arriving"
+      ],
+      "reviewed": true,
+      "note": {
+        "en": "You can also say “Prego, da questa parte” (this way, please).",
+        "de": "Man kann auch „Prego, da questa parte“ sagen (hier entlang, bitte).",
+        "ro": "Poți spune și „Prego, da questa parte” (pe aici, vă rog)."
+      }
+    },
+    {
+      "id": "welcome-abbiamo-una-prenotazione-per-le-otto",
+      "italian": "Abbiamo una prenotazione per le otto.",
+      "translation": {
+        "en": "We have a reservation for eight o'clock.",
+        "de": "Wir haben eine Reservierung für acht Uhr.",
+        "ro": "Avem o rezervare pentru ora opt."
+      },
+      "tags": [
+        "arriving"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "welcome-a-che-nome",
+      "italian": "A che nome?",
+      "translation": {
+        "en": "What name is it under?",
+        "de": "Auf welchen Namen?",
+        "ro": "Pe ce nume?"
+      },
+      "tags": [
+        "arriving",
+        "questions"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "welcome-a-nome-rossi",
+      "italian": "A nome Rossi.",
+      "translation": {
+        "en": "Under the name Rossi.",
+        "de": "Auf den Namen Rossi.",
+        "ro": "Pe numele Rossi."
+      },
+      "tags": [
+        "arriving"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "welcome-ecco-tavolo-dodici-vicino-alla-finestra",
+      "italian": "Ecco, tavolo dodici vicino alla finestra.",
+      "translation": {
+        "en": "Here it is, table twelve by the window.",
+        "de": "Hier, Tisch zwölf am Fenster.",
+        "ro": "Poftiți, masa doisprezece, lângă fereastră."
+      },
+      "tags": [
+        "arriving"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "welcome-posso-prendere-i-cappotti",
+      "italian": "Vi prendo i cappotti?",
+      "translation": {
+        "en": "May I take your coats?",
+        "de": "Darf ich Ihnen die Mäntel abnehmen?",
+        "ro": "Pot să vă iau paltoanele?"
+      },
+      "tags": [
+        "arriving",
+        "questions"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "welcome-prego-accomodatevi",
+      "italian": "Prego, accomodatevi.",
+      "translation": {
+        "en": "Please, have a seat.",
+        "de": "Bitte, nehmen Sie Platz.",
+        "ro": "Vă rog, luați loc."
+      },
+      "tags": [
+        "arriving"
+      ],
+      "reviewed": true,
+      "note": {
+        "en": "“Accomodatevi” is for several people. To one guest, say “Prego, si accomodi”.",
+        "de": "„Accomodatevi“ sagt man zu mehreren Personen. Zu einem einzelnen Gast sagt man „Prego, si accomodi“.",
+        "ro": "„Accomodatevi” se spune mai multor persoane. Unui singur client îi spui „Prego, si accomodi”."
+      }
+    },
+    {
+      "id": "welcome-avete-un-tavolo-per-due",
+      "italian": "Avete un tavolo per due?",
+      "translation": {
+        "en": "Do you have a table for two?",
+        "de": "Haben Sie einen Tisch für zwei?",
+        "ro": "Aveți o masă pentru doi?"
+      },
+      "tags": [
+        "arriving",
+        "questions"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "welcome-mi-dispiace-siamo-al-completo",
+      "italian": "Mi dispiace, siamo al completo.",
+      "translation": {
+        "en": "I'm sorry, we're full.",
+        "de": "Es tut mir leid, wir sind voll besetzt.",
+        "ro": "Îmi pare rău, nu mai avem locuri."
+      },
+      "tags": [
+        "waiting"
+      ],
+      "reviewed": true,
+      "note": {
+        "en": "“Siamo pieni” means the same but is more informal.",
+        "de": "„Siamo pieni“ bedeutet dasselbe, ist aber umgangssprachlicher.",
+        "ro": "„Siamo pieni” înseamnă același lucru, dar este mai familiar."
+      }
+    },
+    {
+      "id": "welcome-quanto-c-e-da-aspettare",
+      "italian": "Quanto c'è da aspettare?",
+      "translation": {
+        "en": "How long is the wait?",
+        "de": "Wie lange muss man warten?",
+        "ro": "Cât trebuie să așteptăm?"
+      },
+      "tags": [
+        "waiting",
+        "questions"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "welcome-circa-venti-minuti",
+      "italian": "Circa venti minuti.",
+      "translation": {
+        "en": "About twenty minutes.",
+        "de": "Ungefähr zwanzig Minuten.",
+        "ro": "Cam douăzeci de minute."
+      },
+      "tags": [
+        "waiting"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "welcome-potete-aspettare-al-bar",
+      "italian": "Potete aspettare al bar.",
+      "translation": {
+        "en": "You can wait at the bar.",
+        "de": "Sie können an der Bar warten.",
+        "ro": "Puteți aștepta la bar."
+      },
+      "tags": [
+        "waiting"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "welcome-va-bene-aspettiamo",
+      "italian": "Va bene, aspettiamo.",
+      "translation": {
+        "en": "All right, we'll wait.",
+        "de": "In Ordnung, wir warten.",
+        "ro": "Bine, așteptăm."
+      },
+      "tags": [
+        "waiting"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "welcome-ristorante-da-mario-buongiorno",
+      "italian": "Ristorante Da Mario, buongiorno.",
+      "translation": {
+        "en": "Da Mario restaurant, good morning.",
+        "de": "Restaurant Da Mario, guten Tag.",
+        "ro": "Restaurantul Da Mario, bună ziua."
+      },
+      "tags": [
+        "phone"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "welcome-vorrei-prenotare-un-tavolo-per-sabato-sera",
+      "italian": "Vorrei prenotare un tavolo per sabato sera.",
+      "translation": {
+        "en": "I'd like to book a table for Saturday evening.",
+        "de": "Ich möchte einen Tisch für Samstagabend reservieren.",
+        "ro": "Aș dori să rezerv o masă pentru sâmbătă seara."
+      },
+      "tags": [
+        "phone"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "welcome-per-quante-persone",
+      "italian": "Per quante persone?",
+      "translation": {
+        "en": "For how many people?",
+        "de": "Für wie viele Personen?",
+        "ro": "Pentru câte persoane?"
+      },
+      "tags": [
+        "phone",
+        "questions"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "welcome-per-sei-alle-otto-e-mezza",
+      "italian": "Per sei, alle otto e mezza.",
+      "translation": {
+        "en": "For six, at half past eight.",
+        "de": "Für sechs, um halb neun.",
+        "ro": "Pentru șase, la opt și jumătate."
+      },
+      "tags": [
+        "phone"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "welcome-mi-lascia-un-numero-di-telefono",
+      "italian": "Mi lascia un numero di telefono?",
+      "translation": {
+        "en": "Could you give me a phone number?",
+        "de": "Können Sie mir bitte eine Telefonnummer geben?",
+        "ro": "Îmi lăsați un număr de telefon?"
+      },
+      "tags": [
+        "phone",
+        "questions"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "welcome-perfetto-a-sabato",
+      "italian": "Perfetto, a sabato!",
+      "translation": {
+        "en": "Perfect, see you on Saturday!",
+        "de": "Perfekt, bis Samstag!",
+        "ro": "Perfect, pe sâmbătă!"
+      },
+      "tags": [
+        "phone"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "welcome-avete-un-seggiolone-per-il-bambino",
+      "italian": "Avete un seggiolone per il bambino?",
+      "translation": {
+        "en": "Do you have a high chair for the child?",
+        "de": "Haben Sie einen Hochstuhl für das Kind?",
+        "ro": "Aveți un scaun înalt pentru copil?"
+      },
+      "tags": [
+        "requests",
+        "questions"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "welcome-certo-lo-porto-subito",
+      "italian": "Certo, lo porto subito.",
+      "translation": {
+        "en": "Of course, I'll bring it right away.",
+        "de": "Natürlich, ich bringe ihn sofort.",
+        "ro": "Sigur, îl aduc imediat."
+      },
+      "tags": [
+        "requests"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "welcome-possiamo-entrare-con-il-cane",
+      "italian": "Possiamo entrare con il cane?",
+      "translation": {
+        "en": "Can we come in with the dog?",
+        "de": "Dürfen wir mit dem Hund hinein?",
+        "ro": "Putem intra cu câinele?"
+      },
+      "tags": [
+        "requests",
+        "questions"
+      ],
+      "reviewed": true,
+      "note": {
+        "en": "There is no general ban on dogs in Italian restaurants: each place decides, but guide dogs for the blind must always be let in. Dogs are never allowed in the kitchen.",
+        "de": "In italienischen Restaurants gibt es kein allgemeines Hundeverbot: Jedes Lokal entscheidet selbst, Blindenführhunde müssen aber immer hinein dürfen. In die Küche dürfen Hunde nie.",
+        "ro": "În restaurantele italiene nu există o interdicție generală pentru câini: fiecare local decide, dar câinii-ghid pentru nevăzători trebuie primiți întotdeauna. În bucătărie câinii nu au voie niciodată."
+      }
+    },
+    {
+      "id": "welcome-si-porto-una-ciotola-d-acqua",
+      "italian": "Sì, porto una ciotola d'acqua.",
+      "translation": {
+        "en": "Yes, I'll bring a bowl of water.",
+        "de": "Ja, ich bringe einen Napf Wasser.",
+        "ro": "Da, aduc un bol cu apă."
+      },
+      "tags": [
+        "requests"
+      ],
+      "reviewed": true
+    }
+  ],
+  "dialogues": [
+    {
+      "title": {
+        "en": "Without a reservation",
+        "de": "Ohne Reservierung",
+        "ro": "Fără rezervare"
+      },
+      "lines": [
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "welcome-buonasera-benvenuti"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "welcome-avete-prenotato"
+        },
+        {
+          "speaker": {
+            "en": "Guest",
+            "de": "Gast",
+            "ro": "Client"
+          },
+          "isLearner": false,
+          "phraseId": "welcome-no-non-abbiamo-prenotato"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "welcome-in-quanti-siete"
+        },
+        {
+          "speaker": {
+            "en": "Guest",
+            "de": "Gast",
+            "ro": "Client"
+          },
+          "isLearner": false,
+          "phraseId": "welcome-siamo-in-quattro"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "welcome-dentro-o-fuori"
+        },
+        {
+          "speaker": {
+            "en": "Guest",
+            "de": "Gast",
+            "ro": "Client"
+          },
+          "isLearner": false,
+          "phraseId": "welcome-fuori-se-possibile"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "welcome-prego-seguitemi"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "With a reservation",
+        "de": "Mit Reservierung",
+        "ro": "Cu rezervare"
+      },
+      "lines": [
+        {
+          "speaker": {
+            "en": "Guest",
+            "de": "Gast",
+            "ro": "Client"
+          },
+          "isLearner": false,
+          "phraseId": "welcome-abbiamo-una-prenotazione-per-le-otto"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "welcome-a-che-nome"
+        },
+        {
+          "speaker": {
+            "en": "Guest",
+            "de": "Gast",
+            "ro": "Client"
+          },
+          "isLearner": false,
+          "phraseId": "welcome-a-nome-rossi"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "welcome-ecco-tavolo-dodici-vicino-alla-finestra"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "welcome-posso-prendere-i-cappotti"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "welcome-prego-accomodatevi"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "No tables free",
+        "de": "Kein Tisch frei",
+        "ro": "Nicio masă liberă"
+      },
+      "lines": [
+        {
+          "speaker": {
+            "en": "Guest",
+            "de": "Gast",
+            "ro": "Client"
+          },
+          "isLearner": false,
+          "phraseId": "welcome-avete-un-tavolo-per-due"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "welcome-mi-dispiace-siamo-al-completo"
+        },
+        {
+          "speaker": {
+            "en": "Guest",
+            "de": "Gast",
+            "ro": "Client"
+          },
+          "isLearner": false,
+          "phraseId": "welcome-quanto-c-e-da-aspettare"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "welcome-circa-venti-minuti"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "welcome-potete-aspettare-al-bar"
+        },
+        {
+          "speaker": {
+            "en": "Guest",
+            "de": "Gast",
+            "ro": "Client"
+          },
+          "isLearner": false,
+          "phraseId": "welcome-va-bene-aspettiamo"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "On the phone",
+        "de": "Am Telefon",
+        "ro": "La telefon"
+      },
+      "lines": [
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "welcome-ristorante-da-mario-buongiorno"
+        },
+        {
+          "speaker": {
+            "en": "Guest",
+            "de": "Gast",
+            "ro": "Client"
+          },
+          "isLearner": false,
+          "phraseId": "welcome-vorrei-prenotare-un-tavolo-per-sabato-sera"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "welcome-per-quante-persone"
+        },
+        {
+          "speaker": {
+            "en": "Guest",
+            "de": "Gast",
+            "ro": "Client"
+          },
+          "isLearner": false,
+          "phraseId": "welcome-per-sei-alle-otto-e-mezza"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "welcome-mi-lascia-un-numero-di-telefono"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "welcome-perfetto-a-sabato"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Children and dogs",
+        "de": "Kinder und Hunde",
+        "ro": "Copii și câini"
+      },
+      "lines": [
+        {
+          "speaker": {
+            "en": "Guest",
+            "de": "Gast",
+            "ro": "Client"
+          },
+          "isLearner": false,
+          "phraseId": "welcome-avete-un-seggiolone-per-il-bambino"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "welcome-certo-lo-porto-subito"
+        },
+        {
+          "speaker": {
+            "en": "Guest",
+            "de": "Gast",
+            "ro": "Client"
+          },
+          "isLearner": false,
+          "phraseId": "welcome-possiamo-entrare-con-il-cane"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du",
+            "ro": "Tu"
+          },
+          "isLearner": true,
+          "phraseId": "welcome-si-porto-una-ciotola-d-acqua"
+        }
+      ]
+    }
+  ]
+}
